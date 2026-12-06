@@ -1,0 +1,57 @@
+# Name That Pest: species used in photo questions.
+#   Common name | look-alike group | ID tip shown at the reveal
+# Wrong answers are drawn at game time from the same group, so players have to tell look-alikes apart.
+# Names marked with * are wrong-answer choices only (no photos).
+Arizona bark scorpion | scorpion | Slender, straw-yellow, with thin pincers and a tail that's often curled to the side. Climbs walls; the scorpion of medical concern in Arizona.
+Giant desert hairy scorpion | scorpion | Big (up to 5-6 inches) with a dark back, yellow legs and hairy tail. Burrows in sandy soil; painful sting but not dangerous like the bark scorpion.
+Stripe-tailed scorpion | scorpion | Stocky with heavy pincers and dark stripes on the underside of the tail. A ground dweller under rocks and debris.
+*Sun spider (solifugid) | scorpion |
+*Vinegaroon (whip scorpion) | scorpion |
+Western black widow | spider | Shiny black with a red hourglass under the abdomen (females). Messy, irregular webs low to the ground.
+Brown widow | spider | Tan to brown with an orange hourglass and spiky round egg sacs. An introduced widow now common in Arizona cities.
+Desert recluse | spider | Tan with long legs, a violin-shaped mark and six eyes in pairs. Lives in packrat nests, debris and dry areas.
+Cellar spider | spider | Very long, thin legs and a small body; shakes its web when disturbed. Harmless; often called daddy longlegs.
+Desert blond tarantula | spider | Large and hairy with a light tan body; males wander in summer and fall looking for mates. Docile.
+Carolina wolf spider | spider | Large, brown and hairy with a stripe pattern; hunts on the ground at night and carries spiderlings on its back.
+Southern house spider | spider | Dark, velvety female with a flattened body that hides in crevices behind a woolly web; the pale male is often mistaken for a recluse.
+*Jumping spider | spider |
+Silverfish | crawler | Silvery, carrot-shaped and wingless with three tail bristles. Likes humid areas and feeds on starches like paper and glue.
+Firebrat | crawler | Like a silverfish but mottled brown-gray. Prefers hot spots like water heaters, furnaces and dryers.
+European earwig | crawler | Reddish-brown with pincers (cerci) at the tail end. Nocturnal; hides in moist mulch and under pots.
+Ring-legged earwig | crawler | Dark brown to black, wingless, with pale bands on its legs. Common around homes in moist debris.
+Field cricket | crawler | Black to brown with long antennae and big jumping hind legs. Swarms to lights; males chirp at night.
+Jerusalem cricket | crawler | Big amber head and a striped, bloated abdomen; wingless. Lives in soil and comes out after rain.
+Giant desert centipede | crawler | Up to 8 inches, often with a dark head and tail on an orange body. One pair of legs per segment; venomous bite.
+House centipede | crawler | Very long legs (15 pairs) and long antennae. Fast-moving indoor predator of other insects.
+Desert millipede | crawler | Long, dark brown cylinder with two pairs of legs per segment. Slow; feeds on decaying plants; appears after monsoon rains.
+Pill bug | crawler | Gray crustacean that rolls into a ball. Needs moisture; a nuisance invader.
+Sow bug | crawler | Flattened gray crustacean that can't roll into a ball and has two tail-like appendages.
+*Springtail | crawler |
+German cockroach | roach | About 1/2 inch, light brown, with two dark stripes behind the head. Indoors in warm, humid kitchens and bathrooms.
+American cockroach | roach | Large (1.5 inches), reddish-brown, with a pale band around the pronotum. Sewers, utility areas and drains.
+Oriental cockroach | roach | Dark, nearly black, about 1 inch, with short wings. Favors cool, damp areas.
+Turkestan cockroach | roach | Males are slender and tan with cream wing stripes; females are dark with short cream wing pads. Outdoor pest in Arizona irrigation boxes.
+Brown-banded cockroach | roach | Small with two light bands across the wings. Prefers warm, dry, high spots like electronics.
+Carpenter ant | ant | Large ant with one node and an evenly rounded thorax. Nests in wood but does not eat it.
+Harvester ant | ant | Red ant with a square head that collects seeds and clears bare discs around its nest. Painful sting.
+Southern fire ant | ant | Reddish ant with a dark abdomen and two nodes; native fire ant with a painful sting.
+Argentine ant | ant | Small, uniform brown ant that forms long trails and huge colonies with many queens.
+Velvet ant | ant | Actually a wingless female wasp covered in bright red or white hair. Very painful sting.
+*Pharaoh ant | ant |
+Desert subterranean termite | termite | Pale, yellowish swarmers and soldiers with long, narrow heads. Arizona's most destructive termite; builds light-colored mud tubes.
+Arid-land subterranean termite | termite | Dark brown to black swarmers with nearly clear wings. Builds flatter, darker mud tubes.
+Western drywood termite | termite | Lives entirely inside dry wood with no soil contact; pushes out six-sided fecal pellets.
+Desert dampwood termite | termite | Large termite whose nymphs have spotted abdomens; attacks moist wood in contact with soil.
+*Formosan subterranean termite | termite |
+Kissing bug | other | Dark brown true bug with a cone-shaped head and red-orange stripes along the abdomen edge. Lives in packrat nests.
+Bed bug | other | Flat, oval and reddish-brown, about apple-seed size. Hides along mattress seams and feeds at night.
+Brown dog tick | other | Reddish-brown tick with no markings; can infest homes and kennels and can transmit Rocky Mountain spotted fever.
+Carpenter bee | other | Large, shiny bee that drills perfectly round half-inch holes to nest in wood.
+Tarantula hawk | other | Huge black wasp with orange wings that hunts tarantulas. Extremely painful sting.
+Western yellowjacket | other | Black and yellow social wasp that scavenges for sugar and protein. Nests in the ground and in walls.
+Paper wasp | other | Long-legged wasp that builds an open, umbrella-shaped paper comb under eaves.
+Roof rat | rodent | Slender rat with a tail longer than its head and body; climbs palms, trees and attics.
+House mouse | rodent | Small gray-brown mouse with a scaly tail; lives closely with people indoors.
+Deer mouse | rodent | Brown on top, white belly and feet, with big eyes and ears. Main carrier of hantavirus.
+White-throated woodrat (pack rat) | rodent | Gray-brown rat with a white throat and furry tail. Builds large stick and cactus dens that house kissing bugs.
+*Norway rat | rodent |

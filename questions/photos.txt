@@ -1,0 +1,163 @@
+# Name That Pest photos. All from iNaturalist research-grade observations licensed CC0 or CC BY,
+# which allow commercial use with credit. Only add photos with those two licenses.
+#   Common name (must match photo-species.txt) | iNaturalist observation ID | photo path | license | photographer
+# Photo path is relative to https://inaturalist-open-data.s3.amazonaws.com/photos/
+Arizona bark scorpion | 315051871 | 569096572/medium.jpg | cc-by | Marlo
+Arizona bark scorpion | 264901501 | 475727136/medium.jpg | cc-by | Ramsey Sullivan
+Arizona bark scorpion | 7722888 | 10130165/medium.jpg | cc-by | Ken-ichi Ueda
+Arizona bark scorpion | 118082028 | 199469280/medium.jpg | cc-by | Andrew Meeds
+Giant desert hairy scorpion | 73817947 | 120569281/medium.jpg | cc-by | Ethan Wright
+Giant desert hairy scorpion | 204447327 | 361374793/medium.jpg | cc-by | Michael Tidwell
+Giant desert hairy scorpion | 292066976 | 525554528/medium.jpg | cc-by | Adrienne van den Beemt
+Giant desert hairy scorpion | 320707009 | 579889153/medium.jpg | cc-by | John G. Phillips
+Stripe-tailed scorpion | 277943492 | 499072346/medium.jpeg | cc-by | Jonathan Curley
+Stripe-tailed scorpion | 262680355 | 471750827/medium.jpeg | cc-by | Bob Miller
+Stripe-tailed scorpion | 336292554 | 611080385/medium.jpg | cc0 |
+Stripe-tailed scorpion | 208834329 | 369525955/medium.jpeg | cc-by | Logan J.L. Bradley
+Western black widow | 109595183 | 184739002/medium.jpg | cc-by | Andrew Meeds
+Western black widow | 399775170 | 733489274/medium.jpg | cc-by | Rosario Douglas
+Western black widow | 30415427 | 47518294/medium.jpeg | cc-by | Julien Tchilinguirian
+Western black widow | 368425441 | 672904328/medium.jpg | cc-by | Andrew Meeds
+Brown widow | 323040642 | 584484126/medium.jpg | cc-by | Eli
+Brown widow | 395673456 | 725522682/medium.jpg | cc-by | Bruno Luka de Souza Bambirra Silveira
+Brown widow | 165304016 | 286131659/medium.jpeg | cc-by | Romar Sousa
+Brown widow | 110058579 | 185599738/medium.jpg | cc-by | Thomaz de Carvalho Callado
+Desert recluse | 176237573 | 306376742/medium.jpeg | cc-by | Tyler Bishop
+Desert recluse | 332746016 | 603939053/medium.jpg | cc-by | Ian Lane
+Desert recluse | 328982725 | 596247926/medium.jpg | cc0 |
+Desert recluse | 172863417 | 300137570/medium.jpg | cc-by | Michael Tidwell
+Cellar spider | 19940377 | 30760528/medium.jpg | cc-by | Andrew Meeds
+Cellar spider | 60769814 | 97192356/medium.jpg | cc-by | Helio Lourencini
+Cellar spider | 183383188 | 319922204/medium.jpeg | cc-by | Ricard Busquets Reverte
+Desert blond tarantula | 26534747 | 41208809/medium.jpeg | cc-by | Eamon Corbett
+Desert blond tarantula | 191360160 | 335683841/medium.jpg | cc-by | Sue Carnahan
+Desert blond tarantula | 30632753 | 47867153/medium.jpg | cc-by | Ken-ichi Ueda
+Desert blond tarantula | 191246490 | 335455963/medium.jpg | cc-by | Tristan A. McKnight
+Carolina wolf spider | 133488969 | 227381337/medium.jpg | cc-by | brendanboyd
+Carolina wolf spider | 317449092 | 573627615/medium.jpg | cc-by | Michael Tidwell
+Carolina wolf spider | 45333972 | 71882868/medium.jpg | cc-by | Jake Nitta
+Carolina wolf spider | 246273391 | 439618033/medium.jpeg | cc0 |
+Southern house spider | 2665656 | 2996881/medium.JPG | cc0 |
+Southern house spider | 339588810 | 617793380/medium.jpg | cc-by | John G. Phillips
+Southern house spider | 170113170 | 295001663/medium.jpg | cc-by | Wendy McCrady
+Southern house spider | 219430267 | 388389944/medium.jpg | cc-by | Andrew Meeds
+Silverfish | 47595118 | 75493432/medium.jpeg | cc-by | Philipp Pavelka
+Silverfish | 60687717 | 97059742/medium.jpeg | cc0 |
+Silverfish | 65636914 | 105678016/medium.jpg | cc-by | Иван Пристрем
+Silverfish | 27329185 | 42508338/medium.jpeg | cc-by | Alexis Tinker-Tsavalas
+Firebrat | 204997942 | 362409846/medium.jpeg | cc-by | Rachel Stringham
+Firebrat | 194468407 | 341841518/medium.jpeg | cc-by | Gabbie Byers
+Firebrat | 2665126 | 2996138/medium.jpg | cc0 |
+Firebrat | 24865537 | 38454398/medium.jpg | cc-by | hansk
+European earwig | 307843554 | 555317591/medium.jpg | cc-by | Emily Lowe
+European earwig | 417029349 | 768123145/medium.jpg | cc-by | SteveM4560
+European earwig | 251348814 | 449717639/medium.jpeg | cc-by | Amelie Keane
+Ring-legged earwig | 223352760 | 395740244/medium.jpg | cc-by | Michael Tidwell
+Ring-legged earwig | 277213637 | 497768520/medium.jpg | cc-by | Andrew Meeds
+Field cricket | 149289058 | 257213797/medium.jpg | cc-by | Jake Nitta
+Field cricket | 122170121 | 206818856/medium.jpg | cc-by | Michele Jones
+Field cricket | 52272311 | 83085121/medium.jpg | cc-by | CK2AZ
+Field cricket | 37152028 | 58849396/medium.jpg | cc-by | Jared Shorma
+Jerusalem cricket | 246732988 | 440532895/medium.jpeg | cc-by | Joey Santore
+Jerusalem cricket | 264772402 | 475491541/medium.jpg | cc-by | harrii
+Jerusalem cricket | 38037858 | 60395830/medium.jpeg | cc0 |
+Giant desert centipede | 137480018 | 234812038/medium.jpeg | cc-by | Jordan Zylstra
+Giant desert centipede | 135571184 | 231246021/medium.jpg | cc-by | Seig
+Giant desert centipede | 278517833 | 500097381/medium.jpeg | cc-by | Cypress Hansen
+Giant desert centipede | 20881794 | 32212407/medium.jpeg | cc-by | Rob Foster
+House centipede | 31912421 | 49998120/medium.jpg | cc-by | Jim Gale
+House centipede | 396312830 | 726791790/medium.jpg | cc-by | Jack Byrley
+Desert millipede | 300337204 | 541141816/medium.jpg | cc-by | Jessica W.
+Desert millipede | 295922391 | 532785686/medium.jpg | cc-by | Rachel Allingham
+Desert millipede | 5407381 | 6645362/medium.jpg | cc-by | CK2AZ
+Pill bug | 91900959 | 152072724/medium.jpg | cc-by | Jake Nitta
+Pill bug | 396313205 | 726792363/medium.jpg | cc-by | Jack Byrley
+Pill bug | 45120816 | 71536183/medium.jpeg | cc-by | stevemerkley
+Pill bug | 123182036 | 208649160/medium.jpg | cc-by | Lexi Amico
+Sow bug | 253847863 | 454604218/medium.jpeg | cc-by | Matt Muir
+Sow bug | 110231550 | 185916662/medium.jpeg | cc-by | Rachel Stringham
+Sow bug | 7685675 | 10069289/medium.jpg | cc0 |
+Sow bug | 99824066 | 166486091/medium.jpg | cc-by | Jake Nitta
+German cockroach | 63989661 | 102793770/medium.jpeg | cc-by | Ruben Ciantia
+German cockroach | 259235450 | 465309827/medium.jpeg | cc0 |
+German cockroach | 259235454 | 465310001/medium.jpeg | cc0 |
+American cockroach | 299752945 | 540047515/medium.jpg | cc-by | Michael Tidwell
+American cockroach | 41399840 | 65671649/medium.jpeg | cc-by | nmoorhatch
+American cockroach | 197817539 | 348504973/medium.jpeg | cc0 |
+American cockroach | 132347903 | 225367602/medium.jpg | cc-by | jimeckert49
+Oriental cockroach | 106877805 | 179629463/medium.jpeg | cc0 |
+Turkestan cockroach | 125695450 | 213180228/medium.jpg | cc-by | Lexi Amico
+Turkestan cockroach | 277213540 | 497767321/medium.jpg | cc-by | Andrew Meeds
+Turkestan cockroach | 65980368 | 106269558/medium.jpeg | cc-by | Jake Nitta
+Turkestan cockroach | 168696684 | 292393247/medium.jpg | cc0 |
+Brown-banded cockroach | 357214994 | 651495350/medium.jpg | cc-by | Johannes Anton Salcher
+Brown-banded cockroach | 202149108 | 356970124/medium.jpeg | cc-by | Bracken Palustris
+Brown-banded cockroach | 359301707 | 655533290/medium.jpg | cc-by | anasacuta
+Carpenter ant | 99824041 | 166485827/medium.jpg | cc-by | Jake Nitta
+Carpenter ant | 86649385 | 142770148/medium.jpg | cc-by | Jake Nitta
+Carpenter ant | 152102553 | 262526108/medium.jpeg | cc-by | Jake Nitta
+Carpenter ant | 156375901 | 270361217/medium.jpeg | cc-by | Jake Nitta
+Harvester ant | 240900436 | 429264081/medium.jpeg | cc-by | Jonghyun Park
+Harvester ant | 238587898 | 424786533/medium.jpeg | cc-by | Jonghyun Park
+Harvester ant | 153607949 | 265323445/medium.jpeg | cc-by | Jake Nitta
+Harvester ant | 64402700 | 103532898/medium.jpeg | cc-by | Jake Nitta
+Southern fire ant | 347848867 | 634305549/medium.jpg | cc-by | Rachel Stringham
+Southern fire ant | 149289088 | 257214050/medium.jpg | cc-by | Jake Nitta
+Southern fire ant | 105410413 | 176857278/medium.jpg | cc-by | Andrew Meeds
+Southern fire ant | 104358648 | 174848208/medium.jpg | cc-by | Andrew Meeds
+Argentine ant | 114100117 | 192712643/medium.jpg | cc-by | Andrew Meeds
+Argentine ant | 60892018 | 97390457/medium.jpeg | cc-by | Andrew Meeds
+Argentine ant | 114108017 | 192727374/medium.jpg | cc-by | Andrew Meeds
+Argentine ant | 263049639 | 472491921/medium.jpeg | cc-by | P Holroyd
+Velvet ant | 396777171 | 727649848/medium.jpg | cc-by | Sue Carnahan
+Velvet ant | 178629269 | 310859333/medium.jpg | cc-by | Wendy McCrady
+Velvet ant | 583566 | 741910/medium.JPG | cc-by | mattmaves
+Velvet ant | 9434116 | 12824301/medium.jpg | cc-by | Gordon C. Snelling
+Desert subterranean termite | 262457244 | 471470313/medium.jpeg | cc-by | Jake Nitta
+Desert subterranean termite | 145299894 | 249566213/medium.jpg | cc-by | Jake Nitta
+Desert subterranean termite | 147840288 | 254465952/medium.jpg | cc-by | Jake Nitta
+Desert subterranean termite | 314496084 | 568030665/medium.jpg | cc-by | Sean Hartnett
+Arid-land subterranean termite | 128487709 | 218244354/medium.jpg | cc-by | Wendy McCrady
+Western drywood termite | 58674335 | 93691386/medium.jpg | cc-by | Justin
+Western drywood termite | 29753739 | 46451778/medium.jpeg | cc-by | Justin
+Western drywood termite | 129487036 | 220053586/medium.jpg | cc-by | Jeremiah Degenhardt
+Western drywood termite | 185850795 | 324653197/medium.jpeg | cc-by | Cricket Raspet
+Desert dampwood termite | 201717827 | 356124809/medium.jpeg | cc-by | Jake Nitta
+Desert dampwood termite | 87325381 | 143957016/medium.jpg | cc-by | Jake Nitta
+Kissing bug | 8436853 | 11237479/medium.jpeg | cc-by | Sam Kieschnick
+Kissing bug | 79693123 | 130549924/medium.jpeg | cc-by | Sue Carnahan
+Kissing bug | 167395670 | 289978384/medium.jpg | cc-by | Perry Grissom
+Kissing bug | 232353848 | 412785421/medium.jpg | cc-by | Andrew Meeds
+Bed bug | 25405504 | 39340427/medium.jpg | cc-by | Katja Schulz
+Bed bug | 25952792 | 40252678/medium.jpeg | cc-by | Matt Muir
+Brown dog tick | 70885754 | 115315305/medium.jpeg | cc-by | Eleftherios Katsillis
+Brown dog tick | 134144791 | 228608115/medium.jpg | cc-by | @dineshphotography7797
+Brown dog tick | 152636037 | 263517924/medium.jpeg | cc0 |
+Brown dog tick | 415298828 | 764690091/medium.jpg | cc-by | Asrın Akıncıoğlu
+Carpenter bee | 228954450 | 406357880/medium.jpg | cc-by | Wendy McCrady
+Carpenter bee | 158801145 | 274393041/medium.jpeg | cc-by | Sue Carnahan
+Carpenter bee | 21462976 | 33208247/medium.jpg | cc-by | Erin Lalime
+Tarantula hawk | 90469590 | 149526736/medium.jpeg | cc-by | Seth Wollney
+Tarantula hawk | 213425961 | 377180452/medium.jpg | cc-by | hr_dragonfly
+Tarantula hawk | 358181547 | 653401708/medium.jpg | cc-by | Peter Chen 2.0
+Tarantula hawk | 179574920 | 312655584/medium.jpg | cc-by | jimeckert49
+Western yellowjacket | 245355883 | 437810433/medium.jpg | cc-by | Wendy McCrady
+Western yellowjacket | 64989586 | 104563852/medium.jpg | cc-by | Mike Dechter
+Western yellowjacket | 397862107 | 729745098/medium.jpg | cc-by | Jo Roberts
+Paper wasp | 235463791 | 418761306/medium.jpeg | cc-by | Tia Offner
+Paper wasp | 232831601 | 413694025/medium.jpeg | cc-by | Isaac Ethington
+Paper wasp | 112123430 | 189366341/medium.jpg | cc-by | Andrew Meeds
+Roof rat | 145009027 | 249011397/medium.jpg | cc-by | Andrew Meeds
+Roof rat | 313436816 | 566050005/medium.jpg | cc-by | Andrew Meeds
+House mouse | 8215518 | 10888313/medium.jpg | cc-by | CK2AZ
+House mouse | 220688287 | 390750708/medium.jpg | cc-by | CK2AZ
+House mouse | 5063520 | 6211505/medium.jpg | cc-by | CK2AZ
+House mouse | 9786909 | 13399242/medium.jpg | cc-by | CK2AZ
+Deer mouse | 163666546 | 283100654/medium.jpg | cc-by | Mike Dechter
+Deer mouse | 23437037 | 36295139/medium.jpg | cc-by | CK2AZ
+Deer mouse | 2723181 | 3072584/medium.jpg | cc0 |
+Deer mouse | 195367156 | 343678076/medium.jpg | cc-by | Wendy McCrady
+White-throated woodrat (pack rat) | 10448358 | 14523341/medium.jpeg | cc-by | Even Dankowicz
+White-throated woodrat (pack rat) | 199549530 | 351927165/medium.jpeg | cc-by | ritirene
+White-throated woodrat (pack rat) | 262458476 | 471472742/medium.jpeg | cc-by | Katherine Scott
+White-throated woodrat (pack rat) | 155424231 | 268662768/medium.jpeg | cc0 |

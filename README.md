@@ -41,6 +41,16 @@ Question? | Correct answer | Wrong 1 ; Wrong 2 ; Wrong 3 | Explanation shown at 
 - `tools/build.py` checks the files and regenerates `assets/questions.js`, which is what the game loads. Don't edit `questions.js` by hand.
 - Answer order is shuffled each time, so the correct answer always goes second on the line.
 
+### Name That Pest (photo questions)
+
+`questions/photo-species.txt` lists the pests (common names only), a look-alike group for each, and the ID tip shown at the reveal. `questions/photos.txt` lists the photos. Every photo is a research-grade iNaturalist observation licensed **CC0 or CC BY**, both of which allow commercial use with credit. The build refuses any other license. The photographer credit shows on screen with every photo.
+
+Wrong answers for photo questions are picked at game time from the same look-alike group, so players have to tell a bark scorpion from a stripe-tailed scorpion, not a scorpion from a mouse.
+
+### Keeping answers fair
+
+The build reports how often the correct answer is the longest choice. Aim for 35% or less (random chance is 25%). When writing new questions, keep the right answer short and give at least one wrong answer real detail.
+
 ### When references change
 
 **Adding a reference:** put the PDF in `C:\Workspace\references`, then ask Claude to "add trivia questions from <file name>." Claude reads it, adds a line to `sources.txt`, writes questions tagged with the new code, checks them against the document, rebuilds and pushes.

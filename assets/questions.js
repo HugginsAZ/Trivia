@@ -137,9 +137,9 @@ window.QUESTIONS = [
   "q": "A WDIIR is evidence of wood-destroying insects and conducive conditions as of when?",
   "a": "The date of the inspection only",
   "w": [
-   "30 days after inspection",
-   "One year after inspection",
-   "Until the home sells"
+   "30 days after the inspection date",
+   "One year after the inspection date",
+   "Until the property sale closes"
   ],
   "e": "The report covers what was visible and accessible on the date of inspection and is not a guarantee afterward.",
   "s": "A.R.S. Title 3, Ch. 20 (Pest Management)"
@@ -243,11 +243,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "An applicator may exclude from a WDIIR areas that are permanently covered or would require what?",
-  "a": "Removing or marring finish work or moving furniture",
+  "a": "Removing or marring finish work, or moving furniture",
   "w": [
-   "A ladder taller than 6 feet",
-   "More than one hour of time",
-   "Customer permission"
+   "Climbing a ladder taller than 6 feet",
+   "Spending more than one hour on the structure",
+   "Entering a room without the owner present"
   ],
   "e": "R3-8-307(C) allows excluding areas behind permanent coverings or that require marring finish or moving items; they must be noted.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -257,9 +257,9 @@ window.QUESTIONS = [
   "q": "What must the applicator note on the WDIIR for any area not inspected?",
   "a": "The area and the reason it was not inspected",
   "w": [
-   "Only the area",
-   "Nothing, if it is a closet",
-   "The customer's initials"
+   "Only the area, with no reason required",
+   "Nothing, as long as it is a closet",
+   "The customer's initials next to the area"
   ],
   "e": "R3-8-307(C) and (F) require noting uninspected areas and structures and the reason.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -267,11 +267,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "May a WDIIR be signed with a signature stamp?",
-  "a": "No; it must be signed by hand or electronically by the inspector",
+  "a": "No; it must be signed by hand or electronically",
   "w": [
-   "Yes, if the QP approves",
-   "Yes, for supplemental reports",
-   "Yes, by office staff"
+   "Yes, if the qualifying party approves it in writing",
+   "Yes, but only on supplemental reports",
+   "Yes, office staff may stamp it for the inspector"
   ],
   "e": "R3-8-501(E) prohibits signature stamps and signatures affixed by others.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -291,11 +291,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "Who may prepare a WDO treatment proposal?",
-  "a": "An applicator certified in WDO management (with required training)",
+  "a": "A WDO-certified applicator with the required training",
   "w": [
-   "Any registered technician",
-   "The office manager",
-   "A licensed contractor"
+   "Any registered technician on the account",
+   "The office manager who schedules the job",
+   "A licensed general contractor on the project"
   ],
   "e": "A.R.S. 3-3632(B) limits proposals to WDO-certified applicators.",
   "s": "A.R.S. Title 3, Ch. 20 (Pest Management)"
@@ -317,9 +317,9 @@ window.QUESTIONS = [
   "q": "Besides the recommended treatment, what must a certified applicator advise the customer about?",
   "a": "Alternative treatments, including IPM methods",
   "w": [
-   "The applicator's commission",
-   "Competitors' prices",
-   "The PMD's phone number only"
+   "The applicator's commission on the sale",
+   "Competitors' prices for the same work",
+   "A list of the company's other open accounts"
   ],
   "e": "A.R.S. 3-3632(C) requires advising of alternatives, including IPM.",
   "s": "A.R.S. Title 3, Ch. 20 (Pest Management)"
@@ -341,9 +341,9 @@ window.QUESTIONS = [
   "q": "If changes are made to an original post-construction treatment proposal, what is required?",
   "a": "A revised written proposal approved before treatment",
   "w": [
-   "A verbal OK from the customer",
-   "A note on the invoice",
-   "Nothing if the price is the same"
+   "A verbal OK from the customer on the day of work",
+   "A note on the invoice after the work is done",
+   "Nothing, as long as the price stays the same"
   ],
   "e": "R3-8-308(I)(4) requires redelivery of a revised proposal approved before treatment.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -365,9 +365,9 @@ window.QUESTIONS = [
   "q": "What material must be used to patch drill holes after a post-construction treatment?",
   "a": "Non-porous, non-cellulose material",
   "w": [
-   "Wood plugs",
-   "Any patch the customer chooses",
-   "Cardboard backer and caulk"
+   "Wood plugs cut to fit each hole",
+   "Any patch material the customer chooses",
+   "Cardboard backer covered with caulk"
   ],
   "e": "R3-8-308(I)(2) requires non-porous, non-cellulose patching.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -375,11 +375,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "Unless the label says otherwise, the exterior soil treatment rate along foundation walls in Arizona is:",
-  "a": "4 gallons per 10 linear feet in a 6-inch-wide trench",
+  "a": "4 gallons per 10 linear feet",
   "w": [
-   "1 gallon per 10 linear feet",
-   "2 gallons per 10 square feet",
-   "4 gallons per 100 linear feet"
+   "1 gallon per 10 linear feet in a 12-inch trench",
+   "2 gallons per 10 square feet of soil surface",
+   "4 gallons per 100 linear feet of foundation"
   ],
   "e": "R3-8-308(I)(3) sets an effective rate of 4 gallons per 10 linear feet.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -401,9 +401,9 @@ window.QUESTIONS = [
   "q": "During a pretreatment, when must the horizontal barrier be established?",
   "a": "Before any concrete slab under roof is poured",
   "w": [
-   "After the slab cures",
-   "At final grade",
-   "Within 30 days of the pour"
+   "After the slab cures, by drilling through it",
+   "At final grade, along with the perimeter",
+   "Within 30 days after the concrete pour"
   ],
   "e": "R3-8-308(D)(1)(a) requires the horizontal barrier before the slab is poured.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -413,9 +413,9 @@ window.QUESTIONS = [
   "q": "Which of these is a critical area during a pretreatment?",
   "a": "Soil around a penetration through the slab",
   "w": [
-   "The roof line",
-   "Interior drywall",
-   "The driveway"
+   "The roof line and attic eaves",
+   "Interior drywall and baseboards",
+   "The driveway apron and sidewalk edges"
   ],
   "e": "Penetrations, abutting slabs, bath traps, stem wall interiors and piers are critical areas (R3-8-308(D)).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -449,9 +449,9 @@ window.QUESTIONS = [
   "q": "When must the pretreatment tag be affixed?",
   "a": "Immediately after completing the pretreatment",
   "w": [
-   "Within 24 hours",
-   "At final grade",
-   "Before the treatment starts"
+   "Within 24 hours of finishing the job",
+   "At final grade, with the perimeter record",
+   "Before the treatment starts, as a notice"
   ],
   "e": "R3-8-308(D)(6) requires affixing the tag immediately after pretreatment.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -509,9 +509,9 @@ window.QUESTIONS = [
   "q": "Where should the record of a final grade treatment be left, if available?",
   "a": "In an unlocked electrical or circuit-breaker box",
   "w": [
-   "Taped to the front door",
-   "In the mailbox",
-   "With a neighbor"
+   "Taped to the front door of the structure",
+   "Mailed to the homeowner within 30 days",
+   "Handed to a neighbor or the site superintendent"
   ],
   "e": "R3-8-308(F)(3) names the unlocked electrical or breaker box.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -533,9 +533,9 @@ window.QUESTIONS = [
   "q": "A subterranean termite warranty may be issued to a builder only if the structure received:",
   "a": "A pretreatment or new-construction treatment",
   "w": [
-   "A WDIIR",
-   "A final grade only",
-   "A visual inspection"
+   "A WDIIR with no evidence of termites",
+   "A final grade treatment only",
+   "A visual inspection by the builder's agent"
   ],
   "e": "R3-8-308(H).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -569,9 +569,9 @@ window.QUESTIONS = [
   "q": "After a third occurrence on the exterior of a 1-2 unit home within 3 years of pretreatment, the licensee must:",
   "a": "Re-treat the entire exterior perimeter free of charge",
   "w": [
-   "Refund the customer",
-   "Fumigate the home",
-   "Install bait stations only"
+   "Refund the original treatment price",
+   "Fumigate the entire home at no charge",
+   "Install bait stations only around the affected area"
   ],
   "e": "R3-8-309(D).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -591,11 +591,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "If a customer refuses a required re-treatment, what must the licensee obtain?",
-  "a": "The customer's printed name and dated signature on a refusal document",
+  "a": "The customer's printed name and dated signature",
   "w": [
-   "A verbal refusal",
-   "An email from the agent",
-   "Nothing"
+   "A verbal refusal noted in the account",
+   "An email from the customer's real estate agent",
+   "Nothing; a refusal ends the obligation"
   ],
   "e": "R3-8-309(I).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -605,9 +605,9 @@ window.QUESTIONS = [
   "q": "If you arrive for a warranty re-treatment and find no termite evidence, may you charge a trip fee?",
   "a": "Yes, a reasonable amount for the trip",
   "w": [
-   "No, never",
-   "Only the full treatment price",
-   "Only after 3 trips"
+   "No, the trip must always be free",
+   "Yes, but only the full treatment price",
+   "Only after the third trip to the property"
   ],
   "e": "R3-8-309(G).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -617,9 +617,9 @@ window.QUESTIONS = [
   "q": "Who must be notified at least 72 hours before a pesticide application at a school?",
   "a": "The school (or child care facility)",
   "w": [
-   "Parents directly",
-   "The fire department",
-   "The PMD"
+   "Parents of enrolled children directly",
+   "The local fire department and police",
+   "The PMD and the county health department"
   ],
   "e": "A.R.S. 3-3606(B).",
   "s": "A.R.S. Title 3, Ch. 20 (Pest Management)"
@@ -629,9 +629,9 @@ window.QUESTIONS = [
   "q": "Who may apply pesticides at a school or child care facility in Arizona?",
   "a": "Only a certified applicator",
   "w": [
-   "Any registered applicator",
-   "School custodians",
-   "Anyone with a label"
+   "Any registered applicator under supervision",
+   "School custodians trained by the district",
+   "Anyone following the product label"
   ],
   "e": "A.R.S. 3-3606(A).",
   "s": "A.R.S. Title 3, Ch. 20 (Pest Management)"
@@ -663,11 +663,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "Which application at a school is exempt from 72-hour notice?",
-  "a": "Category III or IV gel bait in a crack inaccessible to children",
+  "a": "Category III or IV gel bait in a crack children can't reach",
   "w": [
-   "Residual perimeter spray",
-   "Fogging a classroom",
-   "Granules on the playground"
+   "Residual perimeter spray around buildings",
+   "Fogging a classroom over the weekend",
+   "Granular insecticide on the playground turf"
   ],
   "e": "Exemptions include tamper-resistant or inaccessible baits, disinfectants and personal repellents (A.R.S. 3-3606(C)).",
   "s": "A.R.S. Title 3, Ch. 20 (Pest Management)"
@@ -713,9 +713,9 @@ window.QUESTIONS = [
   "q": "What happens if a business licensee's proof of financial security expires?",
   "a": "The license is automatically suspended",
   "w": [
-   "A $100 fine",
-   "30-day grace period",
-   "Nothing until renewal"
+   "A $100 fine for each day it lapses",
+   "A 30-day grace period begins",
+   "Nothing until the next license renewal"
   ],
   "e": "A.R.S. 3-3615(E).",
   "s": "A.R.S. Title 3, Ch. 20 (Pest Management)"
@@ -771,11 +771,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "An applicator who teaches an approved CEU course can earn how much credit?",
-  "a": "One CEU per hour taught, once per calendar year",
+  "a": "One CEU per hour taught, once a year",
   "w": [
-   "Double credit",
-   "No credit",
-   "Half credit"
+   "Double credit for each hour taught",
+   "No credit; only attendees earn CEUs",
+   "Half credit for each hour taught"
   ],
   "e": "R3-8-215(E).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -845,9 +845,9 @@ window.QUESTIONS = [
   "q": "Which work requires IMMEDIATE (on-site) supervision of an uncertified applicator?",
   "a": "Wood-destroying organism treatment",
   "w": [
-   "Ant baiting",
-   "General pest perimeter spray",
-   "Rodent trapping"
+   "Ant baiting with containerized baits",
+   "General pest perimeter spraying",
+   "Rodent trapping with snap traps"
   ],
   "e": "Immediate supervision is required for WDO treatment, aquatic, fumigation, RUPs and EUP pesticides (R3-8-201).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -857,9 +857,9 @@ window.QUESTIONS = [
   "q": "Who must be certified to work at schools, health care institutions or food-handling establishments?",
   "a": "The individual providing the service",
   "w": [
-   "Only the QP",
-   "Only the branch supervisor",
-   "No one"
+   "Only the qualifying party",
+   "Only the branch supervisor on duty",
+   "No one, if the work is supervised"
   ],
   "e": "R3-8-201(C)(4).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -869,9 +869,9 @@ window.QUESTIONS = [
   "q": "A person using a dog to find bed bugs or termites in Arizona must be:",
   "a": "A certified applicator in that category",
   "w": [
-   "Exempt from licensing",
-   "A registered dog handler",
-   "A veterinarian"
+   "Exempt from licensing because no pesticide is used",
+   "A registered dog handler with the county",
+   "A veterinarian or vet tech"
   ],
   "e": "R3-8-201(C)(5).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -893,9 +893,9 @@ window.QUESTIONS = [
   "q": "A business that only uses exempt devices must include what phrase in ads?",
   "a": "Not licensed to apply pesticides",
   "w": [
-   "State Certified",
-   "Eco-friendly",
-   "Chemical-free guaranteed"
+   "State Certified Pest Professional",
+   "Eco-friendly pest solutions",
+   "Chemical-free results guaranteed"
   ],
   "e": "R3-8-304(B).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -905,8 +905,8 @@ window.QUESTIONS = [
   "q": "Which device is exempt from licensure and registration under R3-8-304?",
   "a": "Mechanical traps used without a pesticide",
   "w": [
-   "Bait stations with rodenticide",
-   "Foggers",
+   "Bait stations loaded with rodenticide",
+   "Total-release foggers",
    "Termite bait systems"
   ],
   "e": "Exempt devices include barriers, removal equipment, mechanical traps without pesticide, raptors and firearms.",
@@ -941,9 +941,9 @@ window.QUESTIONS = [
   "q": "Which item is required on every Arizona service vehicle?",
   "a": "An uncontaminated change of clothing",
   "w": [
-   "A fire hose",
-   "A first-aid nurse kit with sutures",
-   "A respirator for each customer"
+   "A fire hose and spray nozzle",
+   "A first-aid kit with sutures and splints",
+   "A spare respirator for each customer"
   ],
   "e": "R3-8-305(7).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -965,9 +965,9 @@ window.QUESTIONS = [
   "q": "When must written notice be given to a customer after an application?",
   "a": "Immediately following the application",
   "w": [
-   "Within 24 hours",
-   "Within 5 business days",
-   "Only on request"
+   "Within 24 hours of the service",
+   "Within 5 business days of the service",
+   "Only when the customer asks for one"
   ],
   "e": "R3-8-306(A); it may be given electronically.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -1001,9 +1001,9 @@ window.QUESTIONS = [
   "q": "Specimen labels and SDSs must be kept as long as:",
   "a": "The pesticide is used by the business",
   "w": [
-   "1 year",
+   "1 year from purchase",
    "3 years after purchase",
-   "Until the label changes"
+   "Until the label is revised"
   ],
   "e": "R3-8-503(B)(1).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -1013,9 +1013,9 @@ window.QUESTIONS = [
   "q": "QP training records must be kept for how long?",
   "a": "3 years, including after employment ends",
   "w": [
-   "1 year",
+   "1 year from the date of training",
    "Until employment ends",
-   "5 years"
+   "5 years from the date of hire"
   ],
   "e": "R3-8-502(C).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -1049,9 +1049,9 @@ window.QUESTIONS = [
   "q": "Which agency must be notified immediately of a bulk release on a public highway?",
   "a": "Arizona Department of Public Safety Duty Office",
   "w": [
-   "EPA Region 9",
-   "County Sheriff only",
-   "The PMD by mail"
+   "EPA Region 9 regional office",
+   "The county sheriff's office only",
+   "The PMD, by written letter"
   ],
   "e": "R3-8-504(B)(1).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -1062,8 +1062,8 @@ window.QUESTIONS = [
   "a": "A lock and a posted warning sign",
   "w": [
    "A window facing the street",
-   "A refrigerator",
-   "A sink with garbage disposal"
+   "A refrigerator for heat-sensitive products",
+   "A sink with a garbage disposal"
   ],
   "e": "R3-8-303(B)-(C).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -1071,11 +1071,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "What fire protection is required at a pesticide storage area, including vehicles?",
-  "a": "A charged fire extinguisher or suppression system suited to the pesticides",
+  "a": "A charged fire extinguisher or suppression system",
   "w": [
-   "A garden hose",
+   "A garden hose connected at all times",
    "A bucket of sand only",
-   "None if under 5 gallons"
+   "Nothing, if less than 5 gallons is stored"
   ],
   "e": "R3-8-303(E)(2).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -1083,11 +1083,11 @@ window.QUESTIONS = [
  {
   "c": "Arizona Laws & Rules",
   "q": "A service container must bear a label with which information?",
-  "a": "Business name, address and phone, plus label details",
+  "a": "Business name, address and phone, plus label information",
   "w": [
-   "Only the product name",
-   "Only the technician's initials",
-   "Nothing if used the same day"
+   "Only the product name written in marker",
+   "Only the technician's initials and the date",
+   "Nothing, if the mix is used the same day"
   ],
   "e": "R3-8-302(C).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -1109,9 +1109,9 @@ window.QUESTIONS = [
   "q": "A WDIIR is required in Arizona for what transactions (per course notes)?",
   "a": "The sale and refinancing of a property",
   "w": [
-   "Any rental",
-   "Building permits",
-   "Homeowner insurance"
+   "Any residential rental agreement",
+   "Building permits and remodels",
+   "Homeowner insurance renewals"
   ],
   "e": "The termite manual notes WDIIRs are required for sale and refinancing.",
   "s": "Termite Training Manual"
@@ -1167,11 +1167,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What is the legal status of a pesticide label?",
-  "a": "It is a legal document; the label is the law",
+  "a": "It is a legal document: the label is the law",
   "w": [
-   "A suggestion",
-   "A marketing tool",
-   "Only binding for restricted-use products"
+   "A set of suggestions the applicator may adjust",
+   "A marketing tool written by the manufacturer",
+   "Binding only for restricted-use products"
   ],
   "e": "Using a pesticide inconsistent with its labeling violates FIFRA.",
   "s": "Core / National CORE Manual"
@@ -1191,7 +1191,7 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "Which signal word indicates the highest acute toxicity (Category I)?",
-  "a": "DANGER (often with POISON and skull and crossbones)",
+  "a": "DANGER",
   "w": [
    "WARNING",
    "CAUTION",
@@ -1265,9 +1265,9 @@ window.QUESTIONS = [
   "q": "Which statement must appear on every pesticide label?",
   "a": "Keep Out of Reach of Children",
   "w": [
-   "Made in USA",
-   "Use Gloves",
-   "Organic Approved"
+   "Use Only as Directed by a Professional",
+   "Wear Gloves When Handling",
+   "Store Below 90 Degrees"
   ],
   "e": "KOROC is required on all pesticide labels.",
   "s": "Core / National CORE Manual"
@@ -1275,11 +1275,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What does the EPA Registration Number identify?",
-  "a": "The registered product and its registrant",
+  "a": "The registered product",
   "w": [
-   "The manufacturing plant",
-   "The batch",
-   "The state license"
+   "The plant where it was made",
+   "The production batch",
+   "The state license number"
   ],
   "e": "The EPA Reg. No. identifies the product; the Est. No. identifies the plant.",
   "s": "Core / National CORE Manual"
@@ -1287,11 +1287,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What does the EPA Establishment Number identify?",
-  "a": "The facility where the product was made",
+  "a": "The facility where it was made",
   "w": [
-   "The product's toxicity",
-   "The applicator",
-   "The state registration"
+   "The product's toxicity category",
+   "The applicator who bought it",
+   "The state registration number"
   ],
   "e": "The establishment number identifies the producing facility.",
   "s": "Core / National CORE Manual"
@@ -1383,11 +1383,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "Why can mixers use reduced PPE with intact water-soluble packets?",
-  "a": "They qualify as a closed mixing/loading system",
+  "a": "Intact packets count as a closed mixing system",
   "w": [
-   "They are non-toxic",
-   "The label allows no PPE at all",
-   "They are restricted use"
+   "The active ingredient is non-toxic until it dissolves",
+   "The label exempts all handlers from wearing PPE",
+   "Water-soluble film neutralizes the active ingredient"
   ],
   "e": "Intact WSPs qualify as closed systems under 40 CFR 170.607(d).",
   "s": "Premise 75 label"
@@ -1395,11 +1395,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "When must Premise 75 handlers wear protective eyewear?",
-  "a": "In non-ventilated spaces or when rodding or sub-slab injecting",
+  "a": "In non-ventilated spaces or when rodding or injecting",
   "w": [
-   "Only when mixing",
-   "Never",
-   "Only outdoors"
+   "Only while mixing in the spray tank outdoors",
+   "Never; eyewear is optional with this product",
+   "Only when applying outdoors in windy conditions"
   ],
   "e": "The label requires eyewear for non-ventilated spaces and rodding/sub-slab injection.",
   "s": "Premise 75 label"
@@ -1409,9 +1409,9 @@ window.QUESTIONS = [
   "q": "Premise 75 vertical barrier rate along foundations:",
   "a": "4 gallons per 10 linear feet per foot of depth",
   "w": [
-   "1 gallon per 10 linear feet",
-   "2 gallons per 100 linear feet",
-   "4 gallons per square foot"
+   "1 gallon per 10 linear feet regardless of depth",
+   "2 gallons per 100 linear feet per foot of depth",
+   "4 gallons per 10 square feet of trench surface"
   ],
   "e": "The label calls for 4 gallons of solution per 10 linear feet per foot of depth.",
   "s": "Premise 75 label"
@@ -1434,8 +1434,8 @@ window.QUESTIONS = [
   "a": "Twice the concentration in 2 gallons",
   "w": [
    "Half the concentration in 8 gallons",
-   "Skipping that section",
-   "Using foam only"
+   "Skipping that section of the foundation",
+   "Switching that section to foam only"
   ],
   "e": "e.g., 2 gallons of 0.1% delivers the same as 4 gallons of 0.05%.",
   "s": "Premise 75 label"
@@ -1455,11 +1455,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "How deep should rodding go along a foundation per the Premise 75 label?",
-  "a": "To the top of the footing or a minimum of 4 feet",
+  "a": "To the top of the footing, or at least 4 feet",
   "w": [
-   "6 inches",
-   "1 foot",
-   "10 feet"
+   "6 inches below the soil surface",
+   "1 foot below grade, never deeper",
+   "10 feet or until water is reached"
   ],
   "e": "Rod to the top of the footer, or at least 4 feet, or per state rules.",
   "s": "Premise 75 label"
@@ -1469,8 +1469,8 @@ window.QUESTIONS = [
   "q": "How wide and deep should the trench be along an outside foundation for Premise 75?",
   "a": "About 6 inches wide and 6 inches deep",
   "w": [
-   "1 inch by 1 inch",
-   "2 feet wide",
+   "1 inch wide and 1 inch deep",
+   "2 feet wide and 6 inches deep",
    "12 inches wide and 24 inches deep"
   ],
   "e": "The label calls for a trench about 6 inches wide and 6 inches deep.",
@@ -1481,9 +1481,9 @@ window.QUESTIONS = [
   "q": "How close to a well may you rod or trench with Premise 75?",
   "a": "No closer than 5 feet",
   "w": [
-   "Directly next to it",
-   "1 foot",
-   "50 feet"
+   "Directly next to it, if rodding",
+   "At least 1 foot away",
+   "At least 50 feet away by any method"
   ],
   "e": "Do not apply within 5 feet of a well or cistern by rodding, trenching or backfill.",
   "s": "Premise 75 label"
@@ -1503,11 +1503,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "When may retreatment for subterranean termites be done under the Premise 75 label?",
-  "a": "Only with evidence of reinfestation, disruption, or breakdown of the treated zone",
+  "a": "Only with evidence of reinfestation or a broken treated zone",
   "w": [
-   "Every year",
-   "Whenever the customer asks",
-   "Every 5 years automatically"
+   "Every year on the treatment anniversary date",
+   "Whenever the customer asks for peace of mind",
+   "Automatically every 5 years after the first treatment"
   ],
   "e": "Retreatment requires clear evidence of reinfestation or barrier disruption/breakdown.",
   "s": "Premise 75 label"
@@ -1529,8 +1529,8 @@ window.QUESTIONS = [
   "q": "Premise 75 is highly toxic to which group?",
   "a": "Aquatic invertebrates",
   "w": [
-   "Birds only",
-   "Dogs",
+   "Birds only, especially songbirds",
+   "Dogs and cats",
    "Earthworms only"
   ],
   "e": "The environmental hazards statement warns it is highly toxic to aquatic invertebrates.",
@@ -1541,9 +1541,9 @@ window.QUESTIONS = [
   "q": "Why does the Premise label restrict applications to blooming plants?",
   "a": "Imidacloprid is toxic to bees",
   "w": [
-   "It burns flowers",
-   "It attracts wasps",
-   "It stains petals"
+   "It burns the flower petals",
+   "It attracts wasps to the blooms",
+   "It stains the petals yellow"
   ],
   "e": "It is highly toxic to bees exposed through residues or drift.",
   "s": "Premise 75 label"
@@ -1555,7 +1555,7 @@ window.QUESTIONS = [
   "w": [
    "Extra concentrated",
    "Environmental control",
-   "Encapsulated compound"
+   "Encapsulated compound liquid"
   ],
   "e": "ECs contain solvent and emulsifier and form a milky mix in water.",
   "s": "Core / National CORE Manual"
@@ -1587,11 +1587,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What is a microencapsulated (ME/CS) formulation?",
-  "a": "Active ingredient enclosed in tiny capsules",
+  "a": "Active ingredient sealed in tiny capsules",
   "w": [
-   "A gas",
-   "A pellet bait",
-   "A dust in a bellows"
+   "A gas released from a pressurized can",
+   "A pellet bait for rodents",
+   "A dust applied with a bellows duster"
   ],
   "e": "Capsules slow release and can reduce dermal hazard.",
   "s": "Core / National CORE Manual"
@@ -1635,11 +1635,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What is an adjuvant?",
-  "a": "A material added to improve performance of a pesticide mix",
+  "a": "A material added to improve a pesticide mix",
   "w": [
-   "A type of pest",
-   "An inert carrier gas",
-   "A legal label section"
+   "A pest that feeds on other pests",
+   "An inert carrier gas in an aerosol",
+   "The legal section of a pesticide label"
   ],
   "e": "Surfactants, stickers and spreaders are adjuvants.",
   "s": "Core / National CORE Manual"
@@ -1649,9 +1649,9 @@ window.QUESTIONS = [
   "q": "What is a surfactant?",
   "a": "A surface-active agent that helps spray wet and spread",
   "w": [
-   "A fumigant",
-   "A thickener only",
-   "A rodent bait"
+   "A fumigant used to treat soil before planting",
+   "A thickener that reduces spray drift only",
+   "A rodent bait that is attractive to mice"
   ],
   "e": "Surfactants reduce surface tension.",
   "s": "Core / National CORE Manual"
@@ -1659,11 +1659,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What does \"restricted use pesticide\" (RUP) mean?",
-  "a": "Only certified applicators or those under their supervision may buy and use it",
+  "a": "Only certified applicators or people they supervise may use it",
   "w": [
-   "It may only be used indoors",
-   "It is banned",
-   "It requires no PPE"
+   "It may only be used indoors in sealed rooms",
+   "It has been banned from sale in the U.S.",
+   "It requires no PPE because it is low risk"
   ],
   "e": "RUPs pose greater risk and are limited to certified applicators.",
   "s": "Core / National CORE Manual"
@@ -1671,11 +1671,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "Where on a label do you find first aid instructions?",
-  "a": "In the precautionary statements/first aid section",
+  "a": "In the precautionary and first aid statements",
   "w": [
-   "On the product name panel only",
-   "In the storage section",
-   "On the EPA website only"
+   "Only on the product name panel",
+   "In the storage and disposal section",
+   "Only on the EPA website, not the label"
   ],
   "e": "First aid statements appear in the precautionary area.",
   "s": "Core / National CORE Manual"
@@ -1695,11 +1695,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "A \"Restricted-Entry Interval\" (REI) is:",
-  "a": "The time after application before workers may enter without PPE",
+  "a": "The time before workers may enter without PPE",
   "w": [
-   "The time to mix the product",
-   "The interval between purchases",
-   "The shelf life"
+   "The time needed to mix the product properly",
+   "The interval between pesticide purchases",
+   "The shelf life of the product once opened"
   ],
   "e": "REIs appear on agricultural-use labels under the WPS.",
   "s": "Worker Protection Standard manual"
@@ -1707,7 +1707,7 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What is an SDS?",
-  "a": "Safety Data Sheet with hazard, handling and emergency information",
+  "a": "Safety Data Sheet",
   "w": [
    "Standard Dilution Schedule",
    "Service Delivery Slip",
@@ -1719,11 +1719,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "Which label item is the \"inert\" or \"other\" ingredients?",
-  "a": "Everything in the product that is not an active ingredient",
+  "a": "Everything that is not an active ingredient",
   "w": [
-   "Ingredients that are harmless",
-   "Only water",
-   "Only the solvent"
+   "Ingredients proven to be harmless to people",
+   "Only the water in the product",
+   "Only the solvent that carries the active ingredient"
   ],
   "e": "Other ingredients are not necessarily non-toxic.",
   "s": "Core / National CORE Manual"
@@ -1731,11 +1731,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What is a \"supplemental label\"?",
-  "a": "Additional labeling with extra uses or directions that must be followed",
+  "a": "Extra labeling with uses or directions that must be followed",
   "w": [
-   "An advertising flyer",
-   "A label with no legal force",
-   "A state permit"
+   "An advertising flyer that comes with the product",
+   "A label with no legal force behind it",
+   "A state permit to buy restricted products"
   ],
   "e": "Supplemental labeling has the same legal force as the main label.",
   "s": "Core / National CORE Manual"
@@ -1743,11 +1743,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "A FIFRA Section 24(c) registration is:",
-  "a": "A special local need registration issued by a state",
+  "a": "A special local need registration by a state",
   "w": [
-   "An emergency exemption",
-   "An experimental use permit",
-   "A federal ban"
+   "An emergency exemption granted for a pest outbreak",
+   "An experimental use permit for field trials",
+   "A federal ban on a product's use"
   ],
   "e": "24(c) lets states register additional uses for local needs.",
   "s": "Core / National CORE Manual"
@@ -1757,7 +1757,7 @@ window.QUESTIONS = [
   "q": "A FIFRA Section 18 is:",
   "a": "An emergency exemption",
   "w": [
-   "A local need label",
+   "A special local need label",
    "A pesticide ban",
    "An import permit"
   ],
@@ -1769,9 +1769,9 @@ window.QUESTIONS = [
   "q": "How much 100% active product makes 1 gallon of a 0.2% solution (approx.)?",
   "a": "About 0.26 fluid ounce",
   "w": [
-   "2.6 ounces",
-   "26 ounces",
-   "1 cup"
+   "About 2.6 fluid ounces",
+   "About 26 fluid ounces",
+   "About 1 cup"
   ],
   "e": "128 oz x 0.002 = 0.256 oz of 100% material; adjust for the product's actual percent.",
   "s": "Pest Training Manual"
@@ -1779,11 +1779,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "Formula for amount of concentrate needed:",
-  "a": "Desired % x gallons of mix ÷ % active in concentrate",
+  "a": "Desired % x gallons ÷ % active",
   "w": [
-   "Gallons ÷ desired %",
-   "% active x 100",
-   "Label rate ÷ 2"
+   "Gallons of mix ÷ desired percentage",
+   "Percent active ingredient x 100",
+   "Label rate ÷ 2, then x gallons"
   ],
   "e": "This proportion is used for all dilution calculations.",
   "s": "Core / National CORE Manual"
@@ -1803,11 +1803,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "How do insect growth regulators (IGRs) work?",
-  "a": "They disrupt molting or development so insects can't mature or reproduce",
+  "a": "They disrupt molting so insects can't mature",
   "w": [
-   "They paralyze the nervous system",
-   "They dehydrate the insect",
-   "They smother the insect"
+   "They paralyze the insect's nervous system on contact",
+   "They dry out the insect's waxy outer layer",
+   "They smother the insect by blocking its spiracles"
   ],
   "e": "IGRs like hydroprene and pyriproxyfen are juvenile hormone mimics or chitin inhibitors.",
   "s": "Core / National CORE Manual"
@@ -1851,11 +1851,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "What is a \"nonrepellent\" termiticide?",
-  "a": "One termites cannot detect, so they contact and spread it",
+  "a": "One termites can't detect, so they contact and spread it",
   "w": [
-   "One that smells strongly",
-   "One that only repels",
-   "A physical barrier"
+   "One with a strong odor that drives termites away",
+   "One that only repels termites without killing",
+   "A physical barrier such as sand or mesh"
   ],
   "e": "Nonrepellents like imidacloprid and fipronil are undetectable to termites.",
   "s": "Truman's Guide Ch. 7"
@@ -1865,9 +1865,9 @@ window.QUESTIONS = [
   "q": "Pesticides with the same mode of action should be rotated with others because:",
   "a": "Repeated use selects for resistance",
   "w": [
-   "It saves money",
-   "Labels require monthly changes",
-   "It reduces odor"
+   "It saves money by using up older stock",
+   "Labels require a new product every month",
+   "It reduces odor complaints from customers"
   ],
   "e": "Rotating modes of action slows resistance.",
   "s": "Core / National CORE Manual"
@@ -1877,9 +1877,9 @@ window.QUESTIONS = [
   "q": "A \"pesticide\" under FIFRA includes products intended to:",
   "a": "Prevent, destroy, repel or mitigate pests",
   "w": [
-   "Clean floors only",
-   "Fertilize plants",
-   "Kill bacteria on skin only"
+   "Clean floors and counters only",
+   "Fertilize lawns and plants",
+   "Kill bacteria on human skin only"
   ],
   "e": "Repellents and plant regulators are also pesticides.",
   "s": "Core / National CORE Manual"
@@ -1887,11 +1887,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "Can you apply a pesticide to a site not listed on the label?",
-  "a": "No, unless an exception applies (e.g., FIFRA 2(ee) allowances)",
+  "a": "No, unless an exception like FIFRA 2(ee) applies",
   "w": [
-   "Yes, if the pest is listed",
-   "Yes, at half rate",
-   "Yes, with customer consent"
+   "Yes, if the target pest is listed on the label",
+   "Yes, if you apply it at half the labeled rate",
+   "Yes, if the customer gives written consent"
   ],
   "e": "Sites must be on the label; 2(ee) allows some deviations like lower rates but not unlisted sites.",
   "s": "Core / National CORE Manual"
@@ -1899,11 +1899,11 @@ window.QUESTIONS = [
  {
   "c": "Labels & Formulations",
   "q": "Under FIFRA 2(ee), which deviation is allowed?",
-  "a": "Applying at a lower rate than labeled (except termiticides in AZ)",
+  "a": "Applying below the label rate (except AZ termiticides)",
   "w": [
-   "Applying at a higher rate",
-   "Applying to an unlisted site",
-   "Ignoring PPE"
+   "Applying above the label rate if pests persist",
+   "Applying to a site that is not on the label",
+   "Skipping PPE when the label allows it"
   ],
   "e": "2(ee) allows lower rates and unlisted pests, unless the label prohibits; Arizona forbids less than label rate for termiticides.",
   "s": "Core / National CORE Manual"
@@ -1911,11 +1911,11 @@ window.QUESTIONS = [
  {
   "c": "Safety, PPE & Toxicity",
   "q": "What are the four main routes by which pesticides enter the body?",
-  "a": "Dermal, oral, inhalation and ocular (eyes)",
+  "a": "Dermal, oral, inhalation and eyes",
   "w": [
-   "Hair, nails, teeth and skin",
-   "Blood, bone, liver and kidney",
-   "Only skin and mouth"
+   "Dermal, oral, inhalation and hair follicles",
+   "Skin, blood, bone and lymph",
+   "Oral, nasal, ear canal and scalp"
   ],
   "e": "These four routes of exposure are basic Core material.",
   "s": "Core / National CORE Manual"
@@ -1925,9 +1925,9 @@ window.QUESTIONS = [
   "q": "Which route of exposure is the most common for pesticide applicators?",
   "a": "Dermal (skin)",
   "w": [
-   "Oral",
-   "Inhalation",
-   "Injection"
+   "Inhalation of spray mist",
+   "Oral, from eating on the job",
+   "Ocular, from splashes"
   ],
   "e": "Most applicator exposure is through the skin, especially hands and forearms.",
   "s": "Core / National CORE Manual"
@@ -1937,45 +1937,45 @@ window.QUESTIONS = [
   "q": "Which body area absorbs pesticides fastest?",
   "a": "Genital (scrotal) area",
   "w": [
-   "Palm of hand",
+   "Palm of the hand",
    "Forearm",
-   "Bottom of foot"
+   "Sole of the foot"
   ],
   "e": "The scrotal area absorbs pesticides many times faster than the forearm.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Hazard is a combination of:",
+  "q": "Hazard (risk) is a combination of:",
   "a": "Toxicity and exposure",
   "w": [
-   "Price and volume",
-   "Odor and color",
-   "Signal word and brand"
+   "Toxicity and the signal word size",
+   "Formulation and container size",
+   "Odor strength and application rate"
   ],
-  "e": "Hazard (risk) = toxicity x exposure; lowering exposure lowers risk.",
+  "e": "Hazard = toxicity x exposure; lowering exposure lowers risk.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
   "q": "What is acute toxicity?",
-  "a": "Harm from a single, short-term exposure",
+  "a": "Harm from one short-term exposure",
   "w": [
-   "Harm from years of exposure",
-   "Damage to the environment",
-   "Toxicity to fish only"
+   "Harm that appears only after years of exposure",
+   "Damage to wildlife and water",
+   "Toxicity measured only in fish"
   ],
-  "e": "Acute effects appear soon after one exposure.",
+  "e": "Acute effects appear soon after a single exposure.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
   "q": "What is chronic toxicity?",
-  "a": "Harm from repeated exposure over a long time",
+  "a": "Harm from repeated exposure over time",
   "w": [
-   "A single large dose",
-   "An allergic reaction only",
-   "Eye irritation"
+   "Harm from one large splash",
+   "An allergic skin rash only",
+   "Irritation that clears within an hour"
   ],
   "e": "Chronic effects develop with long-term, repeated exposure.",
   "s": "Core / National CORE Manual"
@@ -1983,7 +1983,7 @@ window.QUESTIONS = [
  {
   "c": "Safety, PPE & Toxicity",
   "q": "Which glove material should you generally avoid for pesticide handling?",
-  "a": "Cotton, leather or canvas",
+  "a": "Leather or cotton",
   "w": [
    "Nitrile",
    "Neoprene",
@@ -1994,98 +1994,98 @@ window.QUESTIONS = [
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "When handling pesticides overhead, how should glove cuffs be worn?",
-  "a": "Turned up (cuffed) to catch drips, with sleeves over the gloves for normal work",
+  "q": "When spraying overhead, how should chemical-resistant gloves be worn?",
+  "a": "Cuffed at the top to catch drips",
   "w": [
-   "Tucked into sleeves always",
-   "Removed",
-   "Taped shut"
+   "Tucked under the shirt sleeves",
+   "Taken off for better grip",
+   "Doubled with cotton liners inside"
   ],
-  "e": "For overhead work, cuff gloves to prevent runoff down your arms.",
+  "e": "For overhead work, cuff gloves so spray doesn't run down your arms.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Should pants legs go inside or outside chemical-resistant boots?",
+  "q": "Where should pant legs go when wearing chemical-resistant boots?",
   "a": "Outside the boots",
   "w": [
-   "Inside the boots",
-   "Either way",
-   "Pants should be rolled up"
+   "Tucked inside the boots",
+   "Rolled up above the boots",
+   "Either way; it makes no difference"
   ],
   "e": "Pants over boots keep spills from running into the boots.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "How should pesticide-contaminated clothing be laundered?",
-  "a": "Separately from family laundry, hot water, heavy-duty detergent",
+  "q": "How should pesticide-contaminated work clothing be laundered?",
+  "a": "Separately, in hot water with heavy-duty detergent",
   "w": [
-   "With the family wash in cold water",
-   "Dry-cleaned only",
-   "Air-dried and reworn"
+   "With the family wash on a cold, gentle cycle",
+   "Dry-cleaned along with regular office clothing",
+   "Rinsed with a hose in the yard and air-dried"
   ],
   "e": "Wash separately and run an empty cycle afterward.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What should you do with clothing heavily soaked with a concentrated pesticide?",
-  "a": "Discard it properly; do not launder",
+  "q": "What should you do with clothing soaked by a pesticide concentrate?",
+  "a": "Throw it away properly",
   "w": [
-   "Wash it twice",
-   "Hang it in the sun",
-   "Soak it in bleach and reuse"
+   "Wash it twice in hot water",
+   "Hang it in the sun for a day",
+   "Soak it in bleach and wear it again"
   ],
-  "e": "Heavily contaminated clothing cannot be reliably cleaned.",
+  "e": "Heavily contaminated clothing can't be reliably cleaned.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What respirator type uses cartridges to remove vapors?",
-  "a": "Air-purifying respirator with organic vapor cartridges",
+  "q": "Which respirator removes vapors using cartridges?",
+  "a": "Cartridge respirator with organic vapor cartridges",
   "w": [
-   "Dust mask only",
-   "SCBA",
-   "Surgical mask"
+   "Paper dust mask rated for nuisance dust",
+   "Surgical mask",
+   "Bandana or neck gaiter"
   ],
-  "e": "Chemical cartridge respirators filter vapors; they don't supply oxygen.",
+  "e": "Chemical cartridge respirators filter vapors; they do not supply oxygen.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "When must a supplied-air respirator or SCBA be used?",
-  "a": "In oxygen-deficient atmospheres or with fumigants at high concentrations",
+  "q": "When is a supplied-air respirator or SCBA required?",
+  "a": "In low-oxygen air or high fumigant concentrations",
   "w": [
-   "Whenever spraying outdoors",
-   "For all dusts",
-   "Never in pest control"
+   "Any time you spray outdoors in the summer heat",
+   "Whenever you apply a dust formulation indoors",
+   "Only when mixing more than five gallons of concentrate"
   ],
-  "e": "Air-purifying respirators cannot supply oxygen.",
+  "e": "Air-purifying respirators can't supply oxygen.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Before using a tight-fitting respirator, an applicator should be:",
+  "q": "Before wearing a tight-fitting respirator, an applicator must be:",
   "a": "Medically cleared and fit-tested",
   "w": [
-   "Over 30 years old",
-   "Clean shaven only once a year",
-   "Certified in fumigation"
+   "At least 21 years old",
+   "Certified in the fumigation category",
+   "Trained by the manufacturer in person"
   ],
-  "e": "Fit tests and medical evaluation are required by OSHA and WPS for respirator users.",
+  "e": "Fit tests and medical evaluation are required for respirator users.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Facial hair under a respirator seal:",
-  "a": "Prevents a proper seal",
+  "q": "How does a beard affect a tight-fitting respirator?",
+  "a": "It prevents a proper seal",
   "w": [
-   "Improves comfort with no effect",
-   "Is required",
-   "Only matters for SCBA"
+   "It improves the seal",
+   "It only matters for SCBA units",
+   "It has no effect if the straps are tight"
   ],
-  "e": "Beards break the face seal on tight-fitting respirators.",
+  "e": "Facial hair breaks the face seal.",
   "s": "Core / National CORE Manual"
  },
  {
@@ -2093,23 +2093,23 @@ window.QUESTIONS = [
   "q": "How long should you flush an eye exposed to pesticide?",
   "a": "At least 15 minutes",
   "w": [
-   "30 seconds",
-   "2 minutes",
-   "1 hour"
+   "About 1 minute",
+   "Until it stops stinging",
+   "5 minutes, then apply eye drops"
   ],
   "e": "Flush with clean water for at least 15 minutes.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What is the first step if a pesticide is spilled on your skin?",
-  "a": "Remove contaminated clothing and wash skin with soap and water",
+  "q": "What is the first step if pesticide spills on your skin?",
+  "a": "Remove soaked clothing and wash with soap and water",
   "w": [
-   "Wipe it with a dry rag and keep working",
-   "Apply lotion",
-   "Wait for symptoms"
+   "Wipe it off with a dry rag and keep working",
+   "Rub on lotion to keep the skin from drying out",
+   "Wait 30 minutes to see whether symptoms appear"
   ],
-  "e": "Speed of decontamination is critical to reduce absorption.",
+  "e": "Fast decontamination reduces absorption.",
   "s": "Core / National CORE Manual"
  },
  {
@@ -2118,118 +2118,118 @@ window.QUESTIONS = [
   "a": "Control, Contain, Clean up",
   "w": [
    "Call, Clean, Cover",
-   "Contain, Cover, Cancel",
+   "Contain, Cover, Collect",
    "Check, Count, Call"
   ],
-  "e": "First control the source, then contain it, then clean it up.",
+  "e": "First stop the source, then contain the spill, then clean it up.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What absorbent materials are commonly used to contain a liquid spill?",
-  "a": "Cat litter, clay, sawdust or commercial absorbents",
+  "q": "Which material is commonly used to absorb a liquid pesticide spill?",
+  "a": "Cat litter or clay absorbent",
   "w": [
-   "Water",
+   "Water from a hose",
    "Bleach",
-   "Paper towels only"
+   "Paper towels from the customer"
   ],
-  "e": "Absorb the spill, sweep it up and place in a container for disposal.",
+  "e": "Absorb the spill, sweep it up and containerize it for disposal.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
   "q": "Should you hose down a pesticide spill with water?",
-  "a": "No, it spreads the contamination",
+  "a": "No",
   "w": [
-   "Yes, always",
-   "Only on concrete",
-   "Only for dusts"
+   "Yes, always, to dilute it",
+   "Yes, but only on concrete",
+   "Only if the spill is a dust"
   ],
-  "e": "Water spreads pesticides and may reach drains.",
+  "e": "Water spreads pesticide and can carry it to drains.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "How should empty pesticide containers be rinsed?",
-  "a": "Triple rinse (or pressure rinse) and add rinsate to the spray tank",
+  "q": "How should empty liquid pesticide containers be rinsed?",
+  "a": "Triple rinse, adding rinsate to the spray tank",
   "w": [
-   "Rinse once into the gutter",
-   "Never rinse",
-   "Rinse in a sink"
+   "Rinse once and pour the rinsate into the storm drain",
+   "No rinse needed; plastic containers go straight to trash",
+   "Rinse in a utility sink and let it drain"
   ],
-  "e": "Rinsate goes into the tank for application to a labeled site.",
+  "e": "Rinsate is applied to a labeled site, not dumped.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Pesticides should be transported in:",
-  "a": "The bed of a truck or secured compartment, never in the passenger cab",
+  "q": "Where should pesticides ride in a vehicle?",
+  "a": "In a secured compartment, never in the cab",
   "w": [
-   "The passenger seat",
-   "The trunk with groceries",
-   "Any container that fits"
+   "On the passenger seat where you can see them",
+   "On the floorboard behind the driver",
+   "Anywhere they fit, if capped"
   ],
-  "e": "Keep pesticides out of the cab and away from food and people.",
+  "e": "Keep pesticides away from people, food and feed.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Can pesticides ever be put into food or drink containers?",
+  "q": "Is it ever acceptable to put pesticide in a food or drink container?",
   "a": "Never",
   "w": [
-   "Yes, if labeled",
-   "Yes, if rinsed",
-   "Only for one day"
+   "Only if it's labeled with a marker",
+   "Only if the container is rinsed first",
+   "Only for one day on a job"
   ],
-  "e": "Transferring pesticides to food containers causes poisonings, especially in children.",
+  "e": "Transfers to food containers are a leading cause of child poisonings.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Under WPS, what does \"AEZ\" stand for?",
+  "q": "Under the WPS, what does AEZ stand for?",
   "a": "Application Exclusion Zone",
   "w": [
-   "Area of Exposure Zone",
    "Agricultural Entry Zone",
+   "Area of Exposure Zone",
    "Approved Equipment Zone"
   ],
-  "e": "The AEZ is the area around application equipment that must be free of people during application.",
+  "e": "The AEZ is the area around application equipment that must be kept clear of people.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "For ground spray applications with fine droplets (or airblast), the AEZ extends how far?",
+  "q": "For airblast or fine-spray ground applications, the AEZ extends:",
   "a": "100 feet",
   "w": [
    "25 feet",
-   "10 feet",
-   "500 feet"
+   "50 feet",
+   "300 feet"
   ],
-  "e": "WPS AEZ is 100 feet for airblast and fine sprays, 25 feet for medium or coarser sprays from ground equipment taller than 12 inches.",
+  "e": "The WPS AEZ is 100 feet for airblast and fine sprays.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "For medium or coarser ground sprays more than 12 inches above the planting medium, the AEZ is:",
+  "q": "For medium or coarser sprays from ground equipment more than 12 inches up, the AEZ is:",
   "a": "25 feet",
   "w": [
-   "5 feet",
-   "100 feet",
-   "0 feet"
+   "10 feet",
+   "50 feet",
+   "100 feet"
   ],
-  "e": "WPS sets 25 feet for these applications.",
+  "e": "The WPS sets 25 feet for these applications.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "How often must WPS workers and handlers receive pesticide safety training?",
+  "q": "How often must WPS workers and handlers be trained?",
   "a": "Every 12 months",
   "w": [
    "Every 5 years",
-   "Once at hire only",
-   "Every month"
+   "Every 2 years",
+   "Once, at hire"
   ],
-  "e": "Annual training is required under the 2015 WPS revisions.",
+  "e": "Annual training is required under the revised WPS.",
   "s": "Worker Protection Standard manual"
  },
  {
@@ -2237,117 +2237,117 @@ window.QUESTIONS = [
   "q": "What is the minimum age for pesticide handlers under the WPS?",
   "a": "18",
   "w": [
-   "14",
    "16",
-   "21"
+   "21",
+   "14"
   ],
-  "e": "The revised WPS set a minimum age of 18 for handlers and early-entry workers.",
+  "e": "Handlers and early-entry workers must be at least 18, except immediate family members.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Where must WPS safety information and application records be displayed?",
-  "a": "At a central location on the establishment",
+  "q": "Where must WPS safety and application information be displayed?",
+  "a": "At a central location",
   "w": [
-   "In the farm office safe",
-   "Only online",
-   "On the tractor"
+   "In the owner's office",
+   "On each tractor",
+   "Only on the company website"
   ],
-  "e": "Safety information, hazard info and application info are posted at a central location.",
+  "e": "Safety info and application records are posted at a central location.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Which document must be available at the central location under WPS?",
+  "q": "Which document must be available at the WPS central location?",
   "a": "Safety Data Sheets for applied pesticides",
   "w": [
-   "Payroll records",
-   "The farm's tax return",
-   "Vehicle registrations"
+   "Copies of every employee's pesticide license",
+   "Equipment repair invoices",
+   "Daily crop and harvest prices"
   ],
-  "e": "SDSs and application records are part of pesticide application and hazard information.",
+  "e": "SDSs and application records make up the hazard and application information.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What is the purpose of decontamination supplies under WPS?",
-  "a": "To allow workers and handlers to wash off pesticide residues",
+  "q": "Why does the WPS require decontamination supplies?",
+  "a": "So workers can wash off pesticide residues",
   "w": [
-   "To clean equipment",
-   "To fill spray tanks",
-   "To dilute pesticides"
+   "So sprayers can be rinsed between products",
+   "So concentrate can be diluted",
+   "So fields can be irrigated after spraying"
   ],
   "e": "Water, soap and single-use towels must be available.",
   "s": "Worker Protection Standard manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What does a respirator's \"N95\" designation mean?",
-  "a": "Not oil-resistant, filters at least 95% of airborne particles",
+  "q": "On an \"N95\" respirator filter, what does the N mean?",
+  "a": "Not resistant to oil",
   "w": [
-   "95% effective against vapors",
-   "Nontoxic 95",
-   "Rated for 95 hours"
+   "Nontoxic",
+   "Nitrile-coated",
+   "Nuisance vapors only"
   ],
-  "e": "N/R/P letters indicate oil resistance; numbers indicate efficiency.",
+  "e": "N, R and P show oil resistance; the number is filter efficiency.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
   "q": "Heat stress symptoms include:",
-  "a": "Fatigue, headache, nausea, heavy sweating, dizziness",
+  "a": "Headache, nausea, heavy sweating and dizziness",
   "w": [
-   "Cold hands only",
-   "Bright red skin from sunburn only",
-   "Itchy eyes only"
+   "Itchy eyes and a runny nose without any fever",
+   "Pinpoint pupils and drooling",
+   "Cold, clammy hands only"
   ],
-  "e": "Heat illness can be confused with pesticide poisoning.",
+  "e": "Heat illness can look like pesticide poisoning.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "How can you reduce heat stress while wearing PPE in Arizona summers?",
-  "a": "Work early, take breaks in shade, drink water frequently",
+  "q": "Which helps prevent heat stress while wearing PPE in summer?",
+  "a": "Working early and drinking water often",
   "w": [
-   "Skip PPE",
-   "Drink only energy drinks",
-   "Work midday to finish faster"
+   "Skipping PPE on hot days",
+   "Drinking energy drinks between stops",
+   "Scheduling spraying for midday"
   ],
-  "e": "Hydration and scheduling prevent heat illness.",
+  "e": "Hydration, shade breaks and scheduling prevent heat illness.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Which is a sign that an applicator may be suffering heat stroke (medical emergency)?",
-  "a": "Confusion, hot dry skin and high body temperature",
+  "q": "Which signs point to heat stroke, a medical emergency?",
+  "a": "Confusion with hot, dry skin",
   "w": [
-   "Mild thirst",
-   "Light sweating",
-   "Hunger"
+   "Mild thirst after a long route",
+   "Heavy sweating with normal thinking",
+   "Feeling hungry and tired"
   ],
-  "e": "Heat stroke requires emergency cooling and 911.",
+  "e": "Heat stroke needs 911 and rapid cooling.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What phone number should be on the vehicle and storage area for emergencies?",
-  "a": "Poison control center number (1-800-222-1222)",
+  "q": "What emergency number must be posted at storage areas and on service vehicles?",
+  "a": "Poison control center",
   "w": [
-   "A pizza delivery number",
-   "The customer's number",
-   "The EPA HQ fax"
+   "The QP's cell phone",
+   "The pesticide distributor",
+   "The customer service line"
   ],
-  "e": "Emergency medical information and poison control must be posted (R3-8-303).",
+  "e": "R3-8-303 requires emergency medical information including poison control.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Why should applicators avoid eating, drinking or smoking while handling pesticides?",
-  "a": "It moves residues from hands to mouth",
+  "q": "Why avoid eating, drinking or smoking while handling pesticides?",
+  "a": "Residues move from hands to mouth",
   "w": [
-   "It wastes time",
-   "It is impolite",
-   "It voids the label warranty"
+   "It slows down the route",
+   "Food odors attract pests to the truck",
+   "Customers may complain about breaks"
   ],
   "e": "Wash hands before eating, drinking, smoking or using the restroom.",
   "s": "Core / National CORE Manual"
@@ -2355,35 +2355,35 @@ window.QUESTIONS = [
  {
   "c": "Safety, PPE & Toxicity",
   "q": "Pesticide storage should be:",
-  "a": "Cool, dry, ventilated, locked and away from food and feed",
+  "a": "Cool, dry, ventilated and locked",
   "w": [
-   "Warm and humid",
-   "In the break room",
-   "Next to the water heater"
+   "Warm and humid to keep liquids mixed",
+   "Next to the break room for easy access",
+   "In direct sun to prevent mold"
   ],
-  "e": "Storage conditions protect people and product stability.",
+  "e": "Proper conditions protect people and keep products stable.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Why store pesticides off the floor and away from water heaters or furnaces?",
-  "a": "To prevent damage, leaks and fire hazards",
+  "q": "Why keep pesticides away from water heaters and furnaces?",
+  "a": "Heat and flames create fire and leak risks",
   "w": [
-   "So they look organized",
-   "It is required by OSHA for food",
-   "To keep them warm"
+   "Pests are attracted to warm appliances and nest nearby",
+   "Labels require dark storage only",
+   "It keeps the containers clean"
   ],
-  "e": "Some formulations are flammable or degrade with heat.",
+  "e": "Some formulations are flammable or break down with heat.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What does \"drift\" mean?",
-  "a": "Movement of pesticide through air away from the target site",
+  "q": "What is drift?",
+  "a": "Pesticide moving through the air off target",
   "w": [
-   "A tank leak",
-   "A slow application",
-   "Runoff from rain"
+   "A slow leak from a tank fitting or hose clamp",
+   "Pesticide washing off surfaces in rain",
+   "Pesticide soaking down into soil"
   ],
   "e": "Drift can be spray particles or vapors.",
   "s": "Core / National CORE Manual"
@@ -2391,114 +2391,114 @@ window.QUESTIONS = [
  {
   "c": "Safety, PPE & Toxicity",
   "q": "Which change reduces spray drift?",
-  "a": "Larger droplets from lower pressure or bigger nozzles",
+  "a": "Lower pressure with larger droplets",
   "w": [
-   "Higher pressure",
-   "Spraying in high wind",
-   "Finer nozzles"
+   "Higher pressure with finer droplets",
+   "Spraying during afternoon winds",
+   "Switching to a fine mist nozzle"
   ],
   "e": "Larger droplets fall faster and drift less.",
   "s": "Pest Training Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Volatilization is:",
-  "a": "A pesticide changing from liquid/solid into a gas",
+  "q": "What is volatilization?",
+  "a": "A pesticide turning into a gas",
   "w": [
-   "Mixing with water",
-   "Binding to soil",
-   "Breaking down in sunlight"
+   "A pesticide binding to clay",
+   "A pesticide breaking down in sunlight",
+   "A pesticide mixing evenly with water"
   ],
-  "e": "Vapors can move off site even after application.",
+  "e": "Vapors can move off site after application.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
   "q": "Which weather condition increases vapor drift?",
-  "a": "High temperatures",
+  "a": "High temperature",
   "w": [
-   "Cool morning",
-   "Light rain",
-   "High humidity alone"
+   "Cool, calm morning",
+   "Light overcast",
+   "Recent rain"
   ],
   "e": "Heat increases volatilization of many pesticides.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "A temperature inversion is dangerous for spraying because:",
-  "a": "Cool air trapped near the ground holds fine droplets that move off target",
+  "q": "Why is spraying during a temperature inversion risky?",
+  "a": "Fine droplets stay suspended near the ground and travel",
   "w": [
-   "It washes pesticide away",
-   "It increases droplet size",
-   "It makes products freeze"
+   "Rain is likely and will wash product off target",
+   "Droplets grow too large to stick to surfaces",
+   "The product can freeze in the hose overnight"
   ],
-  "e": "Small droplets stay suspended and travel long distances during inversions.",
+  "e": "Inversions trap small droplets that move long distances.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What is \"back-siphoning\"?",
-  "a": "Spray mix flowing back into the water source through the fill hose",
+  "q": "What is back-siphoning?",
+  "a": "Tank mix flowing back into the water supply",
   "w": [
-   "Pump failure",
-   "Spraying backward",
-   "Rinsing containers"
+   "Pump pressure dropping during spraying",
+   "Spray blowing back onto the applicator",
+   "Rinsate leaking from a container"
   ],
-  "e": "Keep an air gap or use a backflow preventer.",
+  "e": "Keep an air gap or use a backflow preventer when filling.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "How large an air gap should be kept between the fill hose and the tank?",
-  "a": "At least twice the diameter of the fill pipe (often 6 inches or more)",
+  "q": "When filling a tank, the fill hose should be kept:",
+  "a": "Above the tank with an air gap",
   "w": [
-   "None needed",
-   "Half an inch",
-   "Only when filling from a lake"
+   "Below the surface of the mix",
+   "Clamped inside the tank opening",
+   "Connected directly to the tank valve"
   ],
   "e": "An air gap prevents back-siphoning.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Runoff is:",
-  "a": "Movement of pesticide in water over a surface",
+  "q": "What is runoff?",
+  "a": "Pesticide carried by water over a surface",
   "w": [
-   "Pesticide carried in air",
-   "Leaching downward",
-   "Spills inside a vehicle"
+   "Pesticide carried by wind as spray particles",
+   "Pesticide moving down through soil",
+   "Pesticide spilled inside a vehicle"
   ],
   "e": "Runoff can reach storm drains and waterways.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Leaching is:",
-  "a": "Movement of pesticide downward through soil with water",
+  "q": "What is leaching?",
+  "a": "Pesticide moving down through soil with water",
   "w": [
-   "Movement through air",
-   "Breakdown by microbes",
-   "Evaporation"
+   "Pesticide moving across pavement",
+   "Pesticide broken down by microbes",
+   "Pesticide escaping as vapor"
   ],
-  "e": "Leaching threatens groundwater, especially in sandy soils with shallow water tables.",
+  "e": "Leaching threatens groundwater.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Which soil type has the highest leaching risk?",
+  "q": "Which soil has the highest leaching risk?",
   "a": "Sandy soil low in organic matter",
   "w": [
    "Clay soil high in organic matter",
-   "Loam with mulch",
-   "Compacted clay"
+   "Loam covered with mulch",
+   "Compacted clay under a slab"
   ],
-  "e": "Sandy, low-organic soils let water and pesticides move down quickly.",
+  "e": "Water and pesticide move quickly through sandy, low-organic soils.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Pesticide breakdown by sunlight is called:",
+  "q": "Breakdown of a pesticide by sunlight is called:",
   "a": "Photodegradation",
   "w": [
    "Hydrolysis",
@@ -2510,192 +2510,192 @@ window.QUESTIONS = [
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Pesticide breakdown by microorganisms is called:",
+  "q": "Breakdown of a pesticide by soil microorganisms is called:",
   "a": "Microbial degradation",
   "w": [
    "Photodegradation",
    "Volatilization",
-   "Drift"
+   "Hydrolysis"
   ],
-  "e": "Soil microbes metabolize pesticides.",
+  "e": "Soil microbes metabolize many pesticides.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Breakdown of a pesticide by reaction with water is:",
+  "q": "Breakdown of a pesticide by reaction with water is called:",
   "a": "Hydrolysis",
   "w": [
    "Adsorption",
    "Photolysis",
    "Sublimation"
   ],
-  "e": "High pH (alkaline) water can speed hydrolysis of some products.",
+  "e": "Alkaline (high pH) water speeds hydrolysis of some products.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What is \"adsorption\"?",
-  "a": "Binding of pesticide to soil particles",
+  "q": "What is adsorption?",
+  "a": "Pesticide binding to soil particles",
   "w": [
-   "Absorption into skin",
-   "Evaporation",
-   "Mixing two products"
+   "Pesticide absorbed through the skin",
+   "Pesticide turning into vapor",
+   "Two pesticides reacting in a tank"
   ],
   "e": "Adsorbed pesticides move less in soil.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Why must you be careful with pesticides near bees?",
-  "a": "Many insecticides are highly toxic to pollinators",
+  "q": "Why take extra care with pesticides near blooming plants?",
+  "a": "Many insecticides are highly toxic to bees",
   "w": [
-   "Bees spread pesticides to clients",
-   "Bees neutralize pesticides",
-   "Bees are pests"
+   "Flowers absorb pesticides and wilt",
+   "Bees carry residues into homes",
+   "Blooms neutralize the active ingredient"
   ],
-  "e": "Follow pollinator statements, especially near blooming plants.",
+  "e": "Follow the label's pollinator statements.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What is an endangered species \"Bulletin\" used for?",
-  "a": "Geographic use limitations to protect listed species",
+  "q": "What are EPA \"Bulletins\" used for?",
+  "a": "Geographic limits to protect endangered species",
   "w": [
-   "Weather forecasts",
-   "Pesticide prices",
-   "Customer notices"
+   "Weekly spray weather forecasts for each county",
+   "Federal pesticide price lists",
+   "Templates for customer notices"
   ],
-  "e": "EPA Bulletins Live! Two gives county-level limits when labels reference them.",
+  "e": "Bulletins Live! Two gives location-specific limits when a label references them.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What is \"phytotoxicity\"?",
-  "a": "Injury to plants from a pesticide",
+  "q": "What is phytotoxicity?",
+  "a": "Plant injury from a pesticide",
   "w": [
    "Toxicity to fish",
    "Toxicity to people",
-   "Odor complaints"
+   "A pesticide odor complaint"
   ],
-  "e": "Leaf burn or curling can result from improper rates or temperatures.",
+  "e": "Leaf burn or curling can result from wrong rates or high temperatures.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What is the best general rule for protecting non-target organisms?",
-  "a": "Use the least hazardous effective method, apply only where needed, follow the label",
+  "q": "What's the best general rule for protecting non-target organisms?",
+  "a": "Use the least hazardous effective method, only where needed",
   "w": [
-   "Spray extra to be sure",
-   "Spray on windy days to cover more",
-   "Ignore environmental statements"
+   "Spray a little extra to be sure",
+   "Treat on windy days to cover more area",
+   "Skip the environmental hazards section"
   ],
   "e": "Targeted, label-compliant applications minimize harm.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "In a pesticide fire, firefighters should be told:",
-  "a": "What pesticides are stored and where, and to avoid runoff",
+  "q": "If a pesticide storage area catches fire, firefighters should be told:",
+  "a": "What is stored, where, and to limit runoff",
   "w": [
-   "Nothing",
-   "Only the owner's name",
-   "To use maximum water"
+   "Only the owner's name and an after-hours phone number",
+   "To use as much water as possible",
+   "Nothing until the fire is out"
   ],
   "e": "Burning pesticides create toxic smoke and contaminated runoff.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "A \"certified applicator\" under federal rules is:",
-  "a": "Someone found competent to use or supervise use of restricted-use pesticides",
+  "q": "Under federal rules, a certified applicator is someone:",
+  "a": "Found competent to use or supervise restricted-use pesticides",
   "w": [
-   "Anyone who sells pesticides",
-   "A homeowner",
-   "A pesticide manufacturer"
+   "Who has sold pesticides for two or more years",
+   "Who has completed a manufacturer training class",
+   "Who holds any state contractor license"
   ],
   "e": "Certification is based on demonstrated competency.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What does \"re-entry\" mean in structural settings?",
+  "q": "In structural work, re-entry refers to:",
   "a": "When people and pets may return to a treated area",
   "w": [
-   "Re-treating the same day",
-   "Returning empty containers",
-   "Second technician visit"
+   "Re-treating the same account the same day",
+   "Returning empty containers to the distributor",
+   "A second technician checking the work"
   ],
-  "e": "Follow label directions, such as until surfaces are dry.",
+  "e": "Follow label directions, such as waiting until surfaces are dry.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Before treating a home, what should you ask the occupants?",
-  "a": "About sensitive people, pets, fish tanks and food areas",
+  "q": "Before treating a home, what should you ask the occupants about?",
+  "a": "Infants, pregnancy, allergies, pets and fish tanks",
   "w": [
-   "Their income",
-   "Their political views",
-   "Their religion"
+   "Their household income and who pays the bill",
+   "Which neighbors they dislike",
+   "What time they usually eat dinner"
   ],
-  "e": "Knowing about infants, pregnancy, allergies and pets helps avoid exposure.",
+  "e": "Sensitive occupants and pets change how and where you treat.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "Fish tanks in a room being treated should be:",
-  "a": "Covered and air pumps turned off (or removed)",
+  "q": "How should fish tanks be handled before treating a room?",
+  "a": "Covered, with air pumps turned off",
   "w": [
-   "Left open",
-   "Drained",
-   "Sprayed lightly"
+   "Left open with the pump running",
+   "Drained completely",
+   "Misted lightly to protect the fish"
   ],
   "e": "Many insecticides, especially pyrethroids, are highly toxic to fish.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What does \"chemical-resistant\" PPE mean?",
-  "a": "Material that prevents the pesticide from moving through it during use",
+  "q": "What does \"chemical-resistant\" mean for PPE?",
+  "a": "The pesticide can't pass through it during use",
   "w": [
-   "Any thick clothing",
-   "Waterproof only",
-   "Fire-resistant"
+   "Any clothing thicker than denim or canvas work pants",
+   "Waterproof but not chemical-tested",
+   "Rated to resist fire"
   ],
   "e": "The label tells you which material category is needed.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "PPE requirements for a product are found where?",
-  "a": "On the product label's precautionary statements",
+  "q": "Where do you find the legal PPE requirements for a product?",
+  "a": "On its label",
   "w": [
    "On the invoice",
-   "In the company handbook only",
-   "On the SDS only"
+   "In the SDS only",
+   "In the company handbook only"
   ],
-  "e": "The label is the legal source of PPE requirements.",
+  "e": "The label's precautionary statements are the legal source.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
-  "q": "What minimum clothing do most structural labels require?",
-  "a": "Long-sleeved shirt, long pants, shoes and socks",
+  "q": "What minimum clothing do many structural pesticide labels require?",
+  "a": "Long sleeves, long pants, shoes and socks",
   "w": [
-   "Shorts and sandals",
-   "Full hazmat suit",
-   "Nothing specific"
+   "Shorts and closed-toe shoes",
+   "A full disposable coverall at all times",
+   "Whatever the customer allows"
   ],
-  "e": "Many CAUTION labels require this baseline plus chemical-resistant gloves.",
+  "e": "Many CAUTION labels add chemical-resistant gloves to this baseline.",
   "s": "Core / National CORE Manual"
  },
  {
   "c": "Safety, PPE & Toxicity",
   "q": "Who is responsible for providing PPE to employees?",
-  "a": "The employer (QP must ensure it)",
+  "a": "The employer, with the QP ensuring it",
   "w": [
-   "Each technician buys their own",
-   "The customer",
-   "The PMD"
+   "Each technician buys their own and is reimbursed",
+   "The customer at each account",
+   "The pesticide manufacturer"
   ],
   "e": "R3-8-403 requires the QP to ensure applicators have required PPE.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -2703,11 +2703,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "Which antidote is used for organophosphate poisoning (given by medical personnel)?",
-  "a": "Atropine (often with pralidoxime/2-PAM)",
+  "a": "Atropine (often with 2-PAM)",
   "w": [
-   "Vitamin K1",
-   "Epinephrine",
-   "Activated charcoal only"
+   "Vitamin K1 given by injection",
+   "Epinephrine from an auto-injector",
+   "Activated charcoal only, no drugs"
   ],
   "e": "Atropine blocks excess acetylcholine effects; 2-PAM reactivates cholinesterase in OP poisoning.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2715,11 +2715,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "Which antidote is used for anticoagulant rodenticide poisoning?",
-  "a": "Vitamin K1 (phytonadione)",
+  "a": "Vitamin K1",
   "w": [
    "Atropine",
-   "2-PAM",
-   "Insulin"
+   "2-PAM (pralidoxime)",
+   "Calcium gluconate"
   ],
   "e": "Anticoagulants block vitamin K-dependent clotting.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2729,7 +2729,7 @@ window.QUESTIONS = [
   "q": "Pinpoint pupils, sweating, salivation and muscle twitching suggest poisoning by:",
   "a": "An organophosphate or carbamate",
   "w": [
-   "A pyrethroid",
+   "A pyrethroid or other sodium-channel insecticide",
    "Boric acid",
    "Sulfuryl fluoride"
   ],
@@ -2743,7 +2743,7 @@ window.QUESTIONS = [
   "w": [
    "Sneezing",
    "Seizure",
-   "Sunburn"
+   "Sweating heavily only"
   ],
   "e": "SLUDGE: Salivation, Lacrimation, Urination, Defecation, GI upset, Emesis.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2751,11 +2751,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "How does carbamate poisoning differ from organophosphate poisoning?",
-  "a": "Carbamate cholinesterase inhibition is reversible and usually shorter",
+  "a": "Carbamate inhibition is reversible and usually shorter",
   "w": [
-   "Carbamates are always fatal",
-   "Carbamates don't affect nerves",
-   "There's no difference"
+   "Carbamate poisoning is always fatal without hospital care",
+   "Carbamates affect the liver, not the nerves",
+   "There is no difference between the two"
   ],
   "e": "Carbamates bind reversibly; OPs bind more permanently.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2775,11 +2775,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "Why can anticoagulant rodenticide poisoning symptoms be delayed?",
-  "a": "It takes days for existing clotting factors to be used up",
+  "a": "Existing clotting factors take days to run out",
   "w": [
-   "The bait is slow to dissolve",
-   "The animal must eat it for months",
-   "Symptoms appear only after death"
+   "The bait is slow to dissolve in the stomach acid of mammals",
+   "The animal must eat it daily for months",
+   "Symptoms never appear before death"
   ],
   "e": "Bleeding signs often appear 2-5 days after ingestion.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2789,9 +2789,9 @@ window.QUESTIONS = [
   "q": "A cholinesterase blood test is used to monitor exposure to:",
   "a": "Organophosphates and carbamates",
   "w": [
-   "Pyrethroids",
-   "Neonicotinoids",
-   "Boric acid"
+   "Pyrethroids and pyrethrins",
+   "Neonicotinoids and fipronil",
+   "Boric acid and diatomaceous earth"
   ],
   "e": "Baseline and follow-up tests detect excess exposure.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2799,11 +2799,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "What is the first thing to do for someone who inhaled a pesticide?",
-  "a": "Move them to fresh air (without endangering yourself)",
+  "a": "Get them to fresh air without endangering yourself",
   "w": [
-   "Give them milk",
-   "Induce vomiting",
-   "Lay them in the treated room"
+   "Give them milk or water to coat the stomach lining",
+   "Induce vomiting right away",
+   "Have them lie down in the treated room"
   ],
   "e": "Protect yourself first, then get the victim to fresh air and call for help.",
   "s": "Core / National CORE Manual"
@@ -2813,9 +2813,9 @@ window.QUESTIONS = [
   "q": "Should you induce vomiting after someone swallows a pesticide?",
   "a": "Only if the label or poison control says to",
   "w": [
-   "Always",
-   "Never ask, just do it",
-   "Only for children"
+   "Always, as quickly as possible after swallowing",
+   "Never, under any circumstances",
+   "Only when the victim is a child"
   ],
   "e": "Vomiting can be dangerous, especially with petroleum solvents or corrosives.",
   "s": "Core / National CORE Manual"
@@ -2861,9 +2861,9 @@ window.QUESTIONS = [
   "q": "Symptoms of poisoning can be confused with which common conditions?",
   "a": "Heat stress, flu or food poisoning",
   "w": [
-   "Broken bones",
+   "Broken bones or sprains",
    "Sunburn only",
-   "Allergies to cats only"
+   "Seasonal allergies to cats and dogs"
   ],
   "e": "Knowing what you applied helps doctors sort it out.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2871,11 +2871,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "Children are more susceptible to pesticide poisoning because:",
-  "a": "Their small body size and developing systems increase dose and sensitivity",
+  "a": "Small bodies and developing systems raise dose and sensitivity",
   "w": [
-   "They breathe slower",
-   "They have thicker skin",
-   "They metabolize everything faster"
+   "They breathe more slowly and take in less air than adults",
+   "Their skin is thicker and holds residues longer",
+   "They break down all chemicals faster than adults"
   ],
   "e": "Hand-to-mouth behavior also increases exposure.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2883,11 +2883,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "Bromethalin rodenticide affects:",
-  "a": "The nervous system (brain swelling)",
+  "a": "The nervous system",
   "w": [
    "Blood clotting",
-   "The liver only",
-   "Calcium levels"
+   "Liver enzymes",
+   "Blood calcium levels"
   ],
   "e": "Bromethalin uncouples energy production in nerve cells; vitamin K does not help.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2895,11 +2895,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "Cholecalciferol (vitamin D3) rodenticide causes:",
-  "a": "Dangerously high blood calcium",
+  "a": "High blood calcium",
   "w": [
-   "Internal bleeding",
-   "Brain swelling",
-   "Blindness"
+   "Internal bleeding from the gums",
+   "Swelling of the brain",
+   "Sudden permanent blindness"
   ],
   "e": "It causes hypercalcemia and kidney damage.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2919,11 +2919,11 @@ window.QUESTIONS = [
  {
   "c": "Pesticide Poisoning & First Aid",
   "q": "Boric acid poisoning in large ingestions can cause a characteristic:",
-  "a": "Bright red \"boiled lobster\" skin rash",
+  "a": "Bright red \"boiled lobster\" rash",
   "w": [
-   "Blue lips only",
-   "Hair loss in one day",
-   "Pinpoint pupils"
+   "Blue lips with normal skin color",
+   "Rapid hair loss within a day",
+   "Pinpoint pupils and heavy drooling"
   ],
   "e": "The red rash is a classic sign of borate toxicity.",
   "s": "Recognition & Management of Pesticide Poisonings (EPA)"
@@ -2957,9 +2957,9 @@ window.QUESTIONS = [
   "q": "What is the most important step in any pest management program?",
   "a": "Correctly identifying the pest",
   "w": [
-   "Choosing the cheapest product",
-   "Spraying on schedule",
-   "Writing the invoice"
+   "Choosing the most cost-effective product",
+   "Spraying on a regular monthly schedule",
+   "Writing a clear invoice and service notice"
   ],
   "e": "Proper ID determines biology, habits and the right control.",
   "s": "Pest Training Manual"
@@ -2967,11 +2967,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "Which is the correct order of the basic IPM process?",
-  "a": "Inspect and identify, monitor, set thresholds, choose controls, evaluate",
+  "a": "Inspect, identify, monitor, set thresholds, act, evaluate",
   "w": [
-   "Spray, inspect, bill",
-   "Treat monthly regardless",
-   "Bait, spray, fog, leave"
+   "Spray first, then inspect, then bill the customer for the visit",
+   "Treat monthly whether or not pests are present",
+   "Bait, spray, fog, then leave until the next call"
   ],
   "e": "IPM is a decision cycle based on inspection and monitoring.",
   "s": "Core / National CORE Manual"
@@ -2979,11 +2979,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "What is an \"action threshold\"?",
-  "a": "The pest level at which control action is justified",
+  "a": "The pest level that justifies taking action",
   "w": [
-   "The maximum label rate",
-   "The doorway of a building",
-   "The first day of summer"
+   "The maximum rate allowed on the label",
+   "The doorway where most pests enter a building",
+   "The first day of the summer pest season"
   ],
   "e": "Thresholds may be zero in sensitive accounts like hospitals.",
   "s": "Core / National CORE Manual"
@@ -2991,11 +2991,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "Which is an example of cultural control?",
-  "a": "Changing irrigation or sanitation practices to make conditions unfavorable to pests",
+  "a": "Changing irrigation or sanitation to discourage pests",
   "w": [
-   "Spraying a pyrethroid",
-   "Releasing lady beetles",
-   "Setting a snap trap"
+   "Spraying a pyrethroid barrier along the foundation and eaves",
+   "Releasing lady beetles onto infested plants",
+   "Setting snap traps along rodent runways"
   ],
   "e": "Cultural practices alter the environment or habits to discourage pests.",
   "s": "Role of Cultural Practices in Pest Management"
@@ -3005,9 +3005,9 @@ window.QUESTIONS = [
   "q": "Which is an example of mechanical/physical control?",
   "a": "Sealing cracks and installing door sweeps",
   "w": [
-   "Applying a bait gel",
-   "Using an IGR",
-   "Releasing parasites"
+   "Applying a bait gel inside cabinet hinges",
+   "Using an insect growth regulator",
+   "Releasing parasitic wasps"
   ],
   "e": "Exclusion and traps are physical controls.",
   "s": "Core / National CORE Manual"
@@ -3015,11 +3015,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "Which is an example of biological control?",
-  "a": "Using natural enemies such as parasitoids or predators",
+  "a": "Using natural enemies like predators or parasitoids",
   "w": [
-   "Caulking cracks",
-   "Vacuuming",
-   "Using a sticky trap"
+   "Caulking cracks around pipes, windows and door frames",
+   "Vacuuming insects from carpets and drapes",
+   "Placing sticky traps in corners"
   ],
   "e": "Biological control uses living organisms.",
   "s": "Core / National CORE Manual"
@@ -3029,9 +3029,9 @@ window.QUESTIONS = [
   "q": "Sanitation as a pest control tactic means:",
   "a": "Removing food, water and harborage",
   "w": [
-   "Spraying sanitizers only",
-   "Washing trucks",
-   "Wearing clean uniforms"
+   "Spraying sanitizers on all surfaces",
+   "Washing service trucks weekly",
+   "Wearing clean uniforms each day"
   ],
   "e": "Sanitation reduces the resources pests need.",
   "s": "Core / National CORE Manual"
@@ -3041,7 +3041,7 @@ window.QUESTIONS = [
   "q": "What is \"exclusion\"?",
   "a": "Keeping pests out by sealing entry points",
   "w": [
-   "Excluding customers from treated areas",
+   "Excluding customers from treated areas until dry",
    "Removing pests from a contract",
    "Restricting pesticide sales"
   ],
@@ -3051,11 +3051,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "Why is monitoring important in IPM?",
-  "a": "It shows pest presence, levels and whether controls worked",
+  "a": "It shows pest levels and whether controls worked",
   "w": [
-   "It replaces identification",
-   "It is required for every pesticide",
-   "It only applies to farms"
+   "It replaces the need to identify pests before treating",
+   "It is legally required for every pesticide use",
+   "It only applies to agricultural fields"
   ],
   "e": "Sticky traps, inspections and records drive decisions.",
   "s": "Core / National CORE Manual"
@@ -3063,11 +3063,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "What is pesticide resistance?",
-  "a": "The ability of a pest population to survive doses that once killed it",
+  "a": "A population surviving doses that once killed it",
   "w": [
-   "When a customer refuses service",
-   "A pest that can't be identified",
-   "A barrier product"
+   "When a customer refuses to renew their service agreement",
+   "A pest that can't be identified by sight",
+   "A product that works as a physical barrier"
   ],
   "e": "Resistance is inherited and selected by repeated exposure.",
   "s": "Core / National CORE Manual"
@@ -3075,11 +3075,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "What are \"kdr\" mutations?",
-  "a": "Knockdown resistance mutations in sodium channels that reduce pyrethroid effectiveness",
+  "a": "Mutations that reduce pyrethroid effectiveness",
   "w": [
-   "Kill-dose-rate labels",
-   "A termite caste",
-   "A kind of bait"
+   "Kill-dose-rate statements printed on pyrethroid labels",
+   "A sterile termite caste",
+   "A fast-acting cockroach bait"
   ],
   "e": "kdr alleles reduce sensitivity to pyrethroids and DDT.",
   "s": "Tenywa et al. 2026, Aedes kdr study"
@@ -3087,11 +3087,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "Aedes aegypti transmits which viruses?",
-  "a": "Dengue, Zika and chikungunya (and yellow fever)",
+  "a": "Dengue, Zika and chikungunya",
   "w": [
-   "Malaria and plague",
-   "Lyme and tularemia",
-   "Rabies and hantavirus"
+   "Malaria and bubonic plague",
+   "Lyme disease and tularemia",
+   "Rabies and hantavirus pulmonary syndrome"
   ],
   "e": "Aedes-borne arboviruses are a major global health threat.",
   "s": "Tenywa et al. 2026, Aedes kdr study"
@@ -3099,11 +3099,11 @@ window.QUESTIONS = [
  {
   "c": "IPM & Environment",
   "q": "Why is insecticide resistance monitoring important for vector control?",
-  "a": "It shows which products still work, guiding product choice and rotation",
+  "a": "It shows which products still work",
   "w": [
-   "It increases product sales",
-   "It is only academic",
-   "It replaces sanitation"
+   "It increases product sales for distributors",
+   "It is only useful for academic research",
+   "It replaces the need for source reduction"
   ],
   "e": "Bioassays and genetic markers detect resistance early.",
   "s": "Tenywa et al. 2026, Aedes kdr study"
@@ -3113,9 +3113,9 @@ window.QUESTIONS = [
   "q": "Non-target organisms include:",
   "a": "Pets, people, pollinators, fish and wildlife",
   "w": [
-   "Only the target pest",
-   "Only weeds",
-   "Only termites"
+   "Only the pest named on the product label",
+   "Only weeds near the treatment site",
+   "Only termites and other wood-destroying insects"
   ],
   "e": "Protecting non-targets is a central label and IPM goal.",
   "s": "Core / National CORE Manual"
@@ -3125,9 +3125,9 @@ window.QUESTIONS = [
   "q": "What is \"integrated\" about integrated pest management?",
   "a": "Combining multiple compatible tactics",
   "w": [
-   "Using only one pesticide",
-   "Combining all pesticides in one tank",
-   "Integrating billing with service"
+   "Using only one pesticide per site",
+   "Mixing all available pesticides in one tank",
+   "Combining billing with service"
   ],
   "e": "IPM blends cultural, physical, biological and chemical methods.",
   "s": "Core / National CORE Manual"
@@ -3135,11 +3135,11 @@ window.QUESTIONS = [
  {
   "c": "Equipment & Calibration",
   "q": "What is calibration?",
-  "a": "Measuring and adjusting equipment to apply the correct rate",
+  "a": "Adjusting equipment to apply the correct rate",
   "w": [
-   "Cleaning nozzles",
-   "Mixing the tank",
-   "Reading the label"
+   "Cleaning nozzles and screens at the end of the day",
+   "Mixing the tank in the correct order",
+   "Reading the label before each job"
   ],
   "e": "Calibration ensures the labeled amount reaches the target.",
   "s": "Termite Training Manual"
@@ -3149,9 +3149,9 @@ window.QUESTIONS = [
   "q": "Which three factors affect a sprayer's output rate?",
   "a": "Travel speed, nozzle size and pressure",
   "w": [
-   "Tank color, hose length and brand",
-   "Temperature, humidity and wind",
-   "Time of day only"
+   "Tank color, hose length and brand name",
+   "Temperature, humidity and wind speed",
+   "The time of day and day of the week"
   ],
   "e": "Changing any one changes the application rate.",
   "s": "Termite Training Manual"
@@ -3159,11 +3159,11 @@ window.QUESTIONS = [
  {
   "c": "Equipment & Calibration",
   "q": "When should equipment be re-calibrated?",
-  "a": "After repairs, wear, clogging or corrosion, and on a regular schedule",
+  "a": "After repairs, wear or clogging, and regularly",
   "w": [
-   "Never once set",
-   "Only once a year",
-   "Only when buying new pesticide"
+   "Never, once it has been set at the factory by the dealer",
+   "Only once a year at license renewal",
+   "Only when switching to a new pesticide"
   ],
   "e": "Worn nozzles increase flow and change rates.",
   "s": "Termite Training Manual"
@@ -3185,8 +3185,8 @@ window.QUESTIONS = [
   "q": "Which piece of equipment is most commonly used in pest control?",
   "a": "The compressed-air hand sprayer",
   "w": [
-   "Airblast sprayer",
-   "Helicopter",
+   "Truck-mounted airblast sprayer",
+   "Backpack mist blower",
    "Granular spreader"
   ],
   "e": "The hand sprayer is used for crack-and-crevice and spot treatments.",
@@ -3209,9 +3209,9 @@ window.QUESTIONS = [
   "q": "A crack-and-crevice treatment places pesticide:",
   "a": "Into cracks and crevices where pests hide",
   "w": [
-   "Over all floor surfaces",
-   "In the air",
-   "On outside lawns"
+   "Over all exposed floor surfaces in the room",
+   "Into the air of the whole room",
+   "Across outside lawns and turf"
   ],
   "e": "It minimizes exposure while targeting harborage.",
   "s": "Pest Training Manual"
@@ -3219,11 +3219,11 @@ window.QUESTIONS = [
  {
   "c": "Equipment & Calibration",
   "q": "A perimeter (barrier) treatment targets:",
-  "a": "Thresholds, entrances, foundations and adjacent soil",
+  "a": "Thresholds, entrances and foundations",
   "w": [
-   "Ceilings only",
-   "Furniture",
-   "Countertops"
+   "Ceilings and overhead light fixtures only",
+   "Upholstered furniture and beds",
+   "Kitchen countertops and tables"
   ],
   "e": "Residual applications around the structure intercept invading pests.",
   "s": "Pest Training Manual"
@@ -3243,11 +3243,11 @@ window.QUESTIONS = [
  {
   "c": "Equipment & Calibration",
   "q": "What must be done before using a total-release aerosol (fogger)?",
-  "a": "Calculate unobstructed area, remove people and pets, and turn off ignition sources",
+  "a": "Remove people and pets and shut off ignition sources",
   "w": [
-   "Leave pilot lights on",
-   "Use two per small room",
-   "Stay in the room"
+   "Leave pilot lights on so the room stays warm",
+   "Use two cans per small room to be sure",
+   "Stay in the room to watch how the fog spreads"
   ],
   "e": "Overuse of foggers can cause fires and explosions.",
   "s": "Pest Training Manual"
@@ -3257,9 +3257,9 @@ window.QUESTIONS = [
   "q": "Rotary granular spreaders work by:",
   "a": "A spinning disk throwing granules",
   "w": [
-   "Gravity drop through a slot only",
-   "Compressed air",
-   "Water carrier"
+   "Gravity drop through an adjustable slot",
+   "Compressed air through a hose",
+   "Water carrier from a tank"
   ],
   "e": "Drop spreaders use a gravity opening; rotary spreaders use a spinning disk.",
   "s": "Termite Training Manual"
@@ -3267,11 +3267,11 @@ window.QUESTIONS = [
  {
   "c": "Equipment & Calibration",
   "q": "A simple way to calibrate a hand sprayer is:",
-  "a": "Spray water into a bucket for a timed period and measure output",
+  "a": "Spray into a bucket for a set time and measure",
   "w": [
-   "Weigh the sprayer",
-   "Count pumps only",
-   "Guess from the label"
+   "Weigh the sprayer before and after a full job",
+   "Count pump strokes per minute only",
+   "Estimate the output from the label rate"
   ],
   "e": "Measure output volume over time and over a measured area.",
   "s": "Termite Training Manual"
@@ -3305,8 +3305,8 @@ window.QUESTIONS = [
   "q": "Formula for the area of a circle:",
   "a": "3.14 x radius x radius",
   "w": [
-   "3.14 x diameter",
-   "Diameter x 2",
+   "3.14 x the diameter",
+   "Diameter x diameter x 2",
    "Radius x 4"
   ],
   "e": "Area = πr².",
@@ -3387,11 +3387,11 @@ window.QUESTIONS = [
  {
   "c": "Equipment & Calibration",
   "q": "What does the pump on a power sprayer do?",
-  "a": "Supplies pressure and volume to the nozzles and agitator",
+  "a": "Supplies pressure and flow to the nozzles",
   "w": [
-   "Mixes the concentrate only",
-   "Heats the spray",
-   "Measures active ingredient"
+   "Mixes the concentrate before it enters the tank",
+   "Heats the spray mix in cold weather",
+   "Measures the active ingredient in the tank"
   ],
   "e": "Pumps should resist corrosion.",
   "s": "Termite Training Manual"
@@ -3401,9 +3401,9 @@ window.QUESTIONS = [
   "q": "Why are closed mixing/loading systems used?",
   "a": "To reduce handler exposure during mixing",
   "w": [
-   "To speed up spraying",
-   "To lower label rates",
-   "To avoid calibration"
+   "To speed up spraying on large commercial jobs",
+   "To lower the label rates required",
+   "To avoid having to calibrate equipment"
   ],
   "e": "Mechanical systems, minibulk containers and water-soluble bags are closed systems.",
   "s": "Termite Training Manual"
@@ -3413,9 +3413,9 @@ window.QUESTIONS = [
   "q": "A containment pad or pallet is used to:",
   "a": "Contain spills during mixing and loading",
   "w": [
-   "Hold customer files",
-   "Store PPE",
-   "Keep tanks warm"
+   "Hold customer files, receipts and invoices",
+   "Store spare PPE and gloves",
+   "Keep spray tanks warm in winter"
   ],
   "e": "Containment keeps spills from reaching soil and water.",
   "s": "Termite Training Manual"
@@ -3425,9 +3425,9 @@ window.QUESTIONS = [
   "q": "What is tree injection?",
   "a": "Applying pesticide just under the bark of trees",
   "w": [
-   "Spraying the leaves",
-   "Fumigating roots",
-   "Painting trunks"
+   "Spraying the leaves and branches from a ladder",
+   "Fumigating the roots under a tarp",
+   "Painting insecticide onto the trunk"
   ],
   "e": "Injection delivers systemic products directly into the tree.",
   "s": "Termite Training Manual"
@@ -3437,9 +3437,9 @@ window.QUESTIONS = [
   "q": "What maintenance helps prevent drift and misapplication?",
   "a": "Replacing worn nozzles and fixing leaks",
   "w": [
-   "Painting the tank",
-   "Running at max pressure",
-   "Using any nozzle available"
+   "Painting the tank to prevent rust and corrosion",
+   "Running the pump at maximum pressure",
+   "Using whatever nozzle is available"
   ],
   "e": "Worn nozzles distort patterns and increase output.",
   "s": "Pest Training Manual"
@@ -3447,11 +3447,11 @@ window.QUESTIONS = [
  {
   "c": "Equipment & Calibration",
   "q": "Granular baits applied with a hand spreader are useful because:",
-  "a": "They are already formulated, no mixing, and work after rain",
+  "a": "No mixing is needed and they hold up to wet conditions",
   "w": [
-   "They require mixing",
-   "They cannot be used outdoors",
-   "They drift heavily"
+   "They must be mixed with water before every use in a sprayer",
+   "They cannot be used outdoors at all",
+   "They drift heavily in light wind"
   ],
   "e": "The course notes granules are great for rainy days.",
   "s": "Pest Training Manual"
@@ -3471,7 +3471,7 @@ window.QUESTIONS = [
  {
   "c": "Insect Biology & ID",
   "q": "How many main body regions does an adult insect have?",
-  "a": "Three (head, thorax, abdomen)",
+  "a": "Three",
   "w": [
    "Two",
    "Four",
@@ -3483,7 +3483,7 @@ window.QUESTIONS = [
  {
   "c": "Insect Biology & ID",
   "q": "How many legs does an adult insect have?",
-  "a": "Six (three pairs)",
+  "a": "Six",
   "w": [
    "Eight",
    "Ten",
@@ -3495,7 +3495,7 @@ window.QUESTIONS = [
  {
   "c": "Insect Biology & ID",
   "q": "How many body regions does a spider (arachnid) have?",
-  "a": "Two (cephalothorax and abdomen)",
+  "a": "Two",
   "w": [
    "Three",
    "One",
@@ -3535,7 +3535,7 @@ window.QUESTIONS = [
   "w": [
    "Insects",
    "Arachnids",
-   "Millipedes"
+   "Myriapods (millipedes)"
   ],
   "e": "They are land-dwelling crustaceans that need moisture.",
   "s": "Pest Training Manual"
@@ -3543,11 +3543,11 @@ window.QUESTIONS = [
  {
   "c": "Insect Biology & ID",
   "q": "Which insects have chewing mouthparts?",
-  "a": "Ants, beetles, cockroaches, crickets and grasshoppers",
+  "a": "Ants, beetles, cockroaches and crickets",
   "w": [
-   "Mosquitoes and fleas",
+   "Mosquitoes, fleas, bed bugs and human lice",
    "Butterflies and moths",
-   "House flies"
+   "House flies and blow flies"
   ],
   "e": "Chewing mouthparts bite and grind solid food.",
   "s": "Pest Training Manual"
@@ -3559,7 +3559,7 @@ window.QUESTIONS = [
   "w": [
    "Chewing",
    "Siphoning",
-   "Sponging"
+   "Sponging and lapping"
   ],
   "e": "They pierce skin to feed on blood.",
   "s": "Pest Training Manual"
@@ -3591,11 +3591,11 @@ window.QUESTIONS = [
  {
   "c": "Insect Biology & ID",
   "q": "What is molting?",
-  "a": "Shedding the exoskeleton so the insect can grow",
+  "a": "Shedding the exoskeleton to grow",
   "w": [
-   "Laying eggs",
-   "Mating flights",
-   "Changing color in winter"
+   "Laying a batch of eggs in a protected spot",
+   "Leaving the nest on a mating flight",
+   "Changing body color as winter approaches"
   ],
   "e": "Each stage between molts is an instar.",
   "s": "Pest Training Manual"
@@ -3607,7 +3607,7 @@ window.QUESTIONS = [
   "w": [
    "Egg, nymph, adult",
    "Egg, naiad, adult",
-   "Larva, adult, egg"
+   "Egg, larva, nymph, adult"
   ],
   "e": "Wings develop in the pupal stage.",
   "s": "Pest Training Manual"
@@ -3651,11 +3651,11 @@ window.QUESTIONS = [
  {
   "c": "Insect Biology & ID",
   "q": "Silverfish develop with:",
-  "a": "No (simple) metamorphosis",
+  "a": "No metamorphosis",
   "w": [
    "Complete metamorphosis",
    "Gradual metamorphosis",
-   "Incomplete with naiads"
+   "Incomplete metamorphosis with naiads"
   ],
   "e": "Young look like small adults and keep molting as adults.",
   "s": "Pest Training Manual"
@@ -3675,11 +3675,11 @@ window.QUESTIONS = [
  {
   "c": "Insect Biology & ID",
   "q": "A dichotomous (pictorial) key works by:",
-  "a": "Choosing between two contrasting descriptions at each step",
+  "a": "Picking between two descriptions at each step",
   "w": [
-   "Matching a single photo",
-   "Counting legs only",
-   "Using DNA tests"
+   "Matching the specimen to a single reference photograph",
+   "Counting the legs and body segments only",
+   "Sending the specimen for a DNA test"
   ],
   "e": "Pictorial keys lead you couplet by couplet to an ID.",
   "s": "Pictorial Keys"
@@ -3691,7 +3691,7 @@ window.QUESTIONS = [
   "w": [
    "Gills",
    "Nostrils",
-   "Pores"
+   "Tracheal pores"
   ],
   "e": "Spiracles open into a tracheal system.",
   "s": "Medical Entomology for Students"
@@ -3727,7 +3727,7 @@ window.QUESTIONS = [
   "w": [
    "Diptera",
    "Hemiptera",
-   "Isoptera"
+   "Lepidoptera"
   ],
   "e": "Coleoptera is the largest insect order.",
   "s": "Termite Training Manual"
@@ -3771,11 +3771,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "What is the key difference between an ant and a termite alate?",
-  "a": "Ants have elbowed antennae and a pinched waist; termites have straight antennae and a broad waist",
+  "a": "Ants have elbowed antennae and a pinched waist",
   "w": [
-   "Ants have no wings",
-   "Termites have six wings",
-   "There is no difference"
+   "Ants have no wings at any stage of life",
+   "Termites have three pairs of wings when swarming",
+   "There is no visible difference between them"
   ],
   "e": "Ant front wings are longer than hind wings; termite wings are equal.",
   "s": "Truman's Guide Ch. 9"
@@ -3795,7 +3795,7 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "The narrow segment(s) between the ant's thorax and abdomen is called:",
-  "a": "The petiole (node or nodes)",
+  "a": "The petiole",
   "w": [
    "The pronotum",
    "The cerci",
@@ -3807,11 +3807,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Why is exact ant species ID important?",
-  "a": "Species differ in foods, nesting and the control that works",
+  "a": "Species differ in food, nesting and what control works",
   "w": [
-   "All ants are controlled the same way",
-   "It is required on invoices",
-   "Only for fire ants"
+   "All ant species are controlled exactly the same way",
+   "It is required on every service invoice",
+   "It only matters for fire ants and harvesters"
   ],
   "e": "Bait choice and treatment depend on species habits.",
   "s": "Pest Training Manual"
@@ -3819,11 +3819,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "How do carpenter ants damage wood?",
-  "a": "They excavate galleries to nest but do not eat wood",
+  "a": "They nest in wood but don't eat it",
   "w": [
-   "They digest cellulose",
-   "They eat the wood like termites",
-   "They only nest in soil"
+   "They digest the cellulose in wood",
+   "They eat structural wood just like termites",
+   "They only nest in soil, never in wood"
   ],
   "e": "They leave coarse sawdust-like frass.",
   "s": "Termite Training Manual"
@@ -3845,9 +3845,9 @@ window.QUESTIONS = [
   "q": "Spraying repellent insecticides on foraging trails of some ants can cause:",
   "a": "Budding, where colonies split and spread",
   "w": [
-   "Instant colony death",
-   "No effect",
-   "Ants turning into termites"
+   "Instant death of the entire colony, including queens",
+   "No effect on the colony at all",
+   "Ants abandoning the building for good"
   ],
   "e": "Pharaoh and some other ants bud when stressed.",
   "s": "Truman's Guide Ch. 9"
@@ -3867,11 +3867,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Why are baits preferred for many ant species?",
-  "a": "Workers share them with the colony through trophallaxis, reaching queens",
+  "a": "Workers share them with the colony and queens",
   "w": [
-   "They smell good to people",
-   "They kill on contact instantly",
-   "They require no placement"
+   "Their scent attracts ants from neighboring yards",
+   "They kill every ant on contact within seconds",
+   "They need no placement planning at all"
   ],
   "e": "Slow-acting baits are spread throughout the colony.",
   "s": "Truman's Guide Ch. 9"
@@ -3881,9 +3881,9 @@ window.QUESTIONS = [
   "q": "Southern fire ants and red imported fire ants deliver:",
   "a": "A painful sting with a white pustule",
   "w": [
-   "A harmless bite only",
-   "A disease-carrying bite",
-   "No sting"
+   "A harmless bite that leaves no mark",
+   "A bite that commonly spreads disease",
+   "No sting; they only bite and spray acid"
   ],
   "e": "Fire ant venom causes sterile pustules.",
   "s": "Truman's Guide Ch. 9"
@@ -3893,7 +3893,7 @@ window.QUESTIONS = [
   "q": "Velvet ants are actually:",
   "a": "Wingless female wasps",
   "w": [
-   "True ants",
+   "True ants with no wings",
    "Beetles",
    "Spiders"
   ],
@@ -3919,7 +3919,7 @@ window.QUESTIONS = [
   "w": [
    "German cockroach",
    "American cockroach",
-   "Oriental cockroach"
+   "Smokybrown cockroach"
   ],
   "e": "Brown-banded roaches have two light bands across the wings.",
   "s": "Pest Training Manual"
@@ -3943,7 +3943,7 @@ window.QUESTIONS = [
   "w": [
    "A cocoon",
    "A pupa",
-   "A nymph"
+   "A puparium"
   ],
   "e": "German females carry the ootheca until just before hatching.",
   "s": "Truman's Guide Ch. 9"
@@ -3951,11 +3951,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Why are German cockroaches hard to control?",
-  "a": "Fast reproduction, egg case protection and resistance",
+  "a": "Fast reproduction and insecticide resistance",
   "w": [
-   "They live outdoors",
-   "They can't be baited",
-   "They fly long distances"
+   "They live mainly outdoors in mulch and irrigation boxes",
+   "They will not feed on any bait",
+   "They fly long distances between buildings"
   ],
   "e": "High reproductive rate and resistance demand IPM.",
   "s": "AZ Structural Applicator Manual (Cat 1)"
@@ -3977,9 +3977,9 @@ window.QUESTIONS = [
   "q": "Bark scorpions are notable because they:",
   "a": "Climb well and do not burrow",
   "w": [
-   "Live only in sand",
-   "Cannot climb walls",
-   "Are only active in winter"
+   "Live only in deep sand burrows",
+   "Cannot climb walls or ceilings",
+   "Are only active in the winter months"
   ],
   "e": "They climb walls and ceilings and hide in cracks.",
   "s": "Pest Training Manual"
@@ -3987,7 +3987,7 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "A spider with a red hourglass on the underside of a shiny black abdomen is a:",
-  "a": "Black widow (female)",
+  "a": "Black widow",
   "w": [
    "Brown recluse",
    "Wolf spider",
@@ -4001,9 +4001,9 @@ window.QUESTIONS = [
   "q": "Black widow venom is:",
   "a": "Neurotoxic, causing muscle pain and cramps",
   "w": [
-   "Necrotic, causing ulcers",
-   "Harmless",
-   "Hemotoxic only"
+   "Necrotic, causing a slow-healing ulcer at the bite",
+   "Harmless to people and pets",
+   "Hemotoxic, causing internal bleeding"
   ],
   "e": "Latrodectism can cause severe cramping and sweating.",
   "s": "Pest Training Manual"
@@ -4011,11 +4011,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Recluse spiders are identified by:",
-  "a": "A violin-shaped mark on the cephalothorax and six eyes in pairs",
+  "a": "A violin-shaped mark and six eyes in pairs",
   "w": [
-   "A red hourglass",
-   "Bright colors",
-   "Eight eyes in a row"
+   "A red hourglass on the underside of the abdomen",
+   "Bright yellow and black body bands",
+   "Eight eyes arranged in a single row"
   ],
   "e": "Arizona has native recluse species; the true brown recluse is not in the Southwest.",
   "s": "Pest Training Manual"
@@ -4025,9 +4025,9 @@ window.QUESTIONS = [
   "q": "Does the true brown recluse occur in Arizona?",
   "a": "No, but other recluse species do",
   "w": [
-   "Yes, statewide",
-   "Only in Phoenix",
-   "Only in Tucson"
+   "Yes, statewide below 4,000 feet",
+   "Only in the Phoenix metro area",
+   "Only in Tucson and southern Arizona"
   ],
   "e": "Arizona's recluses include the desert and Arizona recluse.",
   "s": "Pest Training Manual"
@@ -4047,11 +4047,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Are tarantulas dangerous to people?",
-  "a": "Not seriously; they are docile, though hairs can irritate",
+  "a": "No; they are docile, though their hairs can irritate",
   "w": [
-   "Yes, their bite is often fatal",
-   "Yes, they jump at people",
-   "They carry Chagas"
+   "Yes, their bite is often fatal to healthy adults",
+   "Yes, they leap at people from a distance",
+   "Yes, they carry Chagas disease"
   ],
   "e": "Their venom is mild for people.",
   "s": "Pest Training Manual"
@@ -4061,9 +4061,9 @@ window.QUESTIONS = [
   "q": "A tarantula hawk is:",
   "a": "A large solitary wasp that hunts tarantulas",
   "w": [
-   "A bird",
-   "A spider",
-   "A fly"
+   "A desert bird of prey that eats tarantulas",
+   "A spider that preys on scorpions",
+   "A large fly that parasitizes spiders"
   ],
   "e": "Females paralyze tarantulas to feed their larvae.",
   "s": "Pest Training Manual"
@@ -4075,7 +4075,7 @@ window.QUESTIONS = [
   "w": [
    "About 500",
    "About 5,000",
-   "Several million"
+   "Several million in one hive"
   ],
   "e": "Colonies have a queen, workers and drones.",
   "s": "Pest Training Manual"
@@ -4083,10 +4083,10 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Why should honey bee swarms or colonies be handled carefully in Arizona?",
-  "a": "Africanized honey bees are present and very defensive",
+  "a": "Africanized bees are present and very defensive",
   "w": [
-   "They are protected and can't be touched",
-   "They carry Chagas",
+   "They are a protected species and can't be removed",
+   "They carry Chagas disease",
    "They only sting at night"
   ],
   "e": "Africanized bees defend aggressively; use PPE and proper methods.",
@@ -4095,11 +4095,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "What do carpenter bees do to wood?",
-  "a": "Bore round 1/2-inch holes to nest; they don't eat wood",
+  "a": "Bore round 1/2-inch nesting holes",
   "w": [
-   "Eat structural wood",
-   "Build mud tubes",
-   "Leave fecal pellets like termites"
+   "Eat structural wood for food",
+   "Build mud tubes up foundations",
+   "Leave piles of six-sided fecal pellets"
   ],
   "e": "They nest in softer, unpainted wood.",
   "s": "Termite Training Manual"
@@ -4119,11 +4119,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Fabric pests such as clothes moths and carpet beetles feed on:",
-  "a": "Animal-based natural fibers like wool, fur and feathers",
+  "a": "Animal fibers like wool, fur and feathers",
   "w": [
-   "Polyester",
-   "Nylon only",
-   "Cotton only"
+   "Polyester and other synthetic fabrics like acrylic",
+   "Nylon carpet fibers only",
+   "Cotton and linen only"
   ],
   "e": "They need keratin; synthetics alone aren't food.",
   "s": "Pest Training Manual"
@@ -4133,9 +4133,9 @@ window.QUESTIONS = [
   "q": "The best control for fabric pests is:",
   "a": "Thorough cleaning and removal of infested items",
   "w": [
-   "Spraying the whole house monthly",
-   "Ignoring them",
-   "Raising humidity"
+   "Spraying the whole house on a monthly service schedule",
+   "Ignoring them; they leave on their own",
+   "Raising indoor humidity to drive them out"
   ],
   "e": "Sanitation and cleaning are key.",
   "s": "Pest Training Manual"
@@ -4145,9 +4145,9 @@ window.QUESTIONS = [
   "q": "Indian meal moth and other stored product pests come from:",
   "a": "Infested food or packaging",
   "w": [
-   "Outdoor soil",
-   "Wall voids only",
-   "Pet hair"
+   "Outdoor soil around the foundation",
+   "Wall voids and attics only",
+   "Pet hair and lint"
   ],
   "e": "Find and discard the infested source, then monitor.",
   "s": "Pest Training Manual"
@@ -4167,11 +4167,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Occasional invaders include:",
-  "a": "Sow bugs, millipedes, centipedes, earwigs and crickets",
+  "a": "Sow bugs, millipedes, centipedes and earwigs",
   "w": [
-   "German cockroaches",
-   "Bed bugs",
-   "Drywood termites"
+   "German cockroaches and bed bugs",
+   "Bed bugs and head lice",
+   "Drywood termites and powderpost beetles in furniture"
   ],
   "e": "They live outdoors and wander in.",
   "s": "Pest Training Manual"
@@ -4193,9 +4193,9 @@ window.QUESTIONS = [
   "q": "Centipedes are:",
   "a": "Predators with venomous claws",
   "w": [
-   "Plant feeders",
-   "Wood borers",
-   "Blood feeders"
+   "Plant feeders that eat roots and seedlings",
+   "Wood borers in damp lumber",
+   "Blood feeders on pets"
   ],
   "e": "They feed on insects and spiders.",
   "s": "Pest Training Manual"
@@ -4203,10 +4203,10 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Earwigs are characterized by:",
-  "a": "Forceps-like pincers (cerci) at the rear",
+  "a": "Pincers (cerci) at the tail end",
   "w": [
-   "A stinger",
-   "Long antennae only",
+   "A stinger at the tip of the abdomen",
+   "Very long antennae only",
    "Wings that cover the whole body"
   ],
   "e": "Earwigs eat decaying matter and other insects.",
@@ -4215,11 +4215,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Silverfish prefer:",
-  "a": "Damp, humid conditions and starchy materials like paper and glue",
+  "a": "Humid areas and starchy paper and glue",
   "w": [
-   "Hot, dry attics only",
-   "Outdoor gravel",
-   "Pet food only"
+   "Hot, dry attics far from any water source",
+   "Outdoor gravel and rock piles",
+   "Dry pet food stored in garages"
   ],
   "e": "They have no metamorphosis and chewing mouthparts.",
   "s": "Pest Training Manual"
@@ -4229,9 +4229,9 @@ window.QUESTIONS = [
   "q": "Crickets can damage:",
   "a": "Paper, fabrics, and other materials",
   "w": [
-   "Concrete",
-   "Metal",
-   "Glass"
+   "Concrete block",
+   "Sheet metal",
+   "Window glass and mirrors"
   ],
   "e": "Field crickets may chew fabrics, paper and other items.",
   "s": "Pest Training Manual"
@@ -4239,11 +4239,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Box elder bugs and similar invaders are best controlled with:",
-  "a": "Exclusion and removing host plants or harborage",
+  "a": "Exclusion and reducing outdoor harborage",
   "w": [
-   "Fumigating the house",
-   "Indoor fogging",
-   "Rodenticides"
+   "Fumigating the whole house under a tarp",
+   "Indoor fogging every month",
+   "Rodenticide bait stations"
   ],
   "e": "Seal entry points and reduce outdoor populations.",
   "s": "Pest Training Manual"
@@ -4253,9 +4253,9 @@ window.QUESTIONS = [
   "q": "Commensal rodents are those that:",
   "a": "Live with or near people",
   "w": [
-   "Live only in deserts",
-   "Only eat seeds",
-   "Hibernate"
+   "Live only in open desert",
+   "Eat only seeds and grains",
+   "Hibernate through winter"
   ],
   "e": "Norway rats, roof rats and house mice are commensal.",
   "s": "Pest Training Manual"
@@ -4267,7 +4267,7 @@ window.QUESTIONS = [
   "w": [
    "1 inch",
    "2 inches",
-   "1/16 inch"
+   "About 1/16 inch"
   ],
   "e": "Mice squeeze through tiny openings; exclusion must be thorough.",
   "s": "Pest Training Manual"
@@ -4277,9 +4277,9 @@ window.QUESTIONS = [
   "q": "How far does a house mouse typically range from its nest?",
   "a": "About 10 to 30 feet",
   "w": [
-   "300 feet",
-   "1 mile",
-   "1 inch"
+   "About 300 feet",
+   "Up to 1 mile",
+   "Less than 1 foot"
   ],
   "e": "Place traps and bait close together because mice have small ranges.",
   "s": "Pest Training Manual"
@@ -4299,11 +4299,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Norway rat droppings are:",
-  "a": "Capsule-shaped with blunt ends, about 3/4 inch",
+  "a": "Capsule-shaped with blunt ends",
   "w": [
-   "Pointed and spindle-shaped",
-   "Rice-sized",
-   "Round pellets"
+   "Pointed and spindle-shaped, like a grain",
+   "Small and rice-sized",
+   "Round pellets in clusters"
   ],
   "e": "Roof rat droppings are spindle-shaped with pointed ends.",
   "s": "Pest Training Manual"
@@ -4313,8 +4313,8 @@ window.QUESTIONS = [
   "q": "Roof rat droppings are:",
   "a": "Spindle-shaped with pointed ends",
   "w": [
-   "Blunt capsules",
-   "Round pellets",
+   "Blunt-ended capsules",
+   "Round pellets in clusters",
    "Tiny rice grains"
   ],
   "e": "Shape helps tell rat species apart.",
@@ -4335,11 +4335,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "When cleaning rodent droppings in a deer mouse area, you should:",
-  "a": "Wet them with disinfectant and avoid sweeping or vacuuming dry",
+  "a": "Wet them with disinfectant first; never sweep dry",
   "w": [
-   "Sweep them up immediately",
-   "Vacuum without a filter",
-   "Blow them out with a leaf blower"
+   "Sweep them up right away with a broom and dustpan",
+   "Vacuum them with a standard household vacuum",
+   "Blow them out of the area with a leaf blower"
   ],
   "e": "Dry sweeping aerosolizes hantavirus particles.",
   "s": "Prevention of Bug Bites, Stings, and Disease"
@@ -4351,7 +4351,7 @@ window.QUESTIONS = [
   "w": [
    "Bed bugs",
    "Termites",
-   "Fire ants"
+   "Southern fire ants"
   ],
   "e": "Kissing bugs live in Neotoma woodrat nests.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -4359,11 +4359,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "When must tamper-resistant bait stations be used?",
-  "a": "When baiting where children, pets or non-targets could access the bait (per label)",
+  "a": "When children, pets or non-targets could reach the bait",
   "w": [
-   "Never",
-   "Only in sewers",
-   "Only for mice"
+   "Never; tamper-resistant stations are always optional",
+   "Only when baiting in sewers and drains",
+   "Only when targeting house mice indoors"
   ],
   "e": "Rodenticide labels require tamper-resistant stations in many situations.",
   "s": "Pest Training Manual"
@@ -4371,11 +4371,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Why should rodent populations be reduced before or along with treating their fleas?",
-  "a": "Killing rodents first sends fleas to new hosts, including people",
+  "a": "Fleas leave dead rodents for new hosts, including people",
   "w": [
-   "Fleas die when rodents die",
-   "Rodents eat the fleas",
-   "It doesn't matter"
+   "Fleas die as soon as the rodents die, so order doesn't matter",
+   "Rodents eat the fleas off each other",
+   "It makes no difference in which order"
   ],
   "e": "Dust burrows for fleas before rodent control in plague areas.",
   "s": "Pest Training Manual"
@@ -4383,9 +4383,9 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "Pigeon droppings pose a risk of:",
-  "a": "Fungal and bacterial diseases like histoplasmosis and cryptococcosis",
+  "a": "Fungal diseases like histoplasmosis",
   "w": [
-   "Chagas",
+   "Chagas disease",
    "Malaria",
    "Lyme disease"
   ],
@@ -4397,9 +4397,9 @@ window.QUESTIONS = [
   "q": "Why are glue boards placed against walls?",
   "a": "Rodents travel along walls and edges",
   "w": [
-   "They look nicer",
-   "Glue works better near walls",
-   "Labels require it"
+   "They look neater for the customer's inspection",
+   "Glue stays stickier near walls",
+   "Labels require it for all traps"
   ],
   "e": "Rodents use runways next to vertical surfaces.",
   "s": "AZ Structural Applicator Manual (Cat 1)"
@@ -4407,11 +4407,11 @@ window.QUESTIONS = [
  {
   "c": "General Household Pests",
   "q": "What is \"trophallaxis\"?",
-  "a": "Mouth-to-mouth food sharing among social insects",
+  "a": "Food sharing mouth-to-mouth among colony members",
   "w": [
-   "A type of molting",
-   "A swarm flight",
-   "A bait formulation"
+   "A type of molting seen only in social insects",
+   "A swarm flight to start a new colony",
+   "A slow-release bait formulation"
   ],
   "e": "It spreads baits and gut protozoa through termite and ant colonies.",
   "s": "Termite Training Manual"
@@ -4447,7 +4447,7 @@ window.QUESTIONS = [
   "w": [
    "Lignin",
    "Resin",
-   "Silica"
+   "Silica and minerals"
   ],
   "e": "Lignin is avoided and is removed when paper is made, which is why paper is attractive.",
   "s": "Termite Training Manual"
@@ -4455,11 +4455,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Lower termites digest cellulose with help from:",
-  "a": "Protozoa living in their hindgut",
+  "a": "Protozoa in their hindgut",
   "w": [
-   "Their own saliva alone",
-   "Fungi on their legs",
-   "Bacteria in their mandibles"
+   "Enzymes in their saliva alone",
+   "Fungi carried on their legs",
+   "Bacteria living on their mandibles"
   ],
   "e": "Primitive termites rely on gut protozoa for cellulase.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4467,11 +4467,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "How do newly molted termites regain their gut protozoa?",
-  "a": "By feeding from other termites (trophallaxis)",
+  "a": "By feeding from nestmates (trophallaxis)",
   "w": [
-   "They grow them back",
-   "From the soil",
-   "From the wood itself"
+   "They regrow them during each molt on their own",
+   "They pick them up from the soil",
+   "They get them from the wood they eat"
   ],
   "e": "Molting removes the hindgut lining and protozoa.",
   "s": "Termite Training Manual"
@@ -4481,7 +4481,7 @@ window.QUESTIONS = [
   "q": "Name the three basic termite castes.",
   "a": "Reproductives, workers and soldiers",
   "w": [
-   "Queens, drones and workers",
+   "Queens, drones and worker bees",
    "Kings, larvae and pupae",
    "Alates, nymphs and eggs"
   ],
@@ -4503,11 +4503,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "What are neotenic reproductives?",
-  "a": "Secondary reproductives that develop inside an established colony",
+  "a": "Reproductives that develop inside an established colony",
   "w": [
-   "Winged swarmers",
-   "Sterile soldiers",
-   "Eggs that never hatch"
+   "Winged swarmers that leave the nest to found new colonies",
+   "Sterile soldiers that guard the queen",
+   "Eggs that are held back and never hatch"
   ],
   "e": "Neotenics allow colony expansion and budding.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4527,11 +4527,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Termite soldiers are:",
-  "a": "Sterile, blind adults that defend the colony and can't feed themselves",
+  "a": "Sterile, blind defenders fed by workers",
   "w": [
-   "Fertile flyers",
-   "Workers with wings",
-   "Larvae"
+   "Fertile flyers that leave to start new colonies",
+   "Workers that grow wings in spring",
+   "Young larvae that do the tunneling"
   ],
   "e": "Soldiers have enlarged heads and mandibles and are fed by workers.",
   "s": "Termite Training Manual"
@@ -4551,11 +4551,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "What environmental conditions trigger subterranean termite swarms in Arizona?",
-  "a": "Warm, humid conditions, often after monsoon rain",
+  "a": "Warm, humid conditions, often after rain",
   "w": [
-   "Freezing nights",
-   "Strong winds",
-   "Dry heat with no rain"
+   "Freezing nights following a strong cold front",
+   "Strong winds out of the southwest",
+   "Dry heat with no rain for several weeks"
   ],
   "e": "The desert subterranean termite swarms at dusk after rain, July-September.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4579,7 +4579,7 @@ window.QUESTIONS = [
   "w": [
    "About 25%",
    "About 50%",
-   "Nearly all"
+   "Nearly all of them"
   ],
   "e": "Most swarmers die from predators, drying out or failure to find a site.",
   "s": "Termite Training Manual"
@@ -4587,10 +4587,10 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "What is the most destructive termite in Arizona?",
-  "a": "Desert subterranean termite (Heterotermes aureus)",
+  "a": "Desert subterranean termite",
   "w": [
    "Western drywood termite",
-   "Formosan termite",
+   "Formosan subterranean termite",
    "Desert dampwood termite"
   ],
   "e": "H. aureus tolerates heat and dryness and attacks sound wood.",
@@ -4613,9 +4613,9 @@ window.QUESTIONS = [
   "q": "Heterotermes aureus mud tubes are characteristically:",
   "a": "Small, strong, round and light-colored",
   "w": [
-   "Flat, dirty dark brown",
-   "Paper-thin and gray",
-   "Absent; it builds no tubes"
+   "Flat, crumbly, wide and dirty dark brown",
+   "Paper-thin, wide and gray",
+   "None; it never builds mud tubes"
   ],
   "e": "Fecal \"plaster\" gives them a light yellowish color.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4623,11 +4623,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Arid-land subterranean termite (Reticulitermes tibialis) mud tubes tend to be:",
-  "a": "Flatter, less solid and dirty dark brown",
+  "a": "Flatter, less solid and dark brown",
   "w": [
-   "Small, round and light",
-   "Glossy black",
-   "Made of wood pellets"
+   "Small, round, strong and light tan",
+   "Glossy black and very hard",
+   "Made of packed fecal pellets"
   ],
   "e": "Tube appearance helps distinguish the two Arizona subterraneans.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4637,9 +4637,9 @@ window.QUESTIONS = [
   "q": "H. aureus \"drop tubes\" are:",
   "a": "Mud tubes hanging down from ceilings or beams",
   "w": [
-   "Pellet piles",
-   "Shed wings",
-   "Holes in drywall"
+   "Piles of six-sided pellets under kick holes",
+   "Shed wings collected on window sills",
+   "Small pinholes in drywall paint"
   ],
   "e": "Drop tubes from ceilings indicate desert subterranean termites.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4647,11 +4647,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Heterotermes aureus alates are what color?",
-  "a": "Pale, yellow to yellow-brown with nearly clear wings",
+  "a": "Pale yellow with nearly clear wings",
   "w": [
-   "Black with smoky wings",
-   "Bright red",
-   "Green"
+   "Black with smoky gray wings and black legs",
+   "Bright red with orange wings",
+   "Dark brown with spotted wings"
   ],
   "e": "R. tibialis alates are dark brown to black.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4661,9 +4661,9 @@ window.QUESTIONS = [
   "q": "When does Reticulitermes tibialis swarm at elevations above 4,000 ft?",
   "a": "Summer, usually June and July",
   "w": [
-   "December",
+   "December and January",
    "Only at night in winter",
-   "Never"
+   "It does not swarm at that elevation"
   ],
   "e": "Below 4,000 ft, small flights occur January-March.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4673,9 +4673,9 @@ window.QUESTIONS = [
   "q": "Unlike most subterranean termites, R. tibialis swarms:",
   "a": "During daylight on sunny days",
   "w": [
-   "Only at midnight",
-   "Only in snow",
-   "Underground"
+   "Only around midnight in summer",
+   "Only during light snowfall",
+   "Underground, never above the soil"
   ],
   "e": "Most other subterraneans fly at night or dusk.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4683,11 +4683,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Gnathamitermes perplexus is known for:",
-  "a": "Covering desert plants and debris with sheets of mud tubes",
+  "a": "Sheets of mud tubes over desert plants and debris",
   "w": [
-   "Destroying sound structural lumber",
-   "Living in furniture",
-   "Making drop tubes"
+   "Destroying sound structural lumber in homes and garages",
+   "Living inside furniture and cabinets",
+   "Building drop tubes from ceilings"
   ],
   "e": "It's a desert decomposer, occasionally a nuisance pest.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4695,11 +4695,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Is chemical treatment needed for Gnathamitermes or Amitermes found only in the landscape?",
-  "a": "No, not unless found in a structure",
+  "a": "No, unless found in a structure",
   "w": [
-   "Yes, always",
-   "Only fumigation",
-   "Yes, monthly"
+   "Yes, any colony near a home must be treated",
+   "Only by fumigating the soil",
+   "Yes, on a monthly schedule"
   ],
   "e": "These desert termites are important decomposers.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4707,11 +4707,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "The only dampwood termite considered a structural pest in Arizona is:",
-  "a": "Desert dampwood termite (Paraneotermes simplicicornis)",
+  "a": "Desert dampwood termite",
   "w": [
    "Pacific dampwood termite",
    "Nevada dampwood termite",
-   "Formosan termite"
+   "Formosan subterranean termite"
   ],
   "e": "Despite the name, it is classified in the drywood family Kalotermitidae.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4743,11 +4743,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Do drywood termites need contact with the soil?",
-  "a": "No, they live entirely within the wood",
+  "a": "No, they live inside the wood",
   "w": [
-   "Yes, always",
-   "Only in winter",
-   "Only as swarmers"
+   "Yes, they always need soil contact",
+   "Only during the winter months",
+   "Only as swarmers before mating"
   ],
   "e": "They get moisture from the wood itself.",
   "s": "Arizona Termites of Economic Importance (AZ1369)"
@@ -4781,9 +4781,9 @@ window.QUESTIONS = [
   "q": "Which termite type has no true worker caste, with nymphs doing the work?",
   "a": "Drywood and dampwood termites",
   "w": [
-   "Subterranean termites",
+   "Subterranean termites only",
    "Formosan termites only",
-   "All termites"
+   "All termites, including subterraneans"
   ],
   "e": "Kalotermitid nymphs (pseudergates) do the work.",
   "s": "Termite Training Manual"
@@ -4793,9 +4793,9 @@ window.QUESTIONS = [
   "q": "Subterranean termites eat wood how?",
   "a": "Along the grain, mostly the softer springwood",
   "w": [
-   "Across the grain, leaving smooth chambers",
-   "Only the bark",
-   "Only painted wood"
+   "Across the grain, leaving smooth clean chambers",
+   "Only the bark and outer sapwood",
+   "Only painted or finished wood surfaces"
   ],
   "e": "Subterranean galleries follow the grain and contain soil.",
   "s": "Termite Training Manual"
@@ -4803,11 +4803,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Drywood termites eat wood how?",
-  "a": "Across the grain, leaving smooth, clean galleries",
+  "a": "Across the grain, in smooth, clean galleries",
   "w": [
-   "Only with the grain",
-   "With soil-packed galleries",
-   "Only outer surface"
+   "Only with the grain, in tunnels packed with soil",
+   "In galleries filled with mud and soil",
+   "Only on the outer weathered surface"
   ],
   "e": "Their galleries are clean and contain pellets.",
   "s": "Termite Training Manual"
@@ -4815,11 +4815,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Why do subterranean termites build mud (shelter) tubes?",
-  "a": "To bridge non-cellulose surfaces while staying moist and protected",
+  "a": "To cross non-wood surfaces while staying moist",
   "w": [
-   "To store food",
-   "To house the queen",
-   "To swarm through"
+   "To store food reserves for the winter months ahead",
+   "To house the queen and young",
+   "To launch swarmers from the roof line"
   ],
   "e": "Tubes protect from drying out and predators.",
   "s": "Termite Training Manual"
@@ -4829,9 +4829,9 @@ window.QUESTIONS = [
   "q": "Active subterranean termite tubes are usually:",
   "a": "Darker and moist, possibly with live termites",
   "w": [
-   "Dry and crumbling",
-   "White",
-   "Filled with pellets"
+   "Dry, crumbly and pale in color",
+   "White and powdery like chalk",
+   "Filled with six-sided pellets"
   ],
   "e": "Break a small section and check for termites and repair activity.",
   "s": "Termite Training Manual"
@@ -4839,11 +4839,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Formosan subterranean termite soldiers have:",
-  "a": "Oval heads and a frontal gland that secretes a white defensive fluid",
+  "a": "Oval heads and a gland that oozes white fluid",
   "w": [
-   "Rectangular heads",
-   "No mandibles",
-   "Wings"
+   "Rectangular heads with very short, stubby mandibles",
+   "No mandibles at all, only a nozzle",
+   "Wings that they keep after swarming"
   ],
   "e": "Formosans are not established in Arizona.",
   "s": "Truman's Guide Ch. 7"
@@ -4851,11 +4851,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "The main goal of a subterranean termite liquid treatment is to:",
-  "a": "Establish a continuous chemical treated zone between soil and structure",
+  "a": "A continuous treated zone between soil and structure",
   "w": [
-   "Kill every termite in the yard",
-   "Fumigate the soil",
-   "Repel ants"
+   "Killing every termite in the yard and neighborhood for good",
+   "Fumigating the soil under the house",
+   "Repelling ants away from the foundation"
   ],
   "e": "Gaps in the barrier let termites through.",
   "s": "Termite Training Manual"
@@ -4875,11 +4875,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Drilling at an angle through a slab next to a foundation is called:",
-  "a": "Angle drilling (sub-slab injection)",
+  "a": "Angle drilling",
   "w": [
    "Rodding",
    "Trenching",
-   "Foaming"
+   "Foaming the void"
   ],
   "e": "It reaches soil beneath the slab edge.",
   "s": "Termite Training Manual"
@@ -4901,9 +4901,9 @@ window.QUESTIONS = [
   "q": "When inspecting wood, applicators may use:",
   "a": "Non-destructive probing and sounding",
   "w": [
-   "Sledgehammers",
+   "Sledgehammers to break open walls and floors",
    "Drilling holes in finished walls",
-   "Removing siding"
+   "Removing siding to look behind it"
   ],
   "e": "R3-8-307 allows non-destructive probing and sounding.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -4911,11 +4911,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Drywood termite control options include:",
-  "a": "Localized treatment in the wood, or whole-structure fumigation",
+  "a": "Localized treatment of the wood, or fumigation",
   "w": [
-   "Soil barrier only",
-   "Mulch removal only",
-   "Ant bait"
+   "A liquid soil barrier around the foundation only",
+   "Removing mulch from the flower beds only",
+   "Ant bait placed along the baseboards"
   ],
   "e": "Fumigation (tarping and gassing) treats the whole structure.",
   "s": "Termite Training Manual"
@@ -4923,11 +4923,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Dampwood termite control mainly involves:",
-  "a": "Fixing moisture problems and replacing damp, damaged wood",
+  "a": "Fixing moisture problems and replacing damp wood",
   "w": [
-   "Fumigation",
-   "Soil barriers",
-   "Baits only"
+   "Fumigating the entire structure under a tarp for 24 hours",
+   "Liquid soil barriers around the foundation",
+   "Bait stations placed along the perimeter"
   ],
   "e": "Removing moisture removes the termites' habitat.",
   "s": "Termite Training Manual"
@@ -4935,11 +4935,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Termite bait systems work by:",
-  "a": "Slow-acting toxicants (often chitin synthesis inhibitors) carried back to the colony",
+  "a": "Slow-acting toxicants carried back to the colony",
   "w": [
-   "Repelling termites",
-   "Fumigating the soil",
-   "Creating a physical barrier"
+   "Repelling termites away from the structure for years",
+   "Fumigating the soil around the stations",
+   "Creating a physical barrier in the soil"
   ],
   "e": "Baits can eliminate colonies when properly monitored.",
   "s": "Truman's Guide Ch. 7"
@@ -4949,9 +4949,9 @@ window.QUESTIONS = [
   "q": "Powderpost beetle larvae reduce wood to:",
   "a": "Fine, flour-like powder",
   "w": [
-   "Coarse pellets",
-   "Mud",
-   "Long shavings"
+   "Coarse, six-sided pellets",
+   "Packed mud and soil",
+   "Long, stringy shavings"
   ],
   "e": "Lyctid powderposts attack hardwoods; exit holes are small and round.",
   "s": "Termite Training Manual"
@@ -4959,11 +4959,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Re-infesting wood-boring beetles include:",
-  "a": "Powderpost beetles, deathwatch/anobiid beetles and old house borer",
+  "a": "Powderpost, anobiid and old house borer beetles",
   "w": [
-   "Metallic wood borers",
-   "Most longhorned beetles",
-   "Bark beetles in live trees"
+   "Metallic wood borers emerging from newly milled lumber",
+   "Most longhorned beetles in firewood",
+   "Bark beetles living in live trees"
   ],
   "e": "Re-infesting beetles can re-attack seasoned wood in structures.",
   "s": "Termite Training Manual"
@@ -4997,9 +4997,9 @@ window.QUESTIONS = [
   "q": "Metallic (flatheaded) wood borer larvae are recognized by:",
   "a": "A flattened, enlarged area behind the head",
   "w": [
-   "A round head",
-   "No legs and a long tail",
-   "Hairy bodies"
+   "A rounded head and long, cylindrical body",
+   "No legs and a long tail filament",
+   "A hairy body and bright stripes"
   ],
   "e": "Exit holes are oval.",
   "s": "Termite Training Manual"
@@ -5011,7 +5011,7 @@ window.QUESTIONS = [
   "w": [
    "Flatheaded borers",
    "Wireworms",
-   "Grubs of scarabs"
+   "Grubs of scarab beetles"
   ],
   "e": "Their exit holes are round.",
   "s": "Termite Training Manual"
@@ -5019,11 +5019,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Anobiid beetles are often found in:",
-  "a": "Poorly ventilated crawl spaces where moisture collects",
+  "a": "Damp, poorly ventilated crawl spaces",
   "w": [
    "Dry desert attics only",
-   "Live palms",
-   "Concrete"
+   "Live palm trunks in landscaped yards",
+   "Concrete block walls"
   ],
   "e": "Moisture favors anobiid infestation.",
   "s": "Termite Training Manual"
@@ -5033,9 +5033,9 @@ window.QUESTIONS = [
   "q": "Wood-destroying fungi generally attack wood above what moisture content?",
   "a": "About 20%",
   "w": [
-   "5%",
-   "10%",
-   "50%"
+   "About 5%",
+   "About 10%",
+   "About 50%"
   ],
   "e": "Air-dried wood is typically below about 19-20%; fungi need more.",
   "s": "Termite Training Manual"
@@ -5043,11 +5043,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "On an Arizona WDIIR, wood-destroying fungi are listed as:",
-  "a": "Excessive moisture (a conducive condition), not identified",
+  "a": "Excessive moisture (a conducive condition)",
   "w": [
-   "A WDO infestation",
-   "Termite damage",
-   "Not reported"
+   "A wood-destroying organism infestation",
+   "Termite damage to framing",
+   "Nothing; fungi are not reported"
   ],
   "e": "Inspectors don't identify fungi; they report the moisture condition.",
   "s": "Termite Training Manual"
@@ -5055,11 +5055,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "What is efflorescence?",
-  "a": "White mineral deposits on masonry from moisture movement",
+  "a": "White mineral deposits from moisture movement",
   "w": [
-   "Termite frass",
-   "Fungal growth on wood",
-   "Bird droppings"
+   "Termite frass pushed out of the wall through cracks",
+   "Fungal growth on damp wood framing",
+   "Bird droppings on block walls"
   ],
   "e": "It signals moisture moving through porous materials.",
   "s": "Termite Training Manual"
@@ -5069,8 +5069,8 @@ window.QUESTIONS = [
   "q": "Which is an example of earth-to-wood contact?",
   "a": "Wooden porch posts or trellis set in soil",
   "w": [
-   "A stucco wall",
-   "A tile roof",
+   "A stucco wall with a weep screed above grade",
+   "A tile roof with wood battens",
    "Wood siding 6 feet above grade"
   ],
   "e": "Wood touching soil gives termites direct access.",
@@ -5079,11 +5079,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Stucco extending below grade is a conducive condition because:",
-  "a": "Termites can hide tubes behind it, unseen",
+  "a": "Termites can hide tubes behind it",
   "w": [
-   "It looks bad",
-   "It holds heat",
-   "It increases property value"
+   "It looks bad from the street and lowers curb appeal",
+   "It holds heat in the summer",
+   "It raises the property's value"
   ],
   "e": "Faulty grade and stucco below grade create hidden entry.",
   "s": "Termite Training Manual"
@@ -5107,7 +5107,7 @@ window.QUESTIONS = [
   "w": [
    "Faulty grade",
    "Cellulose debris",
-   "Not reportable"
+   "Not reportable on a WDIIR"
   ],
   "e": "Moisture attracts termites.",
   "s": "Termite Training Manual"
@@ -5127,11 +5127,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "What is the purpose of the WDIIR graph/diagram?",
-  "a": "To show locations of evidence, damage, conducive conditions and inaccessible areas",
+  "a": "To mark evidence, damage, conditions and inaccessible areas",
   "w": [
-   "To bill the customer",
-   "To show furniture layout",
-   "To diagram plumbing"
+   "To bill the customer for each item found",
+   "To show the furniture layout for the movers",
+   "To diagram the plumbing for the buyer"
   ],
   "e": "R3-8-501(E) requires the diagram.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -5151,11 +5151,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Imidacloprid at sublethal doses affects termite:",
-  "a": "Behavior, such as tunneling and grooming, before death",
+  "a": "Behavior, like tunneling and grooming",
   "w": [
-   "Color",
-   "Wing growth",
-   "Egg color only"
+   "Body color and wing pattern of the swarmers",
+   "Wing growth during swarming",
+   "Egg color in the queen's chamber"
   ],
   "e": "Nonrepellents cause impaired termites that spread effects.",
   "s": "Truman's Guide Ch. 7"
@@ -5165,9 +5165,9 @@ window.QUESTIONS = [
   "q": "A \"monolithic\" slab is:",
   "a": "Slab and footing poured together as one piece",
   "w": [
-   "A slab floating inside the stem wall",
-   "A wood floor",
-   "A slab with no footing"
+   "A slab floating inside the stem wall foundation",
+   "A wood floor on piers",
+   "A slab with no footing underneath"
   ],
   "e": "Floating slabs are poured separately inside stem walls.",
   "s": "Termite Training Manual"
@@ -5175,11 +5175,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Why are floating slabs more vulnerable to termites?",
-  "a": "The joint between slab and stem wall gives termites a hidden path",
+  "a": "The slab-stem wall joint gives termites a hidden path",
   "w": [
-   "They are thicker",
-   "They are pretreated twice",
-   "They float on water"
+   "They are thicker than monolithic slabs",
+   "They are pretreated twice by builders",
+   "They float on a layer of water"
   ],
   "e": "Treat the expansion joint and stem wall interior critically.",
   "s": "Termite Training Manual"
@@ -5187,11 +5187,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "A bath trap is:",
-  "a": "An opening in the slab under a tub drain leaving soil exposed",
+  "a": "A slab opening under a tub drain with exposed soil",
   "w": [
-   "A drain plug",
-   "A fly trap",
-   "A rodent trap"
+   "A rubber drain plug in the tub",
+   "A sticky fly trap under the sink",
+   "A rodent trap behind the toilet"
   ],
   "e": "Bath traps are critical areas for treatment.",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -5199,11 +5199,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "How deep should drill holes go for sub-slab injection?",
-  "a": "Through the slab to reach the soil beneath",
+  "a": "Through the slab into the soil beneath",
   "w": [
-   "Halfway into the slab",
-   "Only into the tile",
-   "10 feet down"
+   "Halfway into the slab, then sealed with caulk",
+   "Only through the tile and mortar bed",
+   "About 10 feet into the soil"
   ],
   "e": "Treatment must reach the soil to form a continuous zone.",
   "s": "Premise 75 label"
@@ -5211,11 +5211,11 @@ window.QUESTIONS = [
  {
   "c": "Termites & Wood-Destroying Organisms",
   "q": "Swarmers emerging indoors in spring from a wall usually indicate:",
-  "a": "An established colony infesting the structure",
+  "a": "An established colony in the structure",
   "w": [
-   "A new colony that just arrived",
-   "Ants only",
-   "Nothing to worry about"
+   "A new colony that just arrived from outside",
+   "Ants, not termites",
+   "Nothing to worry about yet"
   ],
   "e": "Indoor swarms mean termites already have access.",
   "s": "Truman's Guide Ch. 7"
@@ -5237,9 +5237,9 @@ window.QUESTIONS = [
   "q": "Carpenter ant frass contains:",
   "a": "Wood shavings and insect parts",
   "w": [
-   "Six-sided pellets",
-   "Mud",
-   "Nothing"
+   "Six-sided fecal pellets",
+   "Mud and soil",
+   "Fine flour-like powder"
   ],
   "e": "It looks like coarse sawdust.",
   "s": "Termite Training Manual"
@@ -5247,7 +5247,7 @@ window.QUESTIONS = [
  {
   "c": "Fumigation",
   "q": "Aluminum phosphide releases which fumigant gas?",
-  "a": "Phosphine (hydrogen phosphide, PH3)",
+  "a": "Phosphine",
   "w": [
    "Sulfuryl fluoride",
    "Methyl bromide",
@@ -5271,11 +5271,11 @@ window.QUESTIONS = [
  {
   "c": "Fumigation",
   "q": "Why can phosphine be a fire hazard?",
-  "a": "It can ignite spontaneously at high concentrations, especially if tablets pile up or get wet",
+  "a": "It can ignite if tablets pile up or get wet",
   "w": [
-   "It's oil based",
-   "It's only flammable in cold",
-   "It isn't a fire hazard"
+   "It is oil-based and burns when sprayed",
+   "It is only flammable in cold weather",
+   "It is not a fire hazard at all"
   ],
   "e": "Never pile tablets or expose them to water.",
   "s": "AZ Ag Fumigation Manual"
@@ -5285,7 +5285,7 @@ window.QUESTIONS = [
   "q": "Phosphine is corrosive to which metals?",
   "a": "Copper, silver and gold",
   "w": [
-   "Iron only",
+   "Iron and steel only",
    "Plastic",
    "Glass"
   ],
@@ -5307,11 +5307,11 @@ window.QUESTIONS = [
  {
   "c": "Fumigation",
   "q": "Why is chloropicrin added to methyl bromide or sulfuryl fluoride?",
-  "a": "As a warning agent, because those gases are odorless",
+  "a": "As a warning agent, since those gases are odorless",
   "w": [
-   "To make it cheaper",
-   "To color the gas",
-   "To speed aeration"
+   "To make the product cheaper to manufacture and ship",
+   "To give the gas a visible color",
+   "To speed up aeration afterward"
   ],
   "e": "Its eye irritation warns people away.",
   "s": "AZ Ag Fumigation Manual"
@@ -5319,11 +5319,11 @@ window.QUESTIONS = [
  {
   "c": "Fumigation",
   "q": "What respiratory protection is needed when fumigant levels are unknown or above limits?",
-  "a": "SCBA (self-contained breathing apparatus)",
+  "a": "SCBA",
   "w": [
-   "Dust mask",
+   "Paper dust mask",
    "Half-face cartridge respirator",
-   "None"
+   "No respirator is needed outdoors"
   ],
   "e": "SCBA supplies clean air independent of the atmosphere.",
   "s": "AZ Ag Fumigation Manual"
@@ -5369,9 +5369,9 @@ window.QUESTIONS = [
   "q": "Why must a structure be aerated after fumigation?",
   "a": "To lower gas to safe levels before re-entry",
   "w": [
-   "To dry the paint",
-   "To warm it up",
-   "To let termites leave"
+   "To help the interior paint dry faster",
+   "To warm the structure back up",
+   "To let surviving termites leave"
   ],
   "e": "Clearance testing confirms safe levels.",
   "s": "AZ Ag Fumigation Manual"
@@ -5379,11 +5379,11 @@ window.QUESTIONS = [
  {
   "c": "Fumigation",
   "q": "In Arizona, who may perform fumigation?",
-  "a": "Applicators certified in fumigation or under their immediate supervision",
+  "a": "Fumigation-certified applicators or those they supervise",
   "w": [
-   "Any registered applicator",
-   "Homeowners with a permit",
-   "Only the fire department"
+   "Any registered applicator with a respirator",
+   "Homeowners with a county permit",
+   "Only the local fire department"
   ],
   "e": "R3-8-308(A).",
   "s": "A.A.C. Title 3, Ch. 8 (R3-8 rules)"
@@ -5391,11 +5391,11 @@ window.QUESTIONS = [
  {
   "c": "Fumigation",
   "q": "Fumigants kill which life stages that other treatments may miss?",
-  "a": "All stages inside the commodity or structure, including eggs if dosage and time are adequate",
+  "a": "All stages, if dose and exposure time are adequate",
   "w": [
-   "Only adults",
-   "Only larvae",
-   "None"
+   "Only the adult stage",
+   "Only the larval stage",
+   "None; fumigants only repel insects"
   ],
   "e": "Eggs and pupae are hardest to kill; underdosing lets them survive.",
   "s": "AZ Ag Fumigation Manual"
@@ -5417,9 +5417,9 @@ window.QUESTIONS = [
   "q": "Phosphine resistance in stored grain insects develops when:",
   "a": "Fumigations are underdosed or poorly sealed",
   "w": [
-   "Fumigations are too long",
-   "Bins are sealed well",
-   "Temperatures are low"
+   "Fumigations run too long",
+   "Bins are sealed too tightly",
+   "Temperatures are too low for insects to breathe"
   ],
   "e": "Leaky fumigations leave survivors and select for resistance.",
   "s": "AZ Ag Fumigation Manual"
@@ -5429,7 +5429,7 @@ window.QUESTIONS = [
   "q": "Kissing bugs are also known as:",
   "a": "Conenose bugs, triatomines, or Hualapai tigers",
   "w": [
-   "Assassin flies",
+   "Assassin flies, sand gnats, or desert gnat bugs",
    "Bed mites",
    "Desert lice"
   ],
@@ -5475,11 +5475,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Triatoma rubida can be distinguished by:",
-  "a": "Reddish or brownish-red markings on the edges of the abdomen",
+  "a": "Reddish markings along the edges of the abdomen",
   "w": [
-   "A solid black body with no markings",
-   "Bright yellow wings",
-   "A curved pronotum"
+   "A solid black body with no markings anywhere at all",
+   "Bright yellow wings with black veins",
+   "A strongly up-curved, uniformly dark pronotum"
   ],
   "e": "Its lateral abdominal markings show outside the folded wings.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5499,11 +5499,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Kissing bugs usually live outdoors in association with:",
-  "a": "Woodrat (pack rat) nests and other wildlife",
+  "a": "Woodrat (pack rat) nests",
   "w": [
-   "Bird baths",
-   "Swimming pools",
-   "Grain bins"
+   "Bird baths and fountains in the backyard",
+   "Swimming pools and spa covers",
+   "Grain bins and feed rooms"
   ],
   "e": "They can also be found in doghouse and chicken coop bedding.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5523,11 +5523,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Kissing bugs are attracted to people by:",
-  "a": "Exhaled gases, skin odors and body warmth",
+  "a": "Exhaled gases, skin odors and warmth",
   "w": [
-   "Loud noises",
-   "Bright colors of clothing",
-   "Perfume only"
+   "Loud noises like televisions and music",
+   "Bright colors of clothing and bedding",
+   "Perfume and scented lotions only"
   ],
   "e": "They feed mainly at night, then move away from the host.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5537,9 +5537,9 @@ window.QUESTIONS = [
   "q": "How long does a kissing bug take to feed?",
   "a": "About 10 to 30 minutes",
   "w": [
-   "2 seconds",
-   "Several hours",
-   "2 days"
+   "About 2 to 3 seconds",
+   "Several hours at a time",
+   "Two full days"
   ],
   "e": "Fully engorged bugs take 1-5 times their weight in blood.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5561,9 +5561,9 @@ window.QUESTIONS = [
   "q": "How do kissing bugs overwinter?",
   "a": "As developing nymphs",
   "w": [
-   "As eggs",
-   "As adults in homes",
-   "They migrate south"
+   "As eggs in rodent nests",
+   "As adults hiding in homes",
+   "They migrate south to Mexico"
   ],
   "e": "Nymphs molt into adults in spring.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5571,11 +5571,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Can immature kissing bugs fly?",
-  "a": "No, only adults fly; nymphs crawl",
+  "a": "No, only adults fly",
   "w": [
-   "Yes, all stages fly",
-   "Only first instars fly",
-   "Only males fly"
+   "Yes, all stages can fly short distances",
+   "Only first-stage nymphs fly",
+   "Only the males can fly"
   ],
   "e": "Dispersal flight is by adults.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5595,11 +5595,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "How is T. cruzi transmitted from a kissing bug?",
-  "a": "Through the bug's feces rubbed into the bite or moist tissues",
+  "a": "Through feces rubbed into the bite",
   "w": [
-   "Directly through the bite saliva",
-   "Through the air",
-   "By touching the bug's wings"
+   "Directly through the saliva during the bite",
+   "Through the air from crushed bugs",
+   "By touching the bug's wings or legs"
   ],
   "e": "The bite itself does not transmit the parasite.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5619,11 +5619,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "What is the biggest health risk kissing bugs pose to Arizonans?",
-  "a": "Severe allergic reactions (anaphylaxis) after repeated bites",
+  "a": "Severe allergic reactions after repeated bites",
   "w": [
-   "Chagas in most cases",
-   "Malaria",
-   "Hair loss"
+   "Chagas disease in most bite cases statewide",
+   "Malaria carried from Mexico",
+   "Hair loss around the bite"
   ],
   "e": "Sensitized people can have life-threatening reactions.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5631,11 +5631,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Why are kissing bug bites usually painless at first?",
-  "a": "Their saliva contains an anesthetic",
+  "a": "Their saliva numbs the skin",
   "w": [
-   "They don't pierce skin",
-   "They bite only through clothing",
-   "People are always asleep"
+   "They don't actually pierce the skin",
+   "They bite only through clothing and sheets",
+   "People are always deeply asleep"
   ],
   "e": "Itching and welts develop afterward.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5645,9 +5645,9 @@ window.QUESTIONS = [
   "q": "What does the UA Extension guide say is the best exclusion device for sensitized people at risk of anaphylaxis?",
   "a": "A bed net tucked under the mattress",
   "w": [
-   "A bug zapper",
-   "Ultrasonic repellers",
-   "Leaving lights on"
+   "A bug zapper hung near the bedroom window",
+   "Ultrasonic repellers plugged in nightly",
+   "Leaving lights on in the bedroom all night"
   ],
   "e": "Bed nets keep bugs off sleeping people.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5657,9 +5657,9 @@ window.QUESTIONS = [
   "q": "Pest professionals can remediate rodent nests near buildings within about what distance?",
   "a": "350 feet",
   "w": [
-   "5 feet",
-   "50 feet",
-   "1 mile"
+   "About 5 feet",
+   "About 50 feet",
+   "About 1 mile"
   ],
   "e": "Leave distant nests so bugs have somewhere else to live.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5667,11 +5667,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Why leave distant pack rat nests intact?",
-  "a": "Kissing bugs keep an alternate home and are less likely to move into the house",
+  "a": "The bugs keep a home and are less likely to move indoors",
   "w": [
-   "They are protected by law",
-   "Nests repel scorpions",
-   "It saves time only"
+   "They are protected wildlife under state law and can't be touched",
+   "Their nests repel scorpions away from the house",
+   "It saves time and lowers the price of the job"
   ],
   "e": "Removing all nests can push bugs toward homes.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5691,11 +5691,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "In the Schmidt 2022 study, which two weather factors best predicted T. rubida flights?",
-  "a": "Warm evening temperatures and low wind speed",
+  "a": "Warm evenings and low wind",
   "w": [
    "Humidity and moonlight",
    "Rainfall and barometric pressure",
-   "Cloud cover and dew"
+   "Cloud cover and morning dew"
   ],
   "e": "Humidity and moonlight appeared unimportant.",
   "s": "Schmidt et al. 2022, Kissing Bug Flight"
@@ -5705,9 +5705,9 @@ window.QUESTIONS = [
   "q": "Kissing bug flights in the Schmidt study were highest at temperatures of about:",
   "a": "26-35 °C (about 79-95 °F)",
   "w": [
-   "0-10 °C",
-   "15-20 °C",
-   "Above 45 °C"
+   "0-10 °C (about 32-50 °F)",
+   "15-20 °C (about 59-68 °F)",
+   "Above 45 °C (about 113 °F)"
   ],
   "e": "Flights dropped below or above that range.",
   "s": "Schmidt et al. 2022, Kissing Bug Flight"
@@ -5715,11 +5715,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Flights were reduced when wind speed exceeded about:",
-  "a": "14 km/h (9 mph)",
+  "a": "About 9 mph",
   "w": [
-   "2 mph",
-   "30 mph",
-   "50 mph"
+   "About 2 mph",
+   "About 30 mph",
+   "About 50 mph"
   ],
   "e": "Low wind evenings are peak risk.",
   "s": "Schmidt et al. 2022, Kissing Bug Flight"
@@ -5729,9 +5729,9 @@ window.QUESTIONS = [
   "q": "The peak of kissing bug flight season in the Schmidt study was:",
   "a": "About June 20 to July 5",
   "w": [
-   "January 1-15",
-   "April 1-15",
-   "September 15-30"
+   "About January 1 to 15",
+   "About April 1 to 15",
+   "About September 15 to 30"
   ],
   "e": "Homeowners should be most watchful then.",
   "s": "Schmidt et al. 2022, Kissing Bug Flight"
@@ -5739,11 +5739,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Arizona residents can get a kissing bug tested for T. cruzi by contacting:",
-  "a": "The Arizona Department of Health Services (vbzd@azdhs.gov)",
+  "a": "Arizona Department of Health Services",
   "w": [
-   "The PMD",
-   "The county assessor",
-   "Their HOA"
+   "The Pest Management Division",
+   "The county assessor's office",
+   "Their homeowners association"
   ],
   "e": "Approved bugs go through the state lab to CDC.",
   "s": "What You Should Know About Kissing Bugs (AZ1992)"
@@ -5753,9 +5753,9 @@ window.QUESTIONS = [
   "q": "Where do mosquitoes lay eggs?",
   "a": "In or near standing water",
   "w": [
-   "In dry sand",
-   "On tree bark only",
-   "In human hair"
+   "In dry, sandy soil",
+   "On the bark of trees only",
+   "In human or pet hair"
   ],
   "e": "Larvae and pupae develop in water.",
   "s": "Pest Training Manual"
@@ -5763,11 +5763,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "The emphasis in mosquito control is:",
-  "a": "Source reduction (eliminating standing water)",
+  "a": "Source reduction (no standing water)",
   "w": [
-   "Fogging every night",
-   "Bug zappers",
-   "Spraying lawns"
+   "Fogging the neighborhood every night",
+   "Bug zappers hung around the yard",
+   "Spraying lawns with a broadcast insecticide"
   ],
   "e": "Removing breeding sites is most effective.",
   "s": "Pest Training Manual"
@@ -5775,11 +5775,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "When is the best time for mosquito adulticiding?",
-  "a": "Cool evenings with little or no wind",
+  "a": "Cool, calm evenings",
   "w": [
-   "Hot afternoons",
-   "Windy mornings",
-   "During rain"
+   "Hot, sunny afternoons",
+   "Windy mornings after sunrise",
+   "During light rain showers"
   ],
   "e": "Adults are active and droplets stay on target.",
   "s": "Pest Training Manual"
@@ -5799,11 +5799,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Aedes aegypti, present in Arizona cities, prefers to breed in:",
-  "a": "Small containers like buckets, saucers and tires",
+  "a": "Small containers like buckets and tires",
   "w": [
-   "Large lakes",
-   "Fast rivers",
-   "Swimming pools only"
+   "Large, clean lakes and reservoirs",
+   "Fast-moving rivers and canals",
+   "Chlorinated swimming pools only"
   ],
   "e": "Container breeders need container sanitation.",
   "s": "Tenywa et al. 2026, Aedes kdr study"
@@ -5847,7 +5847,7 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "The best control for filth flies is:",
-  "a": "Sanitation: removing breeding material",
+  "a": "Sanitation",
   "w": [
    "Spraying adults daily",
    "Fly swatters only",
@@ -5861,9 +5861,9 @@ window.QUESTIONS = [
   "q": "House fly development speed depends on:",
   "a": "Temperature, humidity and food supply",
   "w": [
-   "Moon phase",
-   "Day of the week",
-   "Soil color"
+   "Moon phase and the length of the day",
+   "The day of the week and traffic levels",
+   "Soil color and the type of building"
   ],
   "e": "Hot weather can produce a generation in about a week.",
   "s": "Pest Training Manual"
@@ -5871,11 +5871,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Air curtains (door fans) help control flies by:",
-  "a": "Blowing air across doorways to keep flies out",
+  "a": "Blowing air across doorways",
   "w": [
-   "Killing flies",
-   "Attracting flies",
-   "Spreading insecticide"
+   "Killing flies with an electric grid",
+   "Attracting flies away from doors with light",
+   "Spreading insecticide mist at entrances"
   ],
   "e": "They're mechanical exclusion devices.",
   "s": "Pest Training Manual"
@@ -5883,11 +5883,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "An ectoparasite is:",
-  "a": "A parasite living on the outside of its host",
+  "a": "A parasite living on its host's outside",
   "w": [
-   "A parasite inside the gut",
-   "A free-living insect",
-   "A plant pest"
+   "A parasite living inside the host's gut",
+   "A free-living insect that bites occasionally",
+   "A plant pest that feeds on sap"
   ],
   "e": "Fleas, lice, ticks and mites are ectoparasites.",
   "s": "Pest Training Manual"
@@ -5897,9 +5897,9 @@ window.QUESTIONS = [
   "q": "Fleas transmit which diseases?",
   "a": "Plague and murine typhus",
   "w": [
-   "Lyme disease",
+   "Lyme disease and anaplasmosis",
    "Malaria",
-   "Chagas"
+   "Chagas disease"
   ],
   "e": "Oriental rat fleas are classic plague vectors.",
   "s": "Pest Training Manual"
@@ -5907,11 +5907,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Plague in the U.S. Southwest usually starts in:",
-  "a": "Wild rodent populations like ground squirrels and prairie dogs",
+  "a": "Wild rodents like ground squirrels",
   "w": [
-   "Domestic cats only",
-   "Mosquitoes",
-   "Contaminated water"
+   "Domestic cats and dogs only",
+   "Mosquitoes that feed on wildlife",
+   "Contaminated well and pond water"
   ],
   "e": "Flea control in burrows should precede rodent control.",
   "s": "Pest Training Manual"
@@ -5919,11 +5919,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Flea larvae feed on:",
-  "a": "Organic debris and adult flea feces (dried blood)",
+  "a": "Organic debris and adult flea feces",
   "w": [
-   "Fresh blood from hosts",
-   "Plant roots",
-   "Wood"
+   "Fresh blood taken directly from pets and people",
+   "Plant roots in potted plants",
+   "Wood fibers from floors"
   ],
   "e": "Only adult fleas take blood meals.",
   "s": "Pest Training Manual"
@@ -5931,11 +5931,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Why do fleas often seem to appear suddenly in a vacant home when people return?",
-  "a": "Pupae in cocoons wait and emerge when they sense vibration and warmth",
+  "a": "Pupae wait in cocoons until they sense a host",
   "w": [
-   "Fleas fly in through windows",
-   "They hatch from carpet fibers",
-   "Pets bring them in instantly"
+   "Fleas fly in through open windows",
+   "They hatch out of carpet fibers",
+   "Pets carry them in the moment they arrive"
   ],
   "e": "The pre-emerged adult can wait for months.",
   "s": "Medical Entomology for Students"
@@ -5943,11 +5943,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Which human lice are of medical importance?",
-  "a": "Body lice and head lice (and pubic lice)",
+  "a": "Body, head and pubic lice",
   "w": [
-   "Bird lice",
-   "Book lice",
-   "Bark lice"
+   "Bird lice from nests in the eaves",
+   "Book lice (psocids) in stored paper",
+   "Bark lice on trees and shrubs"
   ],
   "e": "Body lice can transmit epidemic typhus, trench fever and relapsing fever.",
   "s": "Pest Training Manual"
@@ -5967,11 +5967,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "The best prevention for lice is:",
-  "a": "Personal hygiene and not sharing combs, hats or bedding",
+  "a": "Hygiene and not sharing combs or hats",
   "w": [
-   "Spraying homes",
-   "Fogging schools",
-   "Pet flea collars"
+   "Spraying homes with a residual insecticide",
+   "Fogging schools over the weekend",
+   "Pet flea collars worn by children"
   ],
   "e": "Treat people with medical products, not structures.",
   "s": "Pest Training Manual"
@@ -5979,11 +5979,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Bed bugs feed on:",
-  "a": "Human blood, usually at night",
+  "a": "Blood, usually at night",
   "w": [
-   "Plant sap",
-   "Dust mites",
-   "Cellulose"
+   "Plant sap from house plants",
+   "Dust mites in bedding",
+   "Cellulose in mattresses"
   ],
   "e": "Their bites can cause itching and welts.",
   "s": "Pest Training Manual"
@@ -5993,9 +5993,9 @@ window.QUESTIONS = [
   "q": "How long can adult bed bugs survive without feeding?",
   "a": "Several months or longer",
   "w": [
-   "1 day",
-   "1 week",
-   "They must feed daily"
+   "About 1 day",
+   "About 1 week",
+   "They must feed every day"
   ],
   "e": "Long survival makes vacant units risky.",
   "s": "Medical Entomology for Students"
@@ -6003,11 +6003,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Common signs of bed bugs include:",
-  "a": "Dark fecal spots, shed skins, eggs and live bugs along mattress seams",
+  "a": "Fecal spots, shed skins and eggs along mattress seams",
   "w": [
-   "Mud tubes",
-   "Six-sided pellets",
-   "Webbing in corners"
+   "Mud tubes along the baseboards behind the bed",
+   "Six-sided pellets under the headboard",
+   "Webbing in the corners of the ceiling"
   ],
   "e": "Inspection focuses on beds and nearby harborage.",
   "s": "Pest Training Manual"
@@ -6015,11 +6015,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Ticks are what kind of arthropod?",
-  "a": "Arachnids with eight legs as nymphs and adults",
+  "a": "Arachnids, like spiders and mites",
   "w": [
-   "Insects",
-   "Crustaceans",
-   "Spiders"
+   "Insects with six legs at every stage",
+   "Crustaceans related to sow bugs",
+   "True bugs in the order Hemiptera"
   ],
   "e": "Tick larvae have six legs.",
   "s": "Pest Training Manual"
@@ -6030,8 +6030,8 @@ window.QUESTIONS = [
   "a": "A full blood meal",
   "w": [
    "Rainfall",
-   "A host's hair",
-   "Nothing"
+   "Contact with a host's hair",
+   "Nothing at all"
   ],
   "e": "Ticks need blood meals to molt or reproduce.",
   "s": "Pest Training Manual"
@@ -6051,7 +6051,7 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Which tick is the main vector of Lyme disease in the eastern U.S.?",
-  "a": "Blacklegged (deer) tick, Ixodes scapularis",
+  "a": "Blacklegged (deer) tick",
   "w": [
    "Brown dog tick",
    "Lone star tick",
@@ -6075,11 +6075,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "The recommended way to remove an attached tick is:",
-  "a": "Grasp close to the skin with fine tweezers and pull steadily",
+  "a": "Grasp it close to the skin with tweezers and pull steadily",
   "w": [
-   "Burn it with a match",
-   "Cover it in petroleum jelly",
-   "Twist sharply"
+   "Burn it with a match or hot needle",
+   "Smother it with petroleum jelly or nail polish",
+   "Twist sharply and yank it out quickly"
   ],
   "e": "Avoid crushing; clean the bite afterward.",
   "s": "Prevention of Bug Bites, Stings, and Disease"
@@ -6087,11 +6087,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "The best tick control around a home is:",
-  "a": "Treating and managing the yard and pet resting areas, and treating pets",
+  "a": "Managing the yard, pet resting areas and the pets",
   "w": [
-   "Fogging the attic",
-   "Bait stations",
-   "Glue boards"
+   "Fogging the attic and wall voids",
+   "Rodent bait stations around the yard",
+   "Glue boards under beds"
   ],
   "e": "Remove harborage and treat where pets rest.",
   "s": "Pest Training Manual"
@@ -6123,10 +6123,10 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Permethrin repellent products are applied to:",
-  "a": "Clothing and gear, not skin",
+  "a": "Clothing and gear",
   "w": [
-   "Skin only",
-   "Food",
+   "Bare skin only",
+   "Food and dishes",
    "Drinking water"
   ],
   "e": "Permethrin-treated clothing kills and repels ticks.",
@@ -6135,11 +6135,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Chiggers are:",
-  "a": "Larval mites that feed on skin cells and cause itching",
+  "a": "Larval mites that cause intense itching",
   "w": [
-   "Fleas",
-   "Young ticks",
-   "Lice eggs"
+   "Fleas that live in tall grass and weeds",
+   "Young ticks that feed only on rodents",
+   "Lice eggs that hatch on the skin"
   ],
   "e": "They don't burrow or suck blood.",
   "s": "Medical Entomology for Students"
@@ -6147,11 +6147,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Scabies is caused by:",
-  "a": "A mite that burrows into the skin",
+  "a": "A mite that burrows into skin",
   "w": [
-   "A flea",
-   "A louse",
-   "A tick"
+   "A flea that lives on people",
+   "A louse that hides in clothing",
+   "A tick that stays attached"
   ],
   "e": "Scabies is treated medically, not with structural sprays.",
   "s": "Medical Entomology for Students"
@@ -6161,9 +6161,9 @@ window.QUESTIONS = [
   "q": "Fire ant and bee stings can cause life-threatening reactions in:",
   "a": "People allergic to the venom",
   "w": [
-   "Everyone equally",
-   "No one",
-   "Only children"
+   "Everyone equally, regardless of allergy",
+   "No one; stings are never life-threatening",
+   "Only young children"
   ],
   "e": "Anaphylaxis needs emergency care and epinephrine.",
   "s": "Prevention of Bug Bites, Stings, and Disease"
@@ -6171,11 +6171,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "After a honey bee sting, how should the stinger be removed?",
-  "a": "Quickly, by scraping or pulling; speed matters more than method",
+  "a": "Quickly; speed matters more than method",
   "w": [
-   "Wait an hour",
-   "Squeeze it out slowly",
-   "Leave it in"
+   "Wait an hour for the venom sac to empty",
+   "Squeeze it out slowly with your fingers",
+   "Leave it in and let it work its way out"
   ],
   "e": "The venom sac keeps pumping, so remove it fast.",
   "s": "Prevention of Bug Bites, Stings, and Disease"
@@ -6195,11 +6195,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Rodent control should be combined with flea dusting because:",
-  "a": "Fleas leave dead rodents and seek new hosts",
+  "a": "Fleas leave dead rodents to find new hosts",
   "w": [
-   "Dust kills rodents",
-   "Rodents need fleas",
-   "Labels require it everywhere"
+   "Dust kills the rodents faster than bait",
+   "Rodents need fleas to survive",
+   "Labels require dust everywhere"
   ],
   "e": "Treat for fleas before or with rodent control.",
   "s": "Pest Training Manual"
@@ -6207,11 +6207,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "What is a \"vector\"?",
-  "a": "An organism that carries pathogens from one host to another",
+  "a": "An organism that carries pathogens between hosts",
   "w": [
-   "Any insect",
-   "A pesticide",
-   "A disease"
+   "Any insect found indoors",
+   "A pesticide carrier",
+   "A disease caused by an insect bite"
   ],
   "e": "Mosquitoes, ticks, fleas and kissing bugs are vectors.",
   "s": "Medical Entomology for Students"
@@ -6219,11 +6219,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "A biological vector differs from a mechanical vector because:",
-  "a": "The pathogen develops or multiplies inside the biological vector",
+  "a": "The pathogen develops inside the vector",
   "w": [
-   "It carries pathogens on its feet",
-   "It only bites animals",
-   "It is always a fly"
+   "It carries pathogens on its feet and mouthparts",
+   "It only bites animals, never people",
+   "It is always some type of fly"
   ],
   "e": "Mosquitoes are biological vectors of malaria.",
   "s": "Mullen & Durden, Medical & Veterinary Entomology"
@@ -6231,11 +6231,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Medical and veterinary entomology studies:",
-  "a": "Arthropods that affect human and animal health",
+  "a": "Arthropods affecting human and animal health",
   "w": [
-   "Crop pests",
-   "Wood-destroying fungi",
-   "Fish diseases"
+   "Insects that damage crops and stored grain",
+   "Wood-destroying fungi in structures",
+   "Diseases of farmed fish"
   ],
   "e": "Mullen and Durden is a standard text.",
   "s": "Mullen & Durden, Medical & Veterinary Entomology"
@@ -6243,11 +6243,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Myiasis is:",
-  "a": "Infestation of living tissue by fly larvae",
+  "a": "Fly larvae infesting living tissue",
   "w": [
-   "A mosquito virus",
-   "A tick paralysis",
-   "A flea allergy"
+   "A virus spread by mosquitoes",
+   "A paralysis caused by ticks",
+   "An allergy to flea bites"
   ],
   "e": "Screwworms and bot flies cause myiasis.",
   "s": "Mullen & Durden, Medical & Veterinary Entomology"
@@ -6255,11 +6255,11 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Tick paralysis is caused by:",
-  "a": "A toxin in tick saliva; removing the tick usually reverses it",
+  "a": "A toxin in tick saliva",
   "w": [
-   "A virus",
+   "A virus carried by the tick",
    "A bacterium in tick feces",
-   "A spider bite"
+   "A spider bite mistaken for a tick bite"
   ],
   "e": "Paralysis ascends but resolves after tick removal.",
   "s": "Mullen & Durden, Medical & Veterinary Entomology"
@@ -6267,13 +6267,2804 @@ window.QUESTIONS = [
  {
   "c": "Public Health Pests & Vectors",
   "q": "Delusory parasitosis is:",
-  "a": "A false belief of being infested by parasites",
+  "a": "A false belief of being infested",
   "w": [
-   "A real mite infestation",
+   "A real mite infestation that's hard to find",
    "A tick-borne disease",
    "A flea allergy"
   ],
   "e": "Pest professionals should refer such clients to medical care, not repeatedly treat.",
   "s": "Mullen & Durden, Medical & Veterinary Entomology"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Arizona bark scorpion",
+  "w": [
+   "Giant desert hairy scorpion",
+   "Stripe-tailed scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Slender, straw-yellow, with thin pincers and a tail that's often curled to the side. Climbs walls; the scorpion of medical concern in Arizona.",
+  "s": "Photo: Marlo, CC BY, via iNaturalist (observation 315051871)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/569096572/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/315051871"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Arizona bark scorpion",
+  "w": [
+   "Giant desert hairy scorpion",
+   "Stripe-tailed scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Slender, straw-yellow, with thin pincers and a tail that's often curled to the side. Climbs walls; the scorpion of medical concern in Arizona.",
+  "s": "Photo: Ramsey Sullivan, CC BY, via iNaturalist (observation 264901501)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/475727136/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/264901501"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Arizona bark scorpion",
+  "w": [
+   "Giant desert hairy scorpion",
+   "Stripe-tailed scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Slender, straw-yellow, with thin pincers and a tail that's often curled to the side. Climbs walls; the scorpion of medical concern in Arizona.",
+  "s": "Photo: Ken-ichi Ueda, CC BY, via iNaturalist (observation 7722888)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/10130165/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/7722888"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Arizona bark scorpion",
+  "w": [
+   "Giant desert hairy scorpion",
+   "Stripe-tailed scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Slender, straw-yellow, with thin pincers and a tail that's often curled to the side. Climbs walls; the scorpion of medical concern in Arizona.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 118082028)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/199469280/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/118082028"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Giant desert hairy scorpion",
+  "w": [
+   "Arizona bark scorpion",
+   "Stripe-tailed scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Big (up to 5-6 inches) with a dark back, yellow legs and hairy tail. Burrows in sandy soil; painful sting but not dangerous like the bark scorpion.",
+  "s": "Photo: Ethan Wright, CC BY, via iNaturalist (observation 73817947)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/120569281/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/73817947"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Giant desert hairy scorpion",
+  "w": [
+   "Arizona bark scorpion",
+   "Stripe-tailed scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Big (up to 5-6 inches) with a dark back, yellow legs and hairy tail. Burrows in sandy soil; painful sting but not dangerous like the bark scorpion.",
+  "s": "Photo: Michael Tidwell, CC BY, via iNaturalist (observation 204447327)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/361374793/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/204447327"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Giant desert hairy scorpion",
+  "w": [
+   "Arizona bark scorpion",
+   "Stripe-tailed scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Big (up to 5-6 inches) with a dark back, yellow legs and hairy tail. Burrows in sandy soil; painful sting but not dangerous like the bark scorpion.",
+  "s": "Photo: Adrienne van den Beemt, CC BY, via iNaturalist (observation 292066976)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/525554528/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/292066976"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Giant desert hairy scorpion",
+  "w": [
+   "Arizona bark scorpion",
+   "Stripe-tailed scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Big (up to 5-6 inches) with a dark back, yellow legs and hairy tail. Burrows in sandy soil; painful sting but not dangerous like the bark scorpion.",
+  "s": "Photo: John G. Phillips, CC BY, via iNaturalist (observation 320707009)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/579889153/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/320707009"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Stripe-tailed scorpion",
+  "w": [
+   "Arizona bark scorpion",
+   "Giant desert hairy scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Stocky with heavy pincers and dark stripes on the underside of the tail. A ground dweller under rocks and debris.",
+  "s": "Photo: Jonathan Curley, CC BY, via iNaturalist (observation 277943492)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/499072346/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/277943492"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Stripe-tailed scorpion",
+  "w": [
+   "Arizona bark scorpion",
+   "Giant desert hairy scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Stocky with heavy pincers and dark stripes on the underside of the tail. A ground dweller under rocks and debris.",
+  "s": "Photo: Bob Miller, CC BY, via iNaturalist (observation 262680355)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/471750827/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/262680355"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Stripe-tailed scorpion",
+  "w": [
+   "Arizona bark scorpion",
+   "Giant desert hairy scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Stocky with heavy pincers and dark stripes on the underside of the tail. A ground dweller under rocks and debris.",
+  "s": "Photo: CC0, via iNaturalist (observation 336292554)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/611080385/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/336292554"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Stripe-tailed scorpion",
+  "w": [
+   "Arizona bark scorpion",
+   "Giant desert hairy scorpion",
+   "Sun spider (solifugid)",
+   "Vinegaroon (whip scorpion)"
+  ],
+  "e": "Stocky with heavy pincers and dark stripes on the underside of the tail. A ground dweller under rocks and debris.",
+  "s": "Photo: Logan J.L. Bradley, CC BY, via iNaturalist (observation 208834329)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/369525955/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/208834329"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Western black widow",
+  "w": [
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Shiny black with a red hourglass under the abdomen (females). Messy, irregular webs low to the ground.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 109595183)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/184739002/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/109595183"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Western black widow",
+  "w": [
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Shiny black with a red hourglass under the abdomen (females). Messy, irregular webs low to the ground.",
+  "s": "Photo: Rosario Douglas, CC BY, via iNaturalist (observation 399775170)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/733489274/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/399775170"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Western black widow",
+  "w": [
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Shiny black with a red hourglass under the abdomen (females). Messy, irregular webs low to the ground.",
+  "s": "Photo: Julien Tchilinguirian, CC BY, via iNaturalist (observation 30415427)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/47518294/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/30415427"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Western black widow",
+  "w": [
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Shiny black with a red hourglass under the abdomen (females). Messy, irregular webs low to the ground.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 368425441)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/672904328/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/368425441"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Brown widow",
+  "w": [
+   "Western black widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Tan to brown with an orange hourglass and spiky round egg sacs. An introduced widow now common in Arizona cities.",
+  "s": "Photo: Eli, CC BY, via iNaturalist (observation 323040642)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/584484126/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/323040642"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Brown widow",
+  "w": [
+   "Western black widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Tan to brown with an orange hourglass and spiky round egg sacs. An introduced widow now common in Arizona cities.",
+  "s": "Photo: Bruno Luka de Souza Bambirra Silveira, CC BY, via iNaturalist (observation 395673456)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/725522682/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/395673456"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Brown widow",
+  "w": [
+   "Western black widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Tan to brown with an orange hourglass and spiky round egg sacs. An introduced widow now common in Arizona cities.",
+  "s": "Photo: Romar Sousa, CC BY, via iNaturalist (observation 165304016)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/286131659/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/165304016"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Brown widow",
+  "w": [
+   "Western black widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Tan to brown with an orange hourglass and spiky round egg sacs. An introduced widow now common in Arizona cities.",
+  "s": "Photo: Thomaz de Carvalho Callado, CC BY, via iNaturalist (observation 110058579)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/185599738/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/110058579"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Desert recluse",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Tan with long legs, a violin-shaped mark and six eyes in pairs. Lives in packrat nests, debris and dry areas.",
+  "s": "Photo: Tyler Bishop, CC BY, via iNaturalist (observation 176237573)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/306376742/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/176237573"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Desert recluse",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Tan with long legs, a violin-shaped mark and six eyes in pairs. Lives in packrat nests, debris and dry areas.",
+  "s": "Photo: Ian Lane, CC BY, via iNaturalist (observation 332746016)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/603939053/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/332746016"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Desert recluse",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Tan with long legs, a violin-shaped mark and six eyes in pairs. Lives in packrat nests, debris and dry areas.",
+  "s": "Photo: CC0, via iNaturalist (observation 328982725)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/596247926/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/328982725"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Desert recluse",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Tan with long legs, a violin-shaped mark and six eyes in pairs. Lives in packrat nests, debris and dry areas.",
+  "s": "Photo: Michael Tidwell, CC BY, via iNaturalist (observation 172863417)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/300137570/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/172863417"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Cellar spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Very long, thin legs and a small body; shakes its web when disturbed. Harmless; often called daddy longlegs.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 19940377)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/30760528/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/19940377"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Cellar spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Very long, thin legs and a small body; shakes its web when disturbed. Harmless; often called daddy longlegs.",
+  "s": "Photo: Helio Lourencini, CC BY, via iNaturalist (observation 60769814)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/97192356/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/60769814"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Cellar spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Very long, thin legs and a small body; shakes its web when disturbed. Harmless; often called daddy longlegs.",
+  "s": "Photo: Ricard Busquets Reverte, CC BY, via iNaturalist (observation 183383188)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/319922204/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/183383188"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Desert blond tarantula",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Large and hairy with a light tan body; males wander in summer and fall looking for mates. Docile.",
+  "s": "Photo: Eamon Corbett, CC BY, via iNaturalist (observation 26534747)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/41208809/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/26534747"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Desert blond tarantula",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Large and hairy with a light tan body; males wander in summer and fall looking for mates. Docile.",
+  "s": "Photo: Sue Carnahan, CC BY, via iNaturalist (observation 191360160)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/335683841/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/191360160"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Desert blond tarantula",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Large and hairy with a light tan body; males wander in summer and fall looking for mates. Docile.",
+  "s": "Photo: Ken-ichi Ueda, CC BY, via iNaturalist (observation 30632753)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/47867153/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/30632753"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Desert blond tarantula",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Carolina wolf spider",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Large and hairy with a light tan body; males wander in summer and fall looking for mates. Docile.",
+  "s": "Photo: Tristan A. McKnight, CC BY, via iNaturalist (observation 191246490)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/335455963/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/191246490"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Carolina wolf spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Large, brown and hairy with a stripe pattern; hunts on the ground at night and carries spiderlings on its back.",
+  "s": "Photo: brendanboyd, CC BY, via iNaturalist (observation 133488969)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/227381337/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/133488969"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Carolina wolf spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Large, brown and hairy with a stripe pattern; hunts on the ground at night and carries spiderlings on its back.",
+  "s": "Photo: Michael Tidwell, CC BY, via iNaturalist (observation 317449092)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/573627615/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/317449092"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Carolina wolf spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Large, brown and hairy with a stripe pattern; hunts on the ground at night and carries spiderlings on its back.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 45333972)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/71882868/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/45333972"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Carolina wolf spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Southern house spider",
+   "Jumping spider"
+  ],
+  "e": "Large, brown and hairy with a stripe pattern; hunts on the ground at night and carries spiderlings on its back.",
+  "s": "Photo: CC0, via iNaturalist (observation 246273391)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/439618033/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/246273391"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Southern house spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Jumping spider"
+  ],
+  "e": "Dark, velvety female with a flattened body that hides in crevices behind a woolly web; the pale male is often mistaken for a recluse.",
+  "s": "Photo: CC0, via iNaturalist (observation 2665656)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/2996881/medium.JPG",
+  "link": "https://www.inaturalist.org/observations/2665656"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Southern house spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Jumping spider"
+  ],
+  "e": "Dark, velvety female with a flattened body that hides in crevices behind a woolly web; the pale male is often mistaken for a recluse.",
+  "s": "Photo: John G. Phillips, CC BY, via iNaturalist (observation 339588810)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/617793380/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/339588810"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Southern house spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Jumping spider"
+  ],
+  "e": "Dark, velvety female with a flattened body that hides in crevices behind a woolly web; the pale male is often mistaken for a recluse.",
+  "s": "Photo: Wendy McCrady, CC BY, via iNaturalist (observation 170113170)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/295001663/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/170113170"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Southern house spider",
+  "w": [
+   "Western black widow",
+   "Brown widow",
+   "Desert recluse",
+   "Cellar spider",
+   "Desert blond tarantula",
+   "Carolina wolf spider",
+   "Jumping spider"
+  ],
+  "e": "Dark, velvety female with a flattened body that hides in crevices behind a woolly web; the pale male is often mistaken for a recluse.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 219430267)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/388389944/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/219430267"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Silverfish",
+  "w": [
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Silvery, carrot-shaped and wingless with three tail bristles. Likes humid areas and feeds on starches like paper and glue.",
+  "s": "Photo: Philipp Pavelka, CC BY, via iNaturalist (observation 47595118)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/75493432/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/47595118"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Silverfish",
+  "w": [
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Silvery, carrot-shaped and wingless with three tail bristles. Likes humid areas and feeds on starches like paper and glue.",
+  "s": "Photo: CC0, via iNaturalist (observation 60687717)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/97059742/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/60687717"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Silverfish",
+  "w": [
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Silvery, carrot-shaped and wingless with three tail bristles. Likes humid areas and feeds on starches like paper and glue.",
+  "s": "Photo: Иван Пристрем, CC BY, via iNaturalist (observation 65636914)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/105678016/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/65636914"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Silverfish",
+  "w": [
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Silvery, carrot-shaped and wingless with three tail bristles. Likes humid areas and feeds on starches like paper and glue.",
+  "s": "Photo: Alexis Tinker-Tsavalas, CC BY, via iNaturalist (observation 27329185)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/42508338/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/27329185"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Firebrat",
+  "w": [
+   "Silverfish",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Like a silverfish but mottled brown-gray. Prefers hot spots like water heaters, furnaces and dryers.",
+  "s": "Photo: Rachel Stringham, CC BY, via iNaturalist (observation 204997942)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/362409846/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/204997942"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Firebrat",
+  "w": [
+   "Silverfish",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Like a silverfish but mottled brown-gray. Prefers hot spots like water heaters, furnaces and dryers.",
+  "s": "Photo: Gabbie Byers, CC BY, via iNaturalist (observation 194468407)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/341841518/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/194468407"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Firebrat",
+  "w": [
+   "Silverfish",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Like a silverfish but mottled brown-gray. Prefers hot spots like water heaters, furnaces and dryers.",
+  "s": "Photo: CC0, via iNaturalist (observation 2665126)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/2996138/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/2665126"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Firebrat",
+  "w": [
+   "Silverfish",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Like a silverfish but mottled brown-gray. Prefers hot spots like water heaters, furnaces and dryers.",
+  "s": "Photo: hansk, CC BY, via iNaturalist (observation 24865537)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/38454398/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/24865537"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "European earwig",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Reddish-brown with pincers (cerci) at the tail end. Nocturnal; hides in moist mulch and under pots.",
+  "s": "Photo: Emily Lowe, CC BY, via iNaturalist (observation 307843554)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/555317591/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/307843554"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "European earwig",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Reddish-brown with pincers (cerci) at the tail end. Nocturnal; hides in moist mulch and under pots.",
+  "s": "Photo: SteveM4560, CC BY, via iNaturalist (observation 417029349)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/768123145/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/417029349"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "European earwig",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Reddish-brown with pincers (cerci) at the tail end. Nocturnal; hides in moist mulch and under pots.",
+  "s": "Photo: Amelie Keane, CC BY, via iNaturalist (observation 251348814)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/449717639/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/251348814"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Ring-legged earwig",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Dark brown to black, wingless, with pale bands on its legs. Common around homes in moist debris.",
+  "s": "Photo: Michael Tidwell, CC BY, via iNaturalist (observation 223352760)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/395740244/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/223352760"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Ring-legged earwig",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Dark brown to black, wingless, with pale bands on its legs. Common around homes in moist debris.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 277213637)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/497768520/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/277213637"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Field cricket",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Black to brown with long antennae and big jumping hind legs. Swarms to lights; males chirp at night.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 149289058)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/257213797/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/149289058"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Field cricket",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Black to brown with long antennae and big jumping hind legs. Swarms to lights; males chirp at night.",
+  "s": "Photo: Michele Jones, CC BY, via iNaturalist (observation 122170121)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/206818856/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/122170121"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Field cricket",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Black to brown with long antennae and big jumping hind legs. Swarms to lights; males chirp at night.",
+  "s": "Photo: CK2AZ, CC BY, via iNaturalist (observation 52272311)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/83085121/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/52272311"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Field cricket",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Black to brown with long antennae and big jumping hind legs. Swarms to lights; males chirp at night.",
+  "s": "Photo: Jared Shorma, CC BY, via iNaturalist (observation 37152028)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/58849396/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/37152028"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Jerusalem cricket",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Big amber head and a striped, bloated abdomen; wingless. Lives in soil and comes out after rain.",
+  "s": "Photo: Joey Santore, CC BY, via iNaturalist (observation 246732988)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/440532895/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/246732988"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Jerusalem cricket",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Big amber head and a striped, bloated abdomen; wingless. Lives in soil and comes out after rain.",
+  "s": "Photo: harrii, CC BY, via iNaturalist (observation 264772402)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/475491541/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/264772402"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Jerusalem cricket",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Big amber head and a striped, bloated abdomen; wingless. Lives in soil and comes out after rain.",
+  "s": "Photo: CC0, via iNaturalist (observation 38037858)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/60395830/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/38037858"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Giant desert centipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Up to 8 inches, often with a dark head and tail on an orange body. One pair of legs per segment; venomous bite.",
+  "s": "Photo: Jordan Zylstra, CC BY, via iNaturalist (observation 137480018)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/234812038/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/137480018"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Giant desert centipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Up to 8 inches, often with a dark head and tail on an orange body. One pair of legs per segment; venomous bite.",
+  "s": "Photo: Seig, CC BY, via iNaturalist (observation 135571184)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/231246021/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/135571184"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Giant desert centipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Up to 8 inches, often with a dark head and tail on an orange body. One pair of legs per segment; venomous bite.",
+  "s": "Photo: Cypress Hansen, CC BY, via iNaturalist (observation 278517833)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/500097381/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/278517833"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Giant desert centipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Up to 8 inches, often with a dark head and tail on an orange body. One pair of legs per segment; venomous bite.",
+  "s": "Photo: Rob Foster, CC BY, via iNaturalist (observation 20881794)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/32212407/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/20881794"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "House centipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Very long legs (15 pairs) and long antennae. Fast-moving indoor predator of other insects.",
+  "s": "Photo: Jim Gale, CC BY, via iNaturalist (observation 31912421)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/49998120/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/31912421"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "House centipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Very long legs (15 pairs) and long antennae. Fast-moving indoor predator of other insects.",
+  "s": "Photo: Jack Byrley, CC BY, via iNaturalist (observation 396312830)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/726791790/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/396312830"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Desert millipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Long, dark brown cylinder with two pairs of legs per segment. Slow; feeds on decaying plants; appears after monsoon rains.",
+  "s": "Photo: Jessica W., CC BY, via iNaturalist (observation 300337204)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/541141816/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/300337204"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Desert millipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Long, dark brown cylinder with two pairs of legs per segment. Slow; feeds on decaying plants; appears after monsoon rains.",
+  "s": "Photo: Rachel Allingham, CC BY, via iNaturalist (observation 295922391)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/532785686/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/295922391"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Desert millipede",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Pill bug",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Long, dark brown cylinder with two pairs of legs per segment. Slow; feeds on decaying plants; appears after monsoon rains.",
+  "s": "Photo: CK2AZ, CC BY, via iNaturalist (observation 5407381)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/6645362/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/5407381"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Pill bug",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Gray crustacean that rolls into a ball. Needs moisture; a nuisance invader.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 91900959)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/152072724/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/91900959"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Pill bug",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Gray crustacean that rolls into a ball. Needs moisture; a nuisance invader.",
+  "s": "Photo: Jack Byrley, CC BY, via iNaturalist (observation 396313205)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/726792363/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/396313205"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Pill bug",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Gray crustacean that rolls into a ball. Needs moisture; a nuisance invader.",
+  "s": "Photo: stevemerkley, CC BY, via iNaturalist (observation 45120816)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/71536183/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/45120816"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Pill bug",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Sow bug",
+   "Springtail"
+  ],
+  "e": "Gray crustacean that rolls into a ball. Needs moisture; a nuisance invader.",
+  "s": "Photo: Lexi Amico, CC BY, via iNaturalist (observation 123182036)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/208649160/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/123182036"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Sow bug",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Springtail"
+  ],
+  "e": "Flattened gray crustacean that can't roll into a ball and has two tail-like appendages.",
+  "s": "Photo: Matt Muir, CC BY, via iNaturalist (observation 253847863)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/454604218/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/253847863"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Sow bug",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Springtail"
+  ],
+  "e": "Flattened gray crustacean that can't roll into a ball and has two tail-like appendages.",
+  "s": "Photo: Rachel Stringham, CC BY, via iNaturalist (observation 110231550)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/185916662/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/110231550"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Sow bug",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Springtail"
+  ],
+  "e": "Flattened gray crustacean that can't roll into a ball and has two tail-like appendages.",
+  "s": "Photo: CC0, via iNaturalist (observation 7685675)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/10069289/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/7685675"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Sow bug",
+  "w": [
+   "Silverfish",
+   "Firebrat",
+   "European earwig",
+   "Ring-legged earwig",
+   "Field cricket",
+   "Jerusalem cricket",
+   "Giant desert centipede",
+   "House centipede",
+   "Desert millipede",
+   "Pill bug",
+   "Springtail"
+  ],
+  "e": "Flattened gray crustacean that can't roll into a ball and has two tail-like appendages.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 99824066)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/166486091/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/99824066"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "German cockroach",
+  "w": [
+   "American cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "About 1/2 inch, light brown, with two dark stripes behind the head. Indoors in warm, humid kitchens and bathrooms.",
+  "s": "Photo: Ruben Ciantia, CC BY, via iNaturalist (observation 63989661)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/102793770/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/63989661"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "German cockroach",
+  "w": [
+   "American cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "About 1/2 inch, light brown, with two dark stripes behind the head. Indoors in warm, humid kitchens and bathrooms.",
+  "s": "Photo: CC0, via iNaturalist (observation 259235450)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/465309827/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/259235450"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "German cockroach",
+  "w": [
+   "American cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "About 1/2 inch, light brown, with two dark stripes behind the head. Indoors in warm, humid kitchens and bathrooms.",
+  "s": "Photo: CC0, via iNaturalist (observation 259235454)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/465310001/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/259235454"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "American cockroach",
+  "w": [
+   "German cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Large (1.5 inches), reddish-brown, with a pale band around the pronotum. Sewers, utility areas and drains.",
+  "s": "Photo: Michael Tidwell, CC BY, via iNaturalist (observation 299752945)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/540047515/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/299752945"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "American cockroach",
+  "w": [
+   "German cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Large (1.5 inches), reddish-brown, with a pale band around the pronotum. Sewers, utility areas and drains.",
+  "s": "Photo: nmoorhatch, CC BY, via iNaturalist (observation 41399840)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/65671649/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/41399840"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "American cockroach",
+  "w": [
+   "German cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Large (1.5 inches), reddish-brown, with a pale band around the pronotum. Sewers, utility areas and drains.",
+  "s": "Photo: CC0, via iNaturalist (observation 197817539)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/348504973/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/197817539"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "American cockroach",
+  "w": [
+   "German cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Large (1.5 inches), reddish-brown, with a pale band around the pronotum. Sewers, utility areas and drains.",
+  "s": "Photo: jimeckert49, CC BY, via iNaturalist (observation 132347903)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/225367602/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/132347903"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Oriental cockroach",
+  "w": [
+   "German cockroach",
+   "American cockroach",
+   "Turkestan cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Dark, nearly black, about 1 inch, with short wings. Favors cool, damp areas.",
+  "s": "Photo: CC0, via iNaturalist (observation 106877805)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/179629463/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/106877805"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Turkestan cockroach",
+  "w": [
+   "German cockroach",
+   "American cockroach",
+   "Oriental cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Males are slender and tan with cream wing stripes; females are dark with short cream wing pads. Outdoor pest in Arizona irrigation boxes.",
+  "s": "Photo: Lexi Amico, CC BY, via iNaturalist (observation 125695450)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/213180228/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/125695450"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Turkestan cockroach",
+  "w": [
+   "German cockroach",
+   "American cockroach",
+   "Oriental cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Males are slender and tan with cream wing stripes; females are dark with short cream wing pads. Outdoor pest in Arizona irrigation boxes.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 277213540)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/497767321/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/277213540"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Turkestan cockroach",
+  "w": [
+   "German cockroach",
+   "American cockroach",
+   "Oriental cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Males are slender and tan with cream wing stripes; females are dark with short cream wing pads. Outdoor pest in Arizona irrigation boxes.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 65980368)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/106269558/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/65980368"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Turkestan cockroach",
+  "w": [
+   "German cockroach",
+   "American cockroach",
+   "Oriental cockroach",
+   "Brown-banded cockroach"
+  ],
+  "e": "Males are slender and tan with cream wing stripes; females are dark with short cream wing pads. Outdoor pest in Arizona irrigation boxes.",
+  "s": "Photo: CC0, via iNaturalist (observation 168696684)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/292393247/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/168696684"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Brown-banded cockroach",
+  "w": [
+   "German cockroach",
+   "American cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach"
+  ],
+  "e": "Small with two light bands across the wings. Prefers warm, dry, high spots like electronics.",
+  "s": "Photo: Johannes Anton Salcher, CC BY, via iNaturalist (observation 357214994)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/651495350/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/357214994"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Brown-banded cockroach",
+  "w": [
+   "German cockroach",
+   "American cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach"
+  ],
+  "e": "Small with two light bands across the wings. Prefers warm, dry, high spots like electronics.",
+  "s": "Photo: Bracken Palustris, CC BY, via iNaturalist (observation 202149108)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/356970124/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/202149108"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Brown-banded cockroach",
+  "w": [
+   "German cockroach",
+   "American cockroach",
+   "Oriental cockroach",
+   "Turkestan cockroach"
+  ],
+  "e": "Small with two light bands across the wings. Prefers warm, dry, high spots like electronics.",
+  "s": "Photo: anasacuta, CC BY, via iNaturalist (observation 359301707)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/655533290/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/359301707"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Carpenter ant",
+  "w": [
+   "Harvester ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Large ant with one node and an evenly rounded thorax. Nests in wood but does not eat it.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 99824041)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/166485827/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/99824041"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Carpenter ant",
+  "w": [
+   "Harvester ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Large ant with one node and an evenly rounded thorax. Nests in wood but does not eat it.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 86649385)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/142770148/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/86649385"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Carpenter ant",
+  "w": [
+   "Harvester ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Large ant with one node and an evenly rounded thorax. Nests in wood but does not eat it.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 152102553)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/262526108/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/152102553"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Carpenter ant",
+  "w": [
+   "Harvester ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Large ant with one node and an evenly rounded thorax. Nests in wood but does not eat it.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 156375901)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/270361217/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/156375901"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Harvester ant",
+  "w": [
+   "Carpenter ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Red ant with a square head that collects seeds and clears bare discs around its nest. Painful sting.",
+  "s": "Photo: Jonghyun Park, CC BY, via iNaturalist (observation 240900436)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/429264081/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/240900436"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Harvester ant",
+  "w": [
+   "Carpenter ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Red ant with a square head that collects seeds and clears bare discs around its nest. Painful sting.",
+  "s": "Photo: Jonghyun Park, CC BY, via iNaturalist (observation 238587898)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/424786533/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/238587898"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Harvester ant",
+  "w": [
+   "Carpenter ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Red ant with a square head that collects seeds and clears bare discs around its nest. Painful sting.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 153607949)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/265323445/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/153607949"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Harvester ant",
+  "w": [
+   "Carpenter ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Red ant with a square head that collects seeds and clears bare discs around its nest. Painful sting.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 64402700)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/103532898/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/64402700"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Southern fire ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Reddish ant with a dark abdomen and two nodes; native fire ant with a painful sting.",
+  "s": "Photo: Rachel Stringham, CC BY, via iNaturalist (observation 347848867)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/634305549/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/347848867"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Southern fire ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Reddish ant with a dark abdomen and two nodes; native fire ant with a painful sting.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 149289088)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/257214050/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/149289088"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Southern fire ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Reddish ant with a dark abdomen and two nodes; native fire ant with a painful sting.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 105410413)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/176857278/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/105410413"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Southern fire ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Argentine ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Reddish ant with a dark abdomen and two nodes; native fire ant with a painful sting.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 104358648)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/174848208/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/104358648"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Argentine ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Southern fire ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Small, uniform brown ant that forms long trails and huge colonies with many queens.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 114100117)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/192712643/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/114100117"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Argentine ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Southern fire ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Small, uniform brown ant that forms long trails and huge colonies with many queens.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 60892018)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/97390457/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/60892018"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Argentine ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Southern fire ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Small, uniform brown ant that forms long trails and huge colonies with many queens.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 114108017)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/192727374/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/114108017"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Argentine ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Southern fire ant",
+   "Velvet ant",
+   "Pharaoh ant"
+  ],
+  "e": "Small, uniform brown ant that forms long trails and huge colonies with many queens.",
+  "s": "Photo: P Holroyd, CC BY, via iNaturalist (observation 263049639)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/472491921/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/263049639"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Velvet ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Pharaoh ant"
+  ],
+  "e": "Actually a wingless female wasp covered in bright red or white hair. Very painful sting.",
+  "s": "Photo: Sue Carnahan, CC BY, via iNaturalist (observation 396777171)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/727649848/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/396777171"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Velvet ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Pharaoh ant"
+  ],
+  "e": "Actually a wingless female wasp covered in bright red or white hair. Very painful sting.",
+  "s": "Photo: Wendy McCrady, CC BY, via iNaturalist (observation 178629269)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/310859333/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/178629269"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Velvet ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Pharaoh ant"
+  ],
+  "e": "Actually a wingless female wasp covered in bright red or white hair. Very painful sting.",
+  "s": "Photo: mattmaves, CC BY, via iNaturalist (observation 583566)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/741910/medium.JPG",
+  "link": "https://www.inaturalist.org/observations/583566"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Velvet ant",
+  "w": [
+   "Carpenter ant",
+   "Harvester ant",
+   "Southern fire ant",
+   "Argentine ant",
+   "Pharaoh ant"
+  ],
+  "e": "Actually a wingless female wasp covered in bright red or white hair. Very painful sting.",
+  "s": "Photo: Gordon C. Snelling, CC BY, via iNaturalist (observation 9434116)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/12824301/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/9434116"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Desert subterranean termite",
+  "w": [
+   "Arid-land subterranean termite",
+   "Western drywood termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Pale, yellowish swarmers and soldiers with long, narrow heads. Arizona's most destructive termite; builds light-colored mud tubes.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 262457244)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/471470313/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/262457244"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Desert subterranean termite",
+  "w": [
+   "Arid-land subterranean termite",
+   "Western drywood termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Pale, yellowish swarmers and soldiers with long, narrow heads. Arizona's most destructive termite; builds light-colored mud tubes.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 145299894)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/249566213/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/145299894"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Desert subterranean termite",
+  "w": [
+   "Arid-land subterranean termite",
+   "Western drywood termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Pale, yellowish swarmers and soldiers with long, narrow heads. Arizona's most destructive termite; builds light-colored mud tubes.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 147840288)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/254465952/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/147840288"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Desert subterranean termite",
+  "w": [
+   "Arid-land subterranean termite",
+   "Western drywood termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Pale, yellowish swarmers and soldiers with long, narrow heads. Arizona's most destructive termite; builds light-colored mud tubes.",
+  "s": "Photo: Sean Hartnett, CC BY, via iNaturalist (observation 314496084)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/568030665/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/314496084"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Arid-land subterranean termite",
+  "w": [
+   "Desert subterranean termite",
+   "Western drywood termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Dark brown to black swarmers with nearly clear wings. Builds flatter, darker mud tubes.",
+  "s": "Photo: Wendy McCrady, CC BY, via iNaturalist (observation 128487709)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/218244354/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/128487709"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Western drywood termite",
+  "w": [
+   "Desert subterranean termite",
+   "Arid-land subterranean termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Lives entirely inside dry wood with no soil contact; pushes out six-sided fecal pellets.",
+  "s": "Photo: Justin, CC BY, via iNaturalist (observation 58674335)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/93691386/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/58674335"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Western drywood termite",
+  "w": [
+   "Desert subterranean termite",
+   "Arid-land subterranean termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Lives entirely inside dry wood with no soil contact; pushes out six-sided fecal pellets.",
+  "s": "Photo: Justin, CC BY, via iNaturalist (observation 29753739)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/46451778/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/29753739"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Western drywood termite",
+  "w": [
+   "Desert subterranean termite",
+   "Arid-land subterranean termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Lives entirely inside dry wood with no soil contact; pushes out six-sided fecal pellets.",
+  "s": "Photo: Jeremiah Degenhardt, CC BY, via iNaturalist (observation 129487036)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/220053586/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/129487036"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Western drywood termite",
+  "w": [
+   "Desert subterranean termite",
+   "Arid-land subterranean termite",
+   "Desert dampwood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Lives entirely inside dry wood with no soil contact; pushes out six-sided fecal pellets.",
+  "s": "Photo: Cricket Raspet, CC BY, via iNaturalist (observation 185850795)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/324653197/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/185850795"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Desert dampwood termite",
+  "w": [
+   "Desert subterranean termite",
+   "Arid-land subterranean termite",
+   "Western drywood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Large termite whose nymphs have spotted abdomens; attacks moist wood in contact with soil.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 201717827)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/356124809/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/201717827"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Desert dampwood termite",
+  "w": [
+   "Desert subterranean termite",
+   "Arid-land subterranean termite",
+   "Western drywood termite",
+   "Formosan subterranean termite"
+  ],
+  "e": "Large termite whose nymphs have spotted abdomens; attacks moist wood in contact with soil.",
+  "s": "Photo: Jake Nitta, CC BY, via iNaturalist (observation 87325381)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/143957016/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/87325381"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Kissing bug",
+  "w": [
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Dark brown true bug with a cone-shaped head and red-orange stripes along the abdomen edge. Lives in packrat nests.",
+  "s": "Photo: Sam Kieschnick, CC BY, via iNaturalist (observation 8436853)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/11237479/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/8436853"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Kissing bug",
+  "w": [
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Dark brown true bug with a cone-shaped head and red-orange stripes along the abdomen edge. Lives in packrat nests.",
+  "s": "Photo: Sue Carnahan, CC BY, via iNaturalist (observation 79693123)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/130549924/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/79693123"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Kissing bug",
+  "w": [
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Dark brown true bug with a cone-shaped head and red-orange stripes along the abdomen edge. Lives in packrat nests.",
+  "s": "Photo: Perry Grissom, CC BY, via iNaturalist (observation 167395670)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/289978384/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/167395670"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Kissing bug",
+  "w": [
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Dark brown true bug with a cone-shaped head and red-orange stripes along the abdomen edge. Lives in packrat nests.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 232353848)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/412785421/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/232353848"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Bed bug",
+  "w": [
+   "Kissing bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Flat, oval and reddish-brown, about apple-seed size. Hides along mattress seams and feeds at night.",
+  "s": "Photo: Katja Schulz, CC BY, via iNaturalist (observation 25405504)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/39340427/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/25405504"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Bed bug",
+  "w": [
+   "Kissing bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Flat, oval and reddish-brown, about apple-seed size. Hides along mattress seams and feeds at night.",
+  "s": "Photo: Matt Muir, CC BY, via iNaturalist (observation 25952792)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/40252678/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/25952792"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Brown dog tick",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Reddish-brown tick with no markings; can infest homes and kennels and can transmit Rocky Mountain spotted fever.",
+  "s": "Photo: Eleftherios Katsillis, CC BY, via iNaturalist (observation 70885754)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/115315305/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/70885754"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Brown dog tick",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Reddish-brown tick with no markings; can infest homes and kennels and can transmit Rocky Mountain spotted fever.",
+  "s": "Photo: @dineshphotography7797, CC BY, via iNaturalist (observation 134144791)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/228608115/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/134144791"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Brown dog tick",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Reddish-brown tick with no markings; can infest homes and kennels and can transmit Rocky Mountain spotted fever.",
+  "s": "Photo: CC0, via iNaturalist (observation 152636037)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/263517924/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/152636037"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Brown dog tick",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Reddish-brown tick with no markings; can infest homes and kennels and can transmit Rocky Mountain spotted fever.",
+  "s": "Photo: Asrın Akıncıoğlu, CC BY, via iNaturalist (observation 415298828)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/764690091/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/415298828"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Carpenter bee",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Large, shiny bee that drills perfectly round half-inch holes to nest in wood.",
+  "s": "Photo: Wendy McCrady, CC BY, via iNaturalist (observation 228954450)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/406357880/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/228954450"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Carpenter bee",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Large, shiny bee that drills perfectly round half-inch holes to nest in wood.",
+  "s": "Photo: Sue Carnahan, CC BY, via iNaturalist (observation 158801145)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/274393041/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/158801145"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Carpenter bee",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Tarantula hawk",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Large, shiny bee that drills perfectly round half-inch holes to nest in wood.",
+  "s": "Photo: Erin Lalime, CC BY, via iNaturalist (observation 21462976)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/33208247/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/21462976"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Tarantula hawk",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Huge black wasp with orange wings that hunts tarantulas. Extremely painful sting.",
+  "s": "Photo: Seth Wollney, CC BY, via iNaturalist (observation 90469590)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/149526736/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/90469590"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Tarantula hawk",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Huge black wasp with orange wings that hunts tarantulas. Extremely painful sting.",
+  "s": "Photo: hr_dragonfly, CC BY, via iNaturalist (observation 213425961)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/377180452/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/213425961"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Tarantula hawk",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Huge black wasp with orange wings that hunts tarantulas. Extremely painful sting.",
+  "s": "Photo: Peter Chen 2.0, CC BY, via iNaturalist (observation 358181547)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/653401708/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/358181547"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Tarantula hawk",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Western yellowjacket",
+   "Paper wasp"
+  ],
+  "e": "Huge black wasp with orange wings that hunts tarantulas. Extremely painful sting.",
+  "s": "Photo: jimeckert49, CC BY, via iNaturalist (observation 179574920)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/312655584/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/179574920"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Western yellowjacket",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Paper wasp"
+  ],
+  "e": "Black and yellow social wasp that scavenges for sugar and protein. Nests in the ground and in walls.",
+  "s": "Photo: Wendy McCrady, CC BY, via iNaturalist (observation 245355883)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/437810433/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/245355883"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Western yellowjacket",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Paper wasp"
+  ],
+  "e": "Black and yellow social wasp that scavenges for sugar and protein. Nests in the ground and in walls.",
+  "s": "Photo: Mike Dechter, CC BY, via iNaturalist (observation 64989586)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/104563852/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/64989586"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Western yellowjacket",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Paper wasp"
+  ],
+  "e": "Black and yellow social wasp that scavenges for sugar and protein. Nests in the ground and in walls.",
+  "s": "Photo: Jo Roberts, CC BY, via iNaturalist (observation 397862107)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/729745098/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/397862107"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Paper wasp",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket"
+  ],
+  "e": "Long-legged wasp that builds an open, umbrella-shaped paper comb under eaves.",
+  "s": "Photo: Tia Offner, CC BY, via iNaturalist (observation 235463791)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/418761306/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/235463791"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Paper wasp",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket"
+  ],
+  "e": "Long-legged wasp that builds an open, umbrella-shaped paper comb under eaves.",
+  "s": "Photo: Isaac Ethington, CC BY, via iNaturalist (observation 232831601)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/413694025/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/232831601"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Paper wasp",
+  "w": [
+   "Kissing bug",
+   "Bed bug",
+   "Brown dog tick",
+   "Carpenter bee",
+   "Tarantula hawk",
+   "Western yellowjacket"
+  ],
+  "e": "Long-legged wasp that builds an open, umbrella-shaped paper comb under eaves.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 112123430)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/189366341/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/112123430"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "Roof rat",
+  "w": [
+   "House mouse",
+   "Deer mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Slender rat with a tail longer than its head and body; climbs palms, trees and attics.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 145009027)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/249011397/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/145009027"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Roof rat",
+  "w": [
+   "House mouse",
+   "Deer mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Slender rat with a tail longer than its head and body; climbs palms, trees and attics.",
+  "s": "Photo: Andrew Meeds, CC BY, via iNaturalist (observation 313436816)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/566050005/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/313436816"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "House mouse",
+  "w": [
+   "Roof rat",
+   "Deer mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Small gray-brown mouse with a scaly tail; lives closely with people indoors.",
+  "s": "Photo: CK2AZ, CC BY, via iNaturalist (observation 8215518)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/10888313/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/8215518"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "House mouse",
+  "w": [
+   "Roof rat",
+   "Deer mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Small gray-brown mouse with a scaly tail; lives closely with people indoors.",
+  "s": "Photo: CK2AZ, CC BY, via iNaturalist (observation 220688287)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/390750708/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/220688287"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "House mouse",
+  "w": [
+   "Roof rat",
+   "Deer mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Small gray-brown mouse with a scaly tail; lives closely with people indoors.",
+  "s": "Photo: CK2AZ, CC BY, via iNaturalist (observation 5063520)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/6211505/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/5063520"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "House mouse",
+  "w": [
+   "Roof rat",
+   "Deer mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Small gray-brown mouse with a scaly tail; lives closely with people indoors.",
+  "s": "Photo: CK2AZ, CC BY, via iNaturalist (observation 9786909)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/13399242/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/9786909"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "Deer mouse",
+  "w": [
+   "Roof rat",
+   "House mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Brown on top, white belly and feet, with big eyes and ears. Main carrier of hantavirus.",
+  "s": "Photo: Mike Dechter, CC BY, via iNaturalist (observation 163666546)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/283100654/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/163666546"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "Deer mouse",
+  "w": [
+   "Roof rat",
+   "House mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Brown on top, white belly and feet, with big eyes and ears. Main carrier of hantavirus.",
+  "s": "Photo: CK2AZ, CC BY, via iNaturalist (observation 23437037)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/36295139/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/23437037"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "Deer mouse",
+  "w": [
+   "Roof rat",
+   "House mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Brown on top, white belly and feet, with big eyes and ears. Main carrier of hantavirus.",
+  "s": "Photo: CC0, via iNaturalist (observation 2723181)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/3072584/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/2723181"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Identify this Arizona pest.",
+  "a": "Deer mouse",
+  "w": [
+   "Roof rat",
+   "House mouse",
+   "White-throated woodrat (pack rat)",
+   "Norway rat"
+  ],
+  "e": "Brown on top, white belly and feet, with big eyes and ears. Main carrier of hantavirus.",
+  "s": "Photo: Wendy McCrady, CC BY, via iNaturalist (observation 195367156)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/343678076/medium.jpg",
+  "link": "https://www.inaturalist.org/observations/195367156"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Who is this?",
+  "a": "White-throated woodrat (pack rat)",
+  "w": [
+   "Roof rat",
+   "House mouse",
+   "Deer mouse",
+   "Norway rat"
+  ],
+  "e": "Gray-brown rat with a white throat and furry tail. Builds large stick and cactus dens that house kissing bugs.",
+  "s": "Photo: Even Dankowicz, CC BY, via iNaturalist (observation 10448358)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/14523341/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/10448358"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What are you looking at here?",
+  "a": "White-throated woodrat (pack rat)",
+  "w": [
+   "Roof rat",
+   "House mouse",
+   "Deer mouse",
+   "Norway rat"
+  ],
+  "e": "Gray-brown rat with a white throat and furry tail. Builds large stick and cactus dens that house kissing bugs.",
+  "s": "Photo: ritirene, CC BY, via iNaturalist (observation 199549530)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/351927165/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/199549530"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "What pest is this?",
+  "a": "White-throated woodrat (pack rat)",
+  "w": [
+   "Roof rat",
+   "House mouse",
+   "Deer mouse",
+   "Norway rat"
+  ],
+  "e": "Gray-brown rat with a white throat and furry tail. Builds large stick and cactus dens that house kissing bugs.",
+  "s": "Photo: Katherine Scott, CC BY, via iNaturalist (observation 262458476)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/471472742/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/262458476"
+ },
+ {
+  "c": "Name That Pest (photo ID)",
+  "q": "Name this pest.",
+  "a": "White-throated woodrat (pack rat)",
+  "w": [
+   "Roof rat",
+   "House mouse",
+   "Deer mouse",
+   "Norway rat"
+  ],
+  "e": "Gray-brown rat with a white throat and furry tail. Builds large stick and cactus dens that house kissing bugs.",
+  "s": "Photo: CC0, via iNaturalist (observation 155424231)",
+  "img": "https://inaturalist-open-data.s3.amazonaws.com/photos/268662768/medium.jpeg",
+  "link": "https://www.inaturalist.org/observations/155424231"
  }
 ];

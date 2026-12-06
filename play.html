@@ -46,6 +46,7 @@
       <span class="pill" id="qNum"></span><span class="pill" id="qLeft"></span>
     </div>
     <div style="font-size:20px;font-weight:800;line-height:1.3;margin-bottom:16px" id="qText"></div>
+    <img id="qImg" class="phoneimg hidden" alt="Photo to identify">
     <div class="answers" id="qBtns"></div>
     <div class="status hidden" id="lockedBox"><h2>Answer locked in!</h2><div class="muted">Waiting for the reveal...</div></div>
   </section>
@@ -147,6 +148,7 @@
     curQ = m; show('vQ');
     $('qNum').textContent = 'Q ' + m.n + ' of ' + m.total;
     $('qText').textContent = m.text;
+    $('qImg').classList.toggle('hidden', !m.img); if (m.img) $('qImg').src = m.img;
     $('qBtns').innerHTML = m.choices.map((c, i) => '<button class="tile t' + BB.LETTERS[i] + '" data-i="' + i + '"><span class="ltr">' + BB.LETTERS[i] + '</span><span>' + BB.esc(c) + '</span></button>').join('');
     $('qBtns').querySelectorAll('button').forEach(b => b.onclick = () => {
       if (curQ.locked != null) return;

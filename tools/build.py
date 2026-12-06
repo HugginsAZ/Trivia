@@ -21,7 +21,7 @@ for line in open(os.path.join(QDIR, 'sources.txt'), encoding='utf-8'):
 
 out, problems, topic = [], [], None
 for path in sorted(glob.glob(os.path.join(QDIR, '*.txt'))):
-    if path.endswith('sources.txt'):
+    if os.path.basename(path) in ('sources.txt', 'photo-species.txt', 'photos.txt'):
         continue
     name = os.path.basename(path)
     for n, line in enumerate(open(path, encoding='utf-8'), 1):
@@ -47,7 +47,41 @@ for path in sorted(glob.glob(os.path.join(QDIR, '*.txt'))):
         else:
             out.append({'c': topic, 'q': q, 'a': a, 'w': w, 'e': e, 's': sources[s], 'code': s})
 
-dupes = [q for q, k in collections.Counter(o['q'].lower() for o in out).items() if k > 1]
+# ---- Name That Pest photo questions ----
+import random
+species, groups = {}, collections.defaultdict(list)
+for n, line in enumerate(open(os.path.join(QDIR, 'photo-species.txt'), encoding='utf-8'), 1):
+    line = line.strip()
+    if not line or line.startswith('#'):
+        continue
+    f = [x.strip() for x in line.split('|')]
+    name, grp = f[0].lstrip('*').strip(), f[1]
+    groups[grp].append(name)
+    if not f[0].startswith('*'):
+        species[name] = {'group': grp, 'tip': f[2] if len(f) > 2 else ''}
+ASK = ['What pest is this?', 'Name this pest.', 'Identify this Arizona pest.', 'Who is this?', 'What are you looking at here?']
+LIC = {'cc0': 'CC0', 'cc-by': 'CC BY'}
+for n, line in enumerate(open(os.path.join(QDIR, 'photos.txt'), encoding='utf-8'), 1):
+    line = line.strip()
+    if not line or line.startswith('#'):
+        continue
+    f = [x.strip() for x in line.split('|')] + ['']
+    name, obs, path, lic, who = f[:5]
+    where = f'photos.txt line {n}'
+    if name not in species:
+        problems.append(f'{where}: "{name}" is not in photo-species.txt'); continue
+    if lic not in LIC:
+        problems.append(f'{where}: license "{lic}" is not commercial-use safe (use cc0 or cc-by only)'); continue
+    sp = species[name]
+    others = [g for g in groups[sp['group']] if g != name]
+    if len(others) < 3:
+        problems.append(f'{where}: group "{sp["group"]}" needs at least 3 other names'); continue
+    credit = ('Photo: ' + (who + ', ' if who else '') + LIC[lic] + ', via iNaturalist (observation ' + obs + ')')
+    out.append({'c': 'Name That Pest (photo ID)', 'q': ASK[len(out) % len(ASK)], 'a': name, 'w': others,
+                'e': sp['tip'], 's': credit, 'img': 'https://inaturalist-open-data.s3.amazonaws.com/photos/' + path,
+                'link': 'https://www.inaturalist.org/observations/' + obs, 'code': 'PHOTO'})
+
+dupes = [q for q, k in collections.Counter(o['q'].lower() for o in out if 'img' not in o).items() if k > 1]
 problems += [f'duplicate question: {q}' for q in dupes]
 
 if problems:
@@ -62,5 +96,8 @@ with open(os.path.join(ROOT, 'assets', 'questions.js'), 'w', encoding='utf-8') a
     fh.write('window.QUESTIONS = ' + json.dumps(out, ensure_ascii=False, indent=1) + ';\n')
 
 print(f'{len(out)} questions written to assets/questions.js')
+text = [o for o in out if 'img' not in o]
+longest = sum(1 for o in text if len(o['a']) > max(len(w) for w in o['w']))
+print(f'Correct answer is the longest choice in {longest} of {len(text)} text questions ({round(100 * longest / len(text))}%; aim for 35% or less)')
 for t, k in collections.Counter(o['c'] for o in out).most_common():
     print(f'  {k:4}  {t}')

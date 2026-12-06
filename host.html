@@ -81,7 +81,10 @@
     </div>
     <div class="bill small" id="billGame"></div>
     <div class="qtext" id="qText"></div>
-    <div class="answers" id="tiles"></div>
+    <div id="qBody">
+      <figure class="qimg hidden" id="qImgWrap"><img id="qImg" alt="Photo to identify"><figcaption id="qCredit"></figcaption></figure>
+      <div class="answers" id="tiles"></div>
+    </div>
     <div id="revealBox" class="hidden">
       <div class="explain card" style="margin-top:20px" id="explain"></div>
     </div>
@@ -308,14 +311,15 @@
   // ---------- questions ----------
   function questionMsg(lockedChoice) {
     const q = Q[S.deck[S.qn]];
-    return { t: 'q', qn: S.qn, n: S.qn + 1, total: S.deck.length, text: q.q, choices: S.cur.order.map(o => o.text), cat: q.c,
+    return { t: 'q', qn: S.qn, n: S.qn + 1, total: S.deck.length, text: q.q, img: q.img || null, choices: S.cur.order.map(o => o.text), cat: q.c,
       time: S.settings.time, left: Math.max(0, Math.ceil((S.cur.start + S.settings.time * 1000 - Date.now()) / 1000)), locked: lockedChoice };
   }
   function nextQuestion() {
     if (S.qn + 1 >= S.deck.length) return endGame();
     S.qn++;
     const q = Q[S.deck[S.qn]];
-    const order = BB.shuffle([{ text: q.a, ok: true }].concat(q.w.map(w => ({ text: w, ok: false }))));
+    const wrong = BB.shuffle(q.w).slice(0, 3);
+    const order = BB.shuffle([{ text: q.a, ok: true }].concat(wrong.map(w => ({ text: w, ok: false }))));
     S.cur = { order, start: Date.now(), answers: {} };
     S.phase = 'question'; save();
     const used = new Set(BB.store('bb-used') || []); used.add(q.q); BB.store('bb-used', [...used]);
@@ -328,6 +332,9 @@
     $('qNum').textContent = 'Question ' + (S.qn + 1) + ' of ' + S.deck.length;
     $('qCat').textContent = q.c; $('codeSmall').textContent = S.code;
     $('qText').textContent = q.q;
+    $('qBody').classList.toggle('photoq', !!q.img);
+    $('qImgWrap').classList.toggle('hidden', !q.img);
+    if (q.img) { $('qImg').src = q.img; $('qCredit').textContent = q.s; }
     $('billGame').classList.add('small'); $('billGame').classList.remove('react');
     billSay('billGame', BB.line('question'), 'talk');
     $('tiles').innerHTML = S.cur.order.map((o, i) => '<div class="tile t' + BB.LETTERS[i] + '" id="tile' + i + '"><span class="ltr">' + BB.LETTERS[i] + '</span><span>' + BB.esc(o.text) + '</span></div>').join('');
@@ -394,7 +401,7 @@
     else say = BB.line('nobody');
     $('billGame').classList.toggle('small', !fp); $('billGame').classList.toggle('react', !!fp);
     billSay('billGame', say, fp ? 'thumbsup' : 'nobody');
-    $('explain').innerHTML = '<strong>' + BB.LETTERS[okIdx] + '. ' + BB.esc(q.a) + '</strong><br>' + BB.esc(q.e) + '<span class="src">Source: ' + BB.esc(q.s) + '</span>';
+    $('explain').innerHTML = '<strong>' + BB.LETTERS[okIdx] + '. ' + BB.esc(q.a) + '</strong><br>' + BB.esc(q.e) + '<span class="src">' + (q.img ? '<a href="' + BB.esc(q.link) + '" target="_blank" rel="noopener" style="color:inherit">' + BB.esc(q.s) + '</a>' : 'Source: ' + BB.esc(q.s)) + '</span>';
     $('revealBox').classList.remove('hidden');
     $('nextBtn').textContent = S.qn + 1 >= S.deck.length ? 'Final results' : 'Next question';
   }
