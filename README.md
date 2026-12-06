@@ -47,15 +47,13 @@ To add, fix or remove a question, edit the file on GitHub (pencil icon) and comm
 
 ## Bullseye Bill
 
-- **Still image:** add `bill.png` to the repo root. Until then, a bullseye badge stands in.
-- **Animated clips:** add short MP4 clips to `assets/bill/`. Each one is used automatically if present:
+Bill's clips are cut from the original Bullseye Bill video:
 
-| File | When it plays |
+| File | Where it plays |
 |---|---|
-| `idle.mp4` | Loops when nothing else is happening |
-| `talk.mp4` | Loops in the lobby and while a question is up |
-| `thumbsup.mp4` | Answer reveal when someone got it right, and on phones that answered correctly |
-| `nobody.mp4` | Reveal when nobody got it, and on phones that missed |
-| `celebrate.mp4` | Final rankings |
+| `bill.png` | Still image of Bill, used in the corner and whenever no clip is playing |
+| `assets/bill/intro.mp4` | The full video, looped, in the host lobby and on the phone join screen |
+| `assets/bill/thumbsup.mp4` | Answer reveal when someone got it right, and on phones that answered correctly |
+| `assets/bill/celebrate.mp4` | Final rankings, on the projector and on every phone |
 
-Keep each clip under about 1-2 MB (a few seconds, 480px or smaller) so phones load them quickly. Clips play muted.
+To swap in new footage, replace a file with an MP4 of the same name. Keep clips short and under about 1 MB so phones load them quickly. Clips play muted, because browsers block autoplay with sound.

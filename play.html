@@ -52,7 +52,7 @@
 
   <!-- result -->
   <section id="vRes" class="card status hidden">
-    <div class="bill small" id="billRes" style="justify-content:center"></div>
+    <div class="bill" id="billRes" style="justify-content:center"></div>
     <h2 id="resTitle"></h2>
     <div id="resBody"></div>
     <div class="score" id="resScore"></div>
@@ -80,7 +80,7 @@
   function saveMe() { BB.store('bb-player', me); }
 
   // ---- join form ----
-  bill('billJoin', 'Howdy! Enter your name and let\'s play.', 'talk');
+  $('billJoin').innerHTML = BB.introHTML().replace('billintro', 'billintro phoneintro') + '<div class="bubble pop" style="margin-top:10px"><span class="who">Bullseye Bill</span>Howdy! Enter your name and let\'s play.</div>'; $('billJoin').classList.add('stack');
   if (code) { $('codeWrap').classList.add('hidden'); } else $('code').focus();
   $('name').value = me.name || '';
   $('joinBtn').onclick = () => {
@@ -181,7 +181,7 @@
       '<p class="muted" style="font-size:15px">' + BB.esc(m.explain) + '</p>';
     $('resScore').textContent = m.score.toLocaleString() + ' pts';
     $('resRank').textContent = 'You are #' + m.rank + ' of ' + m.of;
-    bill('billRes', '', kind);
+    $('billRes').classList.toggle('react', kind === 'thumbsup'); bill('billRes', '', kind);
   }
   function showEnd(m) {
     clearInterval(qTimer); show('vRes');
@@ -191,7 +191,7 @@
       (m.teamRank ? '<p>' + BB.esc(m.teamRank.team) + ' finished #' + m.teamRank.rank + ' of ' + m.teamRank.of + '.</p>' : '');
     $('resScore').textContent = m.pts.toLocaleString() + ' pts';
     $('resRank').textContent = 'Thanks for playing!';
-    bill('billRes', m.rank <= 3 ? 'Way to hit the mark!' : 'Good game! Keep studying.', 'celebrate');
+    $('billRes').classList.add('react'); bill('billRes', m.rank <= 3 ? 'Way to hit the mark!' : 'Good game! Keep studying.', 'celebrate');
   }
 })();
 </script>

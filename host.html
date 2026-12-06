@@ -106,7 +106,7 @@
 
   <!-- FINAL -->
   <section id="vEnd" class="hidden">
-    <div class="bill" id="billEnd"></div>
+    <div class="bill react" id="billEnd"></div>
     <div class="podium" id="podium"></div>
     <div class="grid2">
       <div class="card"><h2 style="margin-top:0">Final rankings</h2><table class="board" id="finalTbl"></table></div>
@@ -293,7 +293,7 @@
   }
   function renderLobby() {
     show('vLobby');
-    billSay('billLobby', BB.line('lobby'), 'talk');
+    $('billLobby').innerHTML = BB.introHTML() + '<div class="bubble pop"><span class="who">Bullseye Bill</span>' + BB.esc(BB.line('lobby')) + '</div>';
     $('codeBig').textContent = S.code;
     const url = joinURL();
     $('joinHost').textContent = new URL('.', location.href).href.replace(/^https?:\/\//, '');
@@ -328,6 +328,7 @@
     $('qNum').textContent = 'Question ' + (S.qn + 1) + ' of ' + S.deck.length;
     $('qCat').textContent = q.c; $('codeSmall').textContent = S.code;
     $('qText').textContent = q.q;
+    $('billGame').classList.add('small'); $('billGame').classList.remove('react');
     billSay('billGame', BB.line('question'), 'talk');
     $('tiles').innerHTML = S.cur.order.map((o, i) => '<div class="tile t' + BB.LETTERS[i] + '" id="tile' + i + '"><span class="ltr">' + BB.LETTERS[i] + '</span><span>' + BB.esc(o.text) + '</span></div>').join('');
     $('revealBox').classList.add('hidden');
@@ -391,6 +392,7 @@
     let say;
     if (fp) say = BB.line('reveal') + ' ' + fp.name + (fp.team ? ' (' + fp.team + ')' : '') + ' hit it first in ' + (S.cur.firstMs / 1000).toFixed(1) + ' seconds!';
     else say = BB.line('nobody');
+    $('billGame').classList.toggle('small', !fp); $('billGame').classList.toggle('react', !!fp);
     billSay('billGame', say, fp ? 'thumbsup' : 'nobody');
     $('explain').innerHTML = '<strong>' + BB.LETTERS[okIdx] + '. ' + BB.esc(q.a) + '</strong><br>' + BB.esc(q.e) + '<span class="src">Source: ' + BB.esc(q.s) + '</span>';
     $('revealBox').classList.remove('hidden');

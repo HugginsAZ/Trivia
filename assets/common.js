@@ -13,17 +13,18 @@ window.BB = (function () {
   function stillHTML() {
     return '<img src="bill.png" alt="Bullseye Bill" onerror="this.onerror=null;this.src=\'' + BADGE + '\'">';
   }
-  // Animated Bill: plays assets/bill/<kind>.mp4 (idle, talk, thumbsup, nobody, celebrate).
-  // Reactions play once and fall back to the idle loop; any missing clip falls back to the still image.
+  // Animated Bill: reaction clips cut from the Bullseye Bill video live in assets/bill/.
+  // Kinds with a clip play it once and hold the last frame; any other kind shows the still (bill.png).
+  const CLIPS = { thumbsup: 'assets/bill/thumbsup.mp4', celebrate: 'assets/bill/celebrate.mp4' };
   function avatarHTML(kind) {
-    kind = kind || 'idle';
-    const loop = kind === 'idle' || kind === 'talk';
-    return '<video class="billvid" src="assets/bill/' + kind + '.mp4" autoplay muted playsinline ' + (loop ? 'loop ' : '') +
-      'onerror="BB._still(this)" onended="BB._idle(this)"></video>';
+    const src = CLIPS[kind];
+    if (!src) return stillHTML();
+    return '<video class="billvid" src="' + src + '" poster="bill.png" autoplay muted playsinline onerror="BB._still(this)"></video>';
   }
   function _still(v) { const d = document.createElement('div'); d.innerHTML = stillHTML(); v.replaceWith(d.firstChild); }
-  function _idle(v) {
-    const n = document.createElement('div'); n.innerHTML = avatarHTML('idle'); v.replaceWith(n.firstChild);
+  // Full intro video (wave + thumbs up), looped in the lobby.
+  function introHTML() {
+    return '<video class="billintro" src="assets/bill/intro.mp4" poster="bill.png" autoplay muted loop playsinline onerror="this.remove()"></video>';
   }
 
   const LINES = {
@@ -64,5 +65,5 @@ window.BB = (function () {
   function unstore(key) { try { localStorage.removeItem(key); } catch (e) {} }
   function uid() { return Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); }
 
-  return { PEER_PREFIX, avatarHTML, stillHTML, _still, _idle, line, esc, shuffle, store, unstore, uid, LETTERS: ['A', 'B', 'C', 'D'] };
+  return { PEER_PREFIX, avatarHTML, stillHTML, introHTML, _still, line, esc, shuffle, store, unstore, uid, LETTERS: ['A', 'B', 'C', 'D'] };
 })();

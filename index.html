@@ -8,7 +8,7 @@
 </head>
 <body>
 <div class="phone" style="padding-top:40px">
-  <div class="bill pop" id="bill"></div>
+  <div class="bill stack pop" id="bill"></div>
   <div class="card" style="margin-top:24px">
     <h2 style="margin-top:0">Join a game</h2>
     <label class="muted" for="code">Game code</label>
@@ -25,7 +25,7 @@
 </div>
 <script src="assets/common.js"></script>
 <script>
-  document.getElementById('bill').innerHTML = '<div class="avatar">' + BB.avatarHTML('talk') + '</div><div class="bubble"><span class="who">Bullseye Bill</span>Ready to test your aim? Enter the code on the screen.</div>';
+  document.getElementById('bill').innerHTML = BB.introHTML().replace('billintro', 'billintro phoneintro') + '<div class="bubble" style="margin-top:10px"><span class="who">Bullseye Bill</span>Ready to test your aim? Enter the code on the screen.</div>';
   const code = document.getElementById('code');
   function go() {
     const c = code.value.replace(/\D/g, '');
