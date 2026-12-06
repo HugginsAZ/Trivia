@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Play - Bullseye Bill's CEU Trivia</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="phone">
+  <div class="row" style="justify-content:space-between;margin-bottom:12px">
+    <strong>Bullseye Bill's CEU Trivia</strong><span class="pill hidden" id="me"></span>
+  </div>
+
+  <!-- join -->
+  <section id="vJoin" class="card">
+    <div class="bill small" id="billJoin"></div>
+    <div style="margin-top:16px">
+      <div id="codeWrap">
+        <label class="muted" for="code">Game code</label>
+        <input class="field" id="code" inputmode="numeric" maxlength="6" autocomplete="off">
+      </div>
+      <label class="muted" for="name">Your name</label>
+      <input class="field" id="name" maxlength="20" autocomplete="name" placeholder="First name and last initial">
+      <button class="btn big" id="joinBtn">Join game</button>
+      <div class="err" id="joinErr"></div>
+    </div>
+  </section>
+
+  <!-- team pick -->
+  <section id="vTeam" class="card hidden">
+    <h2 style="margin-top:0">Pick your team</h2>
+    <div class="teambtns" id="teamBtns"></div>
+  </section>
+
+  <!-- status / waiting -->
+  <section id="vStatus" class="card status hidden">
+    <div class="bill small" id="billStatus" style="justify-content:center"></div>
+    <h2 id="stTitle"></h2>
+    <div id="stBody" class="muted"></div>
+  </section>
+
+  <!-- question -->
+  <section id="vQ" class="hidden">
+    <div class="row" style="justify-content:space-between;margin-bottom:10px">
+      <span class="pill" id="qNum"></span><span class="pill" id="qLeft"></span>
+    </div>
+    <div style="font-size:20px;font-weight:800;line-height:1.3;margin-bottom:16px" id="qText"></div>
+    <div class="answers" id="qBtns"></div>
+    <div class="status hidden" id="lockedBox"><h2>Answer locked in!</h2><div class="muted">Waiting for the reveal...</div></div>
+  </section>
+
+  <!-- result -->
+  <section id="vRes" class="card status hidden">
+    <div class="bill small" id="billRes" style="justify-content:center"></div>
+    <h2 id="resTitle"></h2>
+    <div id="resBody"></div>
+    <div class="score" id="resScore"></div>
+    <div class="muted" id="resRank"></div>
+  </section>
+
+  <p class="footer" id="net"></p>
+</div>
+
+<script src="assets/vendor/peerjs.min.js"></script>
+<script src="assets/common.js"></script>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  let code = (params.get('code') || '').replace(/\D/g, '').slice(0, 6);
+  let me = BB.store('bb-player') || {};
+  if (me.code !== code) me = { code, pid: BB.uid(), name: me.name || '', team: null };
+  let peer = null, conn = null, joined = false, everConnected = false, retryT = null, qTimer = null, curQ = null;
+
+  function show(v) { ['vJoin', 'vTeam', 'vStatus', 'vQ', 'vRes'].forEach(x => $(x).classList.toggle('hidden', x !== v)); }
+  function bill(el, text, kind) { $(el).innerHTML = '<div class="avatar">' + BB.avatarHTML(kind) + '</div>' + (text ? '<div class="bubble pop"><span class="who">Bullseye Bill</span>' + BB.esc(text) + '</div>' : ''); }
+  function status(title, body, kind, say) { show('vStatus'); $('stTitle').textContent = title; $('stBody').innerHTML = body || ''; bill('billStatus', say || '', kind || 'idle'); }
+  function net(t) { $('net').textContent = t || ''; }
+  function saveMe() { BB.store('bb-player', me); }
+
+  // ---- join form ----
+  bill('billJoin', 'Howdy! Enter your name and let\'s play.', 'talk');
+  if (code) { $('codeWrap').classList.add('hidden'); } else $('code').focus();
+  $('name').value = me.name || '';
+  $('joinBtn').onclick = () => {
+    if (!code) { const c = $('code').value.replace(/\D/g, ''); if (c.length !== 6) { $('joinErr').textContent = 'The code has 6 digits.'; return; } code = c; me.code = c; }
+    const n = $('name').value.trim();
+    if (!n) { $('joinErr').textContent = 'Enter your name so you get credit.'; return; }
+    me.name = n; saveMe(); $('joinErr').textContent = '';
+    $('joinBtn').disabled = true; status('Connecting...', 'Joining game ' + code, 'idle');
+    connect();
+  };
+  $('name').addEventListener('keydown', e => { if (e.key === 'Enter') $('joinBtn').click(); });
+
+  // ---- networking ----
+  function connect() {
+    clearTimeout(retryT);
+    if (!peer || peer.destroyed) {
+      peer = new Peer({ debug: 1 });
+      peer.on('open', openConn);
+      peer.on('disconnected', () => { try { peer.reconnect(); } catch (e) {} });
+      peer.on('error', err => {
+        if (err.type === 'peer-unavailable') {
+          if (!everConnected) { show('vJoin'); $('joinBtn').disabled = false; if (!params.get('code')) { code = ''; $('codeWrap').classList.remove('hidden'); } $('joinErr').textContent = 'No game found with that code. Check the screen and try again.'; return; }
+          retry('The host screen is offline. Reconnecting...');
+        } else retry('Connection problem (' + err.type + '). Reconnecting...');
+      });
+    } else if (peer.open) openConn();
+  }
+  function openConn() {
+    if (conn) { try { conn.close(); } catch (e) {} }
+    conn = peer.connect(BB.PEER_PREFIX + code, { reliable: true, serialization: 'json' });
+    conn.on('open', () => { everConnected = true; net(''); conn.send({ t: 'join', pid: me.pid, name: me.name, team: me.team }); });
+    conn.on('data', onMsg);
+    conn.on('close', () => { if (joined !== 'closed') retry('Lost connection to the game. Reconnecting...'); });
+    conn.on('error', () => {});
+  }
+  function retry(msg) { net(msg); clearTimeout(retryT); retryT = setTimeout(() => { if (peer && !peer.destroyed && peer.open) openConn(); else connect(); }, 3000); }
+
+  function onMsg(m) {
+    if (!m || typeof m !== 'object') return;
+    if (m.t === 'welcome') {
+      joined = true; me.name = m.name; me.team = m.team; saveMe();
+      $('me').textContent = m.name + (m.team ? ' · ' + m.team : ''); $('me').classList.remove('hidden');
+      if (m.teamMode && !m.team) showTeams(m.teams);
+    } else if (m.t === 'lobby') {
+      status('You\'re in, ' + m.name + '!', 'Watch the big screen. The game starts soon.' + (m.team ? '<br>Team: <strong>' + BB.esc(m.team) + '</strong>' : ''), 'talk', 'Glad you made it!');
+    } else if (m.t === 'q') showQuestion(m);
+    else if (m.t === 'locked') { if (curQ && m.qn === curQ.qn) lockUI(m.choice); }
+    else if (m.t === 'reveal') showResult(m);
+    else if (m.t === 'end') showEnd(m);
+    else if (m.t === 'closed') { joined = 'closed'; status('This game has ended', 'Ask the host for the new code.', 'idle'); }
+  }
+
+  function showTeams(teams) {
+    show('vTeam');
+    $('teamBtns').innerHTML = teams.map((t, i) => '<button data-i="' + i + '">' + BB.esc(t) + '</button>').join('');
+    $('teamBtns').querySelectorAll('button').forEach(b => b.onclick = () => {
+      $('teamBtns').querySelectorAll('button').forEach(x => x.classList.remove('sel')); b.classList.add('sel');
+      conn.send({ t: 'team', team: teams[+b.dataset.i] });
+    });
+  }
+
+  // ---- question ----
+  function showQuestion(m) {
+    curQ = m; show('vQ');
+    $('qNum').textContent = 'Q ' + m.n + ' of ' + m.total;
+    $('qText').textContent = m.text;
+    $('qBtns').innerHTML = m.choices.map((c, i) => '<button class="tile t' + BB.LETTERS[i] + '" data-i="' + i + '"><span class="ltr">' + BB.LETTERS[i] + '</span><span>' + BB.esc(c) + '</span></button>').join('');
+    $('qBtns').querySelectorAll('button').forEach(b => b.onclick = () => {
+      if (curQ.locked != null) return;
+      curQ.locked = +b.dataset.i; lockUI(curQ.locked);
+      conn.send({ t: 'answer', qn: m.qn, choice: +b.dataset.i });
+      if (navigator.vibrate) { try { navigator.vibrate(30); } catch (e) {} }
+    });
+    $('lockedBox').classList.add('hidden'); $('qBtns').classList.remove('hidden');
+    if (m.locked != null) lockUI(m.locked);
+    const end = Date.now() + m.left * 1000;
+    clearInterval(qTimer);
+    const draw = () => { const l = Math.max(0, Math.ceil((end - Date.now()) / 1000)); $('qLeft').textContent = l + 's'; if (l <= 0) clearInterval(qTimer); };
+    draw(); qTimer = setInterval(draw, 250);
+  }
+  function lockUI(choice) {
+    $('qBtns').querySelectorAll('button').forEach((b, i) => { b.classList.toggle('dim', i !== choice); b.disabled = true; });
+    $('lockedBox').classList.remove('hidden');
+  }
+
+  // ---- reveal / end ----
+  function showResult(m) {
+    clearInterval(qTimer); show('vRes');
+    const ans = BB.LETTERS[m.correct] + '. ' + m.correctText;
+    let title, body, kind, cls;
+    if (m.right && m.first) { title = 'Bullseye! You were first!'; body = 'Answer: ' + ans; kind = 'thumbsup'; cls = 'res-good'; }
+    else if (m.right && m.mode === 'speed') { title = 'Correct!'; body = 'Answer: ' + ans; kind = 'thumbsup'; cls = 'res-good'; }
+    else if (m.right) { title = 'Correct, but ' + (m.firstName || 'someone') + ' was faster.'; body = 'Answer: ' + ans; kind = 'thumbsup'; cls = 'res-good'; }
+    else if (m.choice == null) { title = 'Time\'s up!'; body = 'Answer: ' + ans; kind = 'nobody'; cls = 'res-bad'; }
+    else { title = 'Not quite.'; body = 'Answer: ' + ans; kind = 'nobody'; cls = 'res-bad'; }
+    $('resTitle').textContent = title; $('resTitle').className = cls;
+    $('resBody').innerHTML = '<strong>' + BB.esc(body) + '</strong>' + (m.pts ? '<div><span class="firstbadge">+' + m.pts.toLocaleString() + ' points</span></div>' : '') +
+      '<p class="muted" style="font-size:15px">' + BB.esc(m.explain) + '</p>';
+    $('resScore').textContent = m.score.toLocaleString() + ' pts';
+    $('resRank').textContent = 'You are #' + m.rank + ' of ' + m.of;
+    bill('billRes', '', kind);
+  }
+  function showEnd(m) {
+    clearInterval(qTimer); show('vRes');
+    $('resTitle').textContent = m.rank === 1 ? 'You won!' : 'Game over!';
+    $('resTitle').className = m.rank <= 3 ? 'res-good' : '';
+    $('resBody').innerHTML = 'You finished <strong>#' + m.rank + ' of ' + m.of + '</strong> with ' + m.correct + ' of ' + m.asked + ' correct.' +
+      (m.teamRank ? '<p>' + BB.esc(m.teamRank.team) + ' finished #' + m.teamRank.rank + ' of ' + m.teamRank.of + '.</p>' : '');
+    $('resScore').textContent = m.pts.toLocaleString() + ' pts';
+    $('resRank').textContent = 'Thanks for playing!';
+    bill('billRes', m.rank <= 3 ? 'Way to hit the mark!' : 'Good game! Keep studying.', 'celebrate');
+  }
+})();
+</script>
+</body>
+</html>

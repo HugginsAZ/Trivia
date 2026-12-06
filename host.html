@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Host - Bullseye Bill's CEU Trivia</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <!-- SETUP -->
+  <section id="vSetup">
+    <div class="topbar">
+      <div class="brand"><div class="bill small"><div class="avatar" id="av0"></div></div>
+        <div><h1>Bullseye Bill's CEU Trivia</h1><small>Host setup</small></div></div>
+    </div>
+    <div class="card hidden" id="resumeBox" style="margin-bottom:16px;border-color:var(--gold)">
+      <div class="row" style="justify-content:space-between">
+        <div><strong>Game <span id="resumeCode"></span> is still open.</strong> <span class="muted">Resume it to keep players and scores.</span></div>
+        <div class="row"><button class="btn" id="resumeBtn">Resume game</button><button class="btn ghost" id="discardBtn">Discard</button></div>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <fieldset><legend>Topics</legend>
+          <div class="row" style="margin-bottom:8px"><button class="btn ghost" id="allCats" style="padding:6px 12px;font-size:14px">Select all</button><button class="btn ghost" id="noCats" style="padding:6px 12px;font-size:14px">Clear</button></div>
+          <div class="cats" id="cats"></div>
+        </fieldset>
+        <p class="muted" id="poolInfo"></p>
+      </div>
+      <div class="card">
+        <fieldset><legend>Game</legend>
+          <label class="opt">Questions this game <input type="number" id="count" min="1" max="100" value="15" style="width:90px"></label>
+          <label class="opt">Seconds per question
+            <select id="time"><option>10</option><option>15</option><option selected>20</option><option>30</option><option>45</option><option>60</option></select></label>
+          <label class="opt"><input type="checkbox" id="fresh" checked> Prefer questions not used in earlier games <a href="#" id="resetUsed" class="muted" style="font-size:13px">(reset)</a></label>
+        </fieldset>
+        <fieldset><legend>Scoring</legend>
+          <label class="opt"><input type="radio" name="mode" value="first" checked> First correct answer gets the points (1,000)</label>
+          <label class="opt"><input type="radio" name="mode" value="speed"> Everyone correct scores; faster = more (500-1,000)</label>
+        </fieldset>
+        <fieldset><legend>Teams</legend>
+          <label class="opt"><input type="checkbox" id="teamMode"> Play in teams</label>
+          <div id="teamBox" class="hidden">
+            <label class="opt">Number of teams <select id="teamN"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+            <div id="teamNames" style="display:grid;grid-template-columns:1fr 1fr;gap:8px"></div>
+          </div>
+        </fieldset>
+        <button class="btn big" id="createBtn">Open the game room</button>
+        <div class="err" id="setupErr"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOBBY -->
+  <section id="vLobby" class="hidden">
+    <div class="bill" id="billLobby"></div>
+    <div class="grid2" style="margin-top:20px">
+      <div class="card" style="text-align:center">
+        <div class="muted" style="font-size:20px">Go to <strong id="joinHost" style="color:var(--ink)"></strong> and enter</div>
+        <div class="code" id="codeBig"></div>
+        <div style="margin-top:16px" class="qr" id="qr"></div>
+        <div class="muted" style="margin-top:8px">or scan to join</div>
+      </div>
+      <div class="card">
+        <div class="row" style="justify-content:space-between"><h2 style="margin:0">Players <span class="pill" id="pCount">0</span></h2><span class="muted" id="settingsSummary"></span></div>
+        <div class="players" id="pList" style="margin:16px 0"></div>
+        <div id="teamSummary" class="muted"></div>
+        <div class="row" style="margin-top:16px"><button class="btn big" id="startBtn" disabled>Start game</button><button class="btn ghost" id="lobbyBack">Back to setup</button></div>
+        <div class="err" id="netErr"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTION / REVEAL -->
+  <section id="vGame" class="hidden">
+    <div class="topbar">
+      <div class="row"><span class="pill" id="qNum"></span><span class="pill" id="qCat"></span><span class="pill">Code <span id="codeSmall"></span></span></div>
+      <div class="row"><span class="pill" id="answered"></span><div class="timer" id="timer"></div></div>
+    </div>
+    <div class="bill small" id="billGame"></div>
+    <div class="qtext" id="qText"></div>
+    <div class="answers" id="tiles"></div>
+    <div id="revealBox" class="hidden">
+      <div class="explain card" style="margin-top:20px" id="explain"></div>
+    </div>
+    <div class="row" style="margin-top:20px;justify-content:space-between">
+      <div class="row"><button class="btn" id="nextBtn">Reveal answer</button><button class="btn ghost" id="boardBtn">Leaderboard</button></div>
+      <div class="row"><span class="muted" style="font-size:13px">Space = next</span><button class="btn danger" id="endBtn">End game</button></div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD (between questions) -->
+  <section id="vBoard" class="hidden">
+    <div class="bill small" id="billBoard"></div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card"><h2 style="margin-top:0">Top players</h2><table class="board" id="boardTbl"></table></div>
+      <div class="card" id="teamBoardCard"><h2 style="margin-top:0">Teams</h2><table class="board" id="teamTbl"></table></div>
+    </div>
+    <div class="row" style="margin-top:20px;justify-content:space-between">
+      <button class="btn" id="boardNext">Next question</button>
+      <button class="btn danger" id="endBtn2">End game</button>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section id="vEnd" class="hidden">
+    <div class="bill" id="billEnd"></div>
+    <div class="podium" id="podium"></div>
+    <div class="grid2">
+      <div class="card"><h2 style="margin-top:0">Final rankings</h2><table class="board" id="finalTbl"></table></div>
+      <div class="card" id="finalTeamCard"><h2 style="margin-top:0">Team rankings</h2><table class="board" id="finalTeamTbl"></table></div>
+    </div>
+    <div class="row" style="margin-top:20px">
+      <button class="btn" id="csvBtn">Download results (CSV)</button>
+      <button class="btn ghost" id="newBtn">New game</button>
+    </div>
+  </section>
+</div>
+
+<script src="assets/vendor/peerjs.min.js"></script>
+<script src="assets/vendor/qrcode.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/questions.js"></script>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const Q = window.QUESTIONS;
+  const CATS = [...new Set(Q.map(q => q.c))];
+  const DEFAULT_TEAMS = ['Red Team', 'Blue Team', 'Gold Team', 'Green Team', 'Purple Team', 'Silver Team'];
+  let S = null;            // game state (persisted)
+  let peer = null;
+  const conns = {};        // pid -> DataConnection
+  let tick = null;
+
+  // ---------- views ----------
+  function show(v) { ['vSetup', 'vLobby', 'vGame', 'vBoard', 'vEnd'].forEach(x => $(x).classList.toggle('hidden', x !== v)); }
+  function billSay(el, text, kind) {
+    $(el).innerHTML = '<div class="avatar">' + BB.avatarHTML(kind) + '</div><div class="bubble pop"><span class="who">Bullseye Bill</span>' + BB.esc(text) + '</div>';
+  }
+  $('av0').innerHTML = BB.stillHTML();
+  function save() { BB.store('bb-host', S); }
+
+  // ---------- setup ----------
+  function renderCats() {
+    $('cats').innerHTML = CATS.map((c, i) => {
+      const n = Q.filter(q => q.c === c).length;
+      return '<label class="opt"><input type="checkbox" class="cat" value="' + i + '" checked> ' + BB.esc(c) + ' <span class="muted">(' + n + ')</span></label>';
+    }).join('');
+    document.querySelectorAll('.cat').forEach(cb => cb.onchange = poolInfo);
+    poolInfo();
+  }
+  function selectedCats() { return [...document.querySelectorAll('.cat:checked')].map(cb => CATS[+cb.value]); }
+  function poolInfo() {
+    const cats = selectedCats(); const used = new Set(BB.store('bb-used') || []);
+    const pool = Q.map((q, i) => i).filter(i => cats.includes(Q[i].c));
+    const fresh = pool.filter(i => !used.has(i)).length;
+    $('poolInfo').textContent = pool.length + ' questions in the selected topics, ' + fresh + ' not used yet.';
+  }
+  $('allCats').onclick = () => { document.querySelectorAll('.cat').forEach(c => c.checked = true); poolInfo(); };
+  $('noCats').onclick = () => { document.querySelectorAll('.cat').forEach(c => c.checked = false); poolInfo(); };
+  $('resetUsed').onclick = e => { e.preventDefault(); if (confirm('Forget which questions were used in earlier games?')) { BB.unstore('bb-used'); poolInfo(); } };
+  function renderTeamInputs() {
+    const n = +$('teamN').value; const cur = [...document.querySelectorAll('.tname')].map(i => i.value);
+    $('teamNames').innerHTML = Array.from({ length: n }, (_, i) => '<input type="text" class="tname" maxlength="24" value="' + BB.esc(cur[i] || DEFAULT_TEAMS[i]) + '">').join('');
+  }
+  $('teamMode').onchange = () => $('teamBox').classList.toggle('hidden', !$('teamMode').checked);
+  $('teamN').onchange = renderTeamInputs;
+
+  function buildDeck(cats, count, preferFresh) {
+    const used = new Set(BB.store('bb-used') || []);
+    const pool = Q.map((q, i) => i).filter(i => cats.includes(Q[i].c));
+    let fresh = BB.shuffle(pool.filter(i => !used.has(i)));
+    let old = BB.shuffle(pool.filter(i => used.has(i)));
+    return (preferFresh ? fresh.concat(old) : BB.shuffle(pool)).slice(0, count);
+  }
+
+  $('createBtn').onclick = () => {
+    const cats = selectedCats();
+    if (!cats.length) { $('setupErr').textContent = 'Pick at least one topic.'; return; }
+    const count = Math.max(1, Math.min(100, +$('count').value || 15));
+    const teamMode = $('teamMode').checked;
+    const teams = teamMode ? [...new Set([...document.querySelectorAll('.tname')].map(i => i.value.trim()).filter(Boolean))] : [];
+    if (teamMode && teams.length < 2) { $('setupErr').textContent = 'Give at least two teams a name.'; return; }
+    S = {
+      code: String(Math.floor(100000 + Math.random() * 900000)),
+      settings: { cats, count, time: +$('time').value, mode: document.querySelector('input[name=mode]:checked').value, teamMode, teams, preferFresh: $('fresh').checked },
+      deck: [], qn: -1, phase: 'lobby', players: {}, cur: null, log: [], createdAt: Date.now()
+    };
+    S.deck = buildDeck(cats, count, S.settings.preferFresh);
+    if (S.deck.length < count) S.settings.count = S.deck.length;
+    save(); openRoom(false);
+  };
+
+  // ---------- networking ----------
+  let retries = 0;
+  function openRoom(resuming) {
+    $('netErr').textContent = '';
+    if (peer) { try { peer.destroy(); } catch (e) {} }
+    peer = new Peer(BB.PEER_PREFIX + S.code, { debug: 1 });
+    peer.on('open', () => { retries = 0; $('netErr').textContent = ''; renderPhase(); });
+    peer.on('connection', conn => {
+      conn.on('data', msg => onMsg(conn, msg));
+      conn.on('close', () => { if (conn._pid && conns[conn._pid] === conn) { delete conns[conn._pid]; refreshLobby(); updateAnswered(); } });
+      conn.on('error', () => {});
+    });
+    peer.on('disconnected', () => { try { peer.reconnect(); } catch (e) {} });
+    peer.on('error', err => {
+      if (err.type === 'unavailable-id') {
+        if (!resuming && S.phase === 'lobby' && Object.keys(S.players).length === 0) {
+          S.code = String(Math.floor(100000 + Math.random() * 900000)); save(); openRoom(false);
+        } else if (retries++ < 10) {
+          $('netErr').textContent = 'Reclaiming game code... (' + retries + ')';
+          setTimeout(() => openRoom(true), 3000);
+        } else $('netErr').textContent = 'Could not reclaim this game code. Start a new game.';
+      } else if (err.type === 'network' || err.type === 'server-error' || err.type === 'socket-error') {
+        $('netErr').textContent = 'Connection to the game server dropped. Retrying...';
+        setTimeout(() => openRoom(true), 3000);
+      } else if (err.type !== 'peer-unavailable') {
+        $('netErr').textContent = 'Network problem: ' + err.type;
+      }
+    });
+    renderPhase();
+  }
+  function send(pid, msg) { const c = conns[pid]; if (msg && c && c.open) { try { c.send(msg); } catch (e) {} } }
+  function broadcast(fn) { Object.keys(conns).forEach(pid => send(pid, typeof fn === 'function' ? fn(pid) : fn)); }
+
+  function uniqueName(name, pid) {
+    name = name.trim().slice(0, 20) || 'Player';
+    const taken = new Set(Object.entries(S.players).filter(([p]) => p !== pid).map(([, v]) => v.name.toLowerCase()));
+    let n = name, k = 2; while (taken.has(n.toLowerCase())) n = name + ' ' + (k++);
+    return n;
+  }
+
+  function onMsg(conn, m) {
+    if (!m || typeof m !== 'object') return;
+    if (m.t === 'join') {
+      const pid = String(m.pid || '').slice(0, 40); if (!pid) return;
+      if (conns[pid] && conns[pid] !== conn) { try { conns[pid].close(); } catch (e) {} }
+      conns[pid] = conn; conn._pid = pid;
+      let p = S.players[pid];
+      if (!p) {
+        if (S.phase === 'end') { conn.send({ t: 'closed' }); return; }
+        p = S.players[pid] = { name: uniqueName(String(m.name || ''), pid), team: null, pts: 0, correct: 0, answered: 0, firsts: 0, ms: 0, joinedAt: Date.now() };
+      }
+      if (S.settings.teamMode && m.team && S.settings.teams.includes(m.team)) p.team = m.team;
+      save();
+      conn.send({ t: 'welcome', name: p.name, teamMode: S.settings.teamMode, teams: S.settings.teams, team: p.team });
+      syncPlayer(pid); refreshLobby(); updateAnswered();
+    } else if (m.t === 'team') {
+      const p = S.players[conn._pid]; if (!p || !S.settings.teams.includes(m.team)) return;
+      p.team = m.team; save(); conn.send({ t: 'welcome', name: p.name, teamMode: true, teams: S.settings.teams, team: p.team });
+      syncPlayer(conn._pid); refreshLobby();
+    } else if (m.t === 'answer') {
+      const pid = conn._pid; const p = S.players[pid];
+      if (!p || S.phase !== 'question' || m.qn !== S.qn || S.cur.answers[pid]) return;
+      const choice = +m.choice; if (!(choice >= 0 && choice < 4)) return;
+      S.cur.answers[pid] = { choice, ms: Date.now() - S.cur.start };
+      save(); conn.send({ t: 'locked', qn: S.qn, choice });
+      updateAnswered();
+      const online = Object.keys(conns).filter(id => S.players[id] && (!S.settings.teamMode || S.players[id].team));
+      if (online.length && online.every(id => S.cur.answers[id])) setTimeout(() => { if (S.phase === 'question') reveal(); }, 700);
+    }
+  }
+
+  function standing(pid) {
+    const r = ranked(); const i = r.findIndex(x => x.pid === pid);
+    return { rank: i + 1, of: r.length };
+  }
+  function syncPlayer(pid) {
+    const p = S.players[pid]; if (!p) return;
+    if (S.settings.teamMode && !p.team) return; // player still picking a team
+    if (S.phase === 'lobby') send(pid, { t: 'lobby', name: p.name, team: p.team });
+    else if (S.phase === 'question') {
+      const a = S.cur.answers[pid];
+      send(pid, questionMsg(a ? a.choice : null));
+    } else if (S.phase === 'reveal' || S.phase === 'board') send(pid, revealMsg(pid));
+    else if (S.phase === 'end') send(pid, endMsg(pid));
+  }
+
+  // ---------- lobby ----------
+  function joinURL() { return new URL('play.html', location.href).href.split('?')[0] + '?code=' + S.code; }
+  function refreshLobby() {
+    if (!S) return;
+    const ps = Object.entries(S.players);
+    $('pCount').textContent = ps.length;
+    $('pList').innerHTML = ps.map(([pid, p]) => '<span class="chip"' + (conns[pid] ? '' : ' style="opacity:.45"') + '>' + BB.esc(p.name) + (p.team ? '<span class="t">' + BB.esc(p.team) + '</span>' : '') + '</span>').join('') || '<span class="muted">Waiting for players...</span>';
+    if (S.settings.teamMode) {
+      $('teamSummary').innerHTML = S.settings.teams.map(t => BB.esc(t) + ': ' + ps.filter(([, p]) => p.team === t).length).join(' &nbsp;|&nbsp; ');
+    } else $('teamSummary').textContent = '';
+    $('startBtn').disabled = ps.length === 0;
+  }
+  function renderLobby() {
+    show('vLobby');
+    billSay('billLobby', BB.line('lobby'), 'talk');
+    $('codeBig').textContent = S.code;
+    const url = joinURL();
+    $('joinHost').textContent = new URL('.', location.href).href.replace(/^https?:\/\//, '');
+    try { const qr = qrcode(0, 'M'); qr.addData(url); qr.make(); $('qr').innerHTML = '<img alt="Join QR code" src="' + qr.createDataURL(6, 2) + '">'; } catch (e) { $('qr').textContent = url; }
+    const st = S.settings;
+    $('settingsSummary').textContent = st.count + ' questions · ' + st.time + 's · ' + (st.mode === 'first' ? 'first correct wins' : 'speed scoring') + (st.teamMode ? ' · teams' : '');
+    refreshLobby();
+  }
+  $('startBtn').onclick = () => nextQuestion();
+  $('lobbyBack').onclick = () => { if (Object.keys(S.players).length && !confirm('Close this room? Joined players will be dropped.')) return; closeGame(); };
+
+  // ---------- questions ----------
+  function questionMsg(lockedChoice) {
+    const q = Q[S.deck[S.qn]];
+    return { t: 'q', qn: S.qn, n: S.qn + 1, total: S.deck.length, text: q.q, choices: S.cur.order.map(o => o.text), cat: q.c,
+      time: S.settings.time, left: Math.max(0, Math.ceil((S.cur.start + S.settings.time * 1000 - Date.now()) / 1000)), locked: lockedChoice };
+  }
+  function nextQuestion() {
+    if (S.qn + 1 >= S.deck.length) return endGame();
+    S.qn++;
+    const q = Q[S.deck[S.qn]];
+    const order = BB.shuffle([{ text: q.a, ok: true }].concat(q.w.map(w => ({ text: w, ok: false }))));
+    S.cur = { order, start: Date.now(), answers: {} };
+    S.phase = 'question'; save();
+    const used = new Set(BB.store('bb-used') || []); used.add(S.deck[S.qn]); BB.store('bb-used', [...used]);
+    renderQuestion();
+    broadcast(pid => (S.players[pid] && (!S.settings.teamMode || S.players[pid].team)) ? questionMsg(null) : null);
+  }
+  function renderQuestion() {
+    show('vGame');
+    const q = Q[S.deck[S.qn]];
+    $('qNum').textContent = 'Question ' + (S.qn + 1) + ' of ' + S.deck.length;
+    $('qCat').textContent = q.c; $('codeSmall').textContent = S.code;
+    $('qText').textContent = q.q;
+    billSay('billGame', BB.line('question'), 'talk');
+    $('tiles').innerHTML = S.cur.order.map((o, i) => '<div class="tile t' + BB.LETTERS[i] + '" id="tile' + i + '"><span class="ltr">' + BB.LETTERS[i] + '</span><span>' + BB.esc(o.text) + '</span></div>').join('');
+    $('revealBox').classList.add('hidden');
+    $('nextBtn').textContent = 'Reveal answer';
+    $('timer').classList.remove('hidden');
+    updateAnswered(); startTimer();
+  }
+  function startTimer() {
+    clearInterval(tick);
+    const draw = () => {
+      const left = Math.max(0, Math.ceil((S.cur.start + S.settings.time * 1000 - Date.now()) / 1000));
+      $('timer').textContent = left; $('timer').classList.toggle('low', left <= 5);
+      if (left <= 0 && S.phase === 'question') reveal();
+    };
+    draw(); tick = setInterval(draw, 250);
+  }
+  function updateAnswered() {
+    if (!S || !S.cur || S.phase !== 'question') return;
+    const n = Object.keys(S.cur.answers).length;
+    const total = Object.keys(conns).filter(id => S.players[id]).length;
+    $('answered').textContent = n + ' / ' + total + ' answered';
+  }
+
+  function reveal() {
+    if (S.phase !== 'question') return;
+    clearInterval(tick);
+    const okIdx = S.cur.order.findIndex(o => o.ok);
+    const entries = Object.entries(S.cur.answers);
+    const right = entries.filter(([, a]) => a.choice === okIdx).sort((a, b) => a[1].ms - b[1].ms);
+    const limit = S.settings.time * 1000;
+    entries.forEach(([pid, a]) => { const p = S.players[pid]; if (p) { p.answered++; p.ms += a.ms; } });
+    S.cur.results = {};
+    right.forEach(([pid, a], i) => {
+      const p = S.players[pid]; if (!p) return;
+      p.correct++;
+      let pts = 0;
+      if (S.settings.mode === 'first') { if (i === 0) { pts = 1000; p.firsts++; } }
+      else pts = Math.round(500 + 500 * Math.max(0, 1 - a.ms / limit));
+      p.pts += pts; S.cur.results[pid] = pts;
+    });
+    S.cur.firstPid = right.length ? right[0][0] : null;
+    S.cur.firstMs = right.length ? right[0][1].ms : null;
+    S.cur.counts = [0, 1, 2, 3].map(i => entries.filter(([, a]) => a.choice === i).length);
+    S.log.push({ q: S.deck[S.qn], right: right.length, answered: entries.length });
+    S.phase = 'reveal'; save();
+    renderReveal();
+    broadcast(pid => revealMsg(pid));
+  }
+  function renderReveal() {
+    show('vGame');
+    clearInterval(tick);
+    const q = Q[S.deck[S.qn]];
+    const okIdx = S.cur.order.findIndex(o => o.ok);
+    if (!$('tile0')) renderQuestion(), clearInterval(tick);
+    S.cur.order.forEach((o, i) => {
+      const t = $('tile' + i); t.classList.toggle('right', i === okIdx); t.classList.toggle('dim', i !== okIdx);
+      t.insertAdjacentHTML('beforeend', '<span class="count">' + (S.cur.counts ? S.cur.counts[i] : 0) + '</span>');
+    });
+    $('timer').classList.add('hidden');
+    const fp = S.cur.firstPid && S.players[S.cur.firstPid];
+    let say;
+    if (fp) say = BB.line('reveal') + ' ' + fp.name + (fp.team ? ' (' + fp.team + ')' : '') + ' hit it first in ' + (S.cur.firstMs / 1000).toFixed(1) + ' seconds!';
+    else say = BB.line('nobody');
+    billSay('billGame', say, fp ? 'thumbsup' : 'nobody');
+    $('explain').innerHTML = '<strong>' + BB.LETTERS[okIdx] + '. ' + BB.esc(q.a) + '</strong><br>' + BB.esc(q.e) + '<span class="src">Source: ' + BB.esc(q.s) + '</span>';
+    $('revealBox').classList.remove('hidden');
+    $('nextBtn').textContent = S.qn + 1 >= S.deck.length ? 'Final results' : 'Next question';
+  }
+  function revealMsg(pid) {
+    const p = S.players[pid]; if (!p) return null;
+    const okIdx = S.cur.order.findIndex(o => o.ok);
+    const a = S.cur.answers[pid];
+    const st = standing(pid);
+    const fp = S.cur.firstPid && S.players[S.cur.firstPid];
+    return { t: 'reveal', qn: S.qn, correct: okIdx, correctText: S.cur.order[okIdx].text, explain: Q[S.deck[S.qn]].e,
+      choice: a ? a.choice : null, right: !!(a && a.choice === okIdx), first: S.cur.firstPid === pid,
+      firstName: fp ? fp.name : null, pts: S.cur.results[pid] || 0, score: p.pts, rank: st.rank, of: st.of, mode: S.settings.mode };
+  }
+
+  // ---------- rankings ----------
+  function ranked() {
+    return Object.entries(S.players).map(([pid, p]) => Object.assign({ pid }, p))
+      .sort((a, b) => b.pts - a.pts || b.correct - a.correct || (a.answered ? a.ms / a.answered : 1e12) - (b.answered ? b.ms / b.answered : 1e12));
+  }
+  function teamRanked() {
+    return S.settings.teams.map(t => {
+      const m = Object.values(S.players).filter(p => p.team === t);
+      const pts = m.reduce((s, p) => s + p.pts, 0);
+      return { team: t, members: m.length, pts, avg: m.length ? Math.round(pts / m.length) : 0, correct: m.reduce((s, p) => s + p.correct, 0) };
+    }).sort((a, b) => b.pts - a.pts || b.avg - a.avg);
+  }
+  function playerRows(list, max) {
+    return '<tr><th>#</th><th>Player</th>' + (S.settings.teamMode ? '<th>Team</th>' : '') + '<th class="num">Correct</th>' + (S.settings.mode === 'first' ? '<th class="num">Firsts</th>' : '') + '<th class="num">Points</th></tr>' +
+      list.slice(0, max).map((p, i) => '<tr><td>' + (i + 1) + '</td><td>' + BB.esc(p.name) + '</td>' + (S.settings.teamMode ? '<td>' + BB.esc(p.team || '-') + '</td>' : '') +
+        '<td class="num">' + p.correct + '</td>' + (S.settings.mode === 'first' ? '<td class="num">' + p.firsts + '</td>' : '') + '<td class="num">' + p.pts.toLocaleString() + '</td></tr>').join('');
+  }
+  function teamRows(list) {
+    return '<tr><th>#</th><th>Team</th><th class="num">Players</th><th class="num">Avg</th><th class="num">Points</th></tr>' +
+      list.map((t, i) => '<tr><td>' + (i + 1) + '</td><td>' + BB.esc(t.team) + '</td><td class="num">' + t.members + '</td><td class="num">' + t.avg.toLocaleString() + '</td><td class="num">' + t.pts.toLocaleString() + '</td></tr>').join('');
+  }
+  function renderBoard() {
+    show('vBoard'); S.phase = 'board'; save();
+    const r = ranked();
+    billSay('billBoard', r.length && r[0].pts ? r[0].name + ' is leading with ' + r[0].pts.toLocaleString() + ' points. ' + (S.deck.length - S.qn - 1) + ' questions to go!' : 'Still anybody\'s game!');
+    $('boardTbl').innerHTML = playerRows(r, 8);
+    $('teamBoardCard').classList.toggle('hidden', !S.settings.teamMode);
+    if (S.settings.teamMode) $('teamTbl').innerHTML = teamRows(teamRanked());
+    $('boardNext').textContent = S.qn + 1 >= S.deck.length ? 'Final results' : 'Next question';
+  }
+  $('nextBtn').onclick = () => { if (S.phase === 'question') reveal(); else nextQuestion(); };
+  $('boardBtn').onclick = () => { if (S.phase === 'question') reveal(); renderBoard(); };
+  $('boardNext').onclick = () => nextQuestion();
+  const confirmEnd = () => { if (confirm('End the game now and show final rankings?')) endGame(); };
+  $('endBtn').onclick = confirmEnd; $('endBtn2').onclick = confirmEnd;
+  document.addEventListener('keydown', e => {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+    if (e.code === 'Space' || e.code === 'Enter') {
+      e.preventDefault();
+      if (!S) return;
+      if (S.phase === 'question' || S.phase === 'reveal') $('nextBtn').click();
+      else if (S.phase === 'board') $('boardNext').click();
+    }
+  });
+
+  // ---------- end ----------
+  function endMsg(pid) {
+    const p = S.players[pid]; if (!p) return null;
+    const st = standing(pid);
+    let teamRank = null;
+    if (S.settings.teamMode && p.team) { const tr = teamRanked(); teamRank = { rank: tr.findIndex(t => t.team === p.team) + 1, of: tr.length, team: p.team }; }
+    return { t: 'end', rank: st.rank, of: st.of, pts: p.pts, correct: p.correct, asked: S.log.length, teamRank };
+  }
+  function endGame() {
+    clearInterval(tick);
+    if (S.phase === 'question') reveal();
+    S.phase = 'end'; save();
+    renderEnd();
+    broadcast(pid => endMsg(pid));
+  }
+  function renderEnd() {
+    show('vEnd');
+    const r = ranked();
+    let say = BB.line('end');
+    if (S.settings.teamMode) { const tr = teamRanked(); if (tr[0] && tr[0].pts) say += ' ' + tr[0].team + ' takes the team title!'; }
+    if (r[0] && r[0].pts) say += ' Top gun: ' + r[0].name + '!';
+    billSay('billEnd', say, 'celebrate');
+    const order = [1, 0, 2];
+    $('podium').innerHTML = order.filter(i => r[i]).map(i => '<div class="pod p' + (i + 1) + '"><div class="nm">' + BB.esc(r[i].name) + '</div><div class="pts">' + r[i].pts.toLocaleString() + ' pts</div><div class="blk">' + (i + 1) + '</div></div>').join('');
+    $('finalTbl').innerHTML = playerRows(r, 1000);
+    $('finalTeamCard').classList.toggle('hidden', !S.settings.teamMode);
+    if (S.settings.teamMode) $('finalTeamTbl').innerHTML = teamRows(teamRanked());
+  }
+  $('csvBtn').onclick = () => {
+    const r = ranked();
+    const cell = v => '"' + String(v).replace(/"/g, '""') + '"';
+    const rows = [['Rank', 'Player', 'Team', 'Points', 'Correct', 'First answers', 'Questions answered', 'Questions asked', 'Game code', 'Date']]
+      .concat(r.map((p, i) => [i + 1, p.name, p.team || '', p.pts, p.correct, p.firsts, p.answered, S.log.length, S.code, new Date(S.createdAt).toLocaleString()]));
+    const blob = new Blob([rows.map(x => x.map(cell).join(',')).join('\r\n')], { type: 'text/csv' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = 'CEU-trivia-' + new Date(S.createdAt).toISOString().slice(0, 10) + '-' + S.code + '.csv'; a.click();
+  };
+  function closeGame() { clearInterval(tick); if (peer) { try { peer.destroy(); } catch (e) {} } peer = null; S = null; BB.unstore('bb-host'); Object.keys(conns).forEach(k => delete conns[k]); show('vSetup'); $('resumeBox').classList.add('hidden'); poolInfo(); }
+  $('newBtn').onclick = () => { if (confirm('Start over with a new game? Download the results first if you need them.')) closeGame(); };
+
+  function renderPhase() {
+    if (!S) return;
+    if (S.phase === 'lobby') renderLobby();
+    else if (S.phase === 'question') { renderQuestion(); }
+    else if (S.phase === 'reveal') { renderQuestion(); renderReveal(); }
+    else if (S.phase === 'board') renderBoard();
+    else if (S.phase === 'end') renderEnd();
+  }
+
+  // ---------- boot ----------
+  renderCats(); renderTeamInputs();
+  const saved = BB.store('bb-host');
+  if (saved && saved.code && saved.phase) {
+    $('resumeCode').textContent = saved.code + (saved.phase === 'end' ? ' (finished)' : '');
+    $('resumeBox').classList.remove('hidden');
+    $('resumeBtn').onclick = () => { S = saved; if (S.phase === 'question') { S.cur.start = Date.now() - 1000 * 0; } openRoom(true); };
+    $('discardBtn').onclick = () => { BB.unstore('bb-host'); $('resumeBox').classList.add('hidden'); };
+  }
+  show('vSetup');
+})();
+</script>
+</body>
+</html>

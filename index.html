@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bullseye Bill's CEU Trivia</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="phone" style="padding-top:40px">
+  <div class="bill pop" id="bill"></div>
+  <div class="card" style="margin-top:24px">
+    <h2 style="margin-top:0">Join a game</h2>
+    <label class="muted" for="code">Game code</label>
+    <input class="field" id="code" inputmode="numeric" maxlength="6" placeholder="6-digit code" autocomplete="off">
+    <button class="btn big" id="go">Join</button>
+    <div class="err" id="err"></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3 style="margin-top:0">Running the class?</h3>
+    <p class="muted" style="margin-top:0">Open the host screen on the computer connected to the projector.</p>
+    <a href="host.html"><button class="btn ghost big">Host a game</button></a>
+  </div>
+  <p class="footer">Questions drawn from the Arizona CEU course reference library.</p>
+</div>
+<script src="assets/common.js"></script>
+<script>
+  document.getElementById('bill').innerHTML = '<div class="avatar">' + BB.avatarHTML('talk') + '</div><div class="bubble"><span class="who">Bullseye Bill</span>Ready to test your aim? Enter the code on the screen.</div>';
+  const code = document.getElementById('code');
+  function go() {
+    const c = code.value.replace(/\D/g, '');
+    if (c.length !== 6) { document.getElementById('err').textContent = 'The code has 6 digits.'; return; }
+    location.href = 'play.html?code=' + c;
+  }
+  document.getElementById('go').onclick = go;
+  code.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+</script>
+</body>
+</html>
