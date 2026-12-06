@@ -155,7 +155,7 @@
   function poolInfo() {
     const cats = selectedCats(); const used = new Set(BB.store('bb-used') || []);
     const pool = Q.map((q, i) => i).filter(i => cats.includes(Q[i].c));
-    const fresh = pool.filter(i => !used.has(i)).length;
+    const fresh = pool.filter(i => !used.has(Q[i].q)).length;
     $('poolInfo').textContent = pool.length + ' questions in the selected topics, ' + fresh + ' not used yet.';
   }
   $('allCats').onclick = () => { document.querySelectorAll('.cat').forEach(c => c.checked = true); poolInfo(); };
@@ -171,8 +171,8 @@
   function buildDeck(cats, count, preferFresh) {
     const used = new Set(BB.store('bb-used') || []);
     const pool = Q.map((q, i) => i).filter(i => cats.includes(Q[i].c));
-    let fresh = BB.shuffle(pool.filter(i => !used.has(i)));
-    let old = BB.shuffle(pool.filter(i => used.has(i)));
+    let fresh = BB.shuffle(pool.filter(i => !used.has(Q[i].q)));
+    let old = BB.shuffle(pool.filter(i => used.has(Q[i].q)));
     return (preferFresh ? fresh.concat(old) : BB.shuffle(pool)).slice(0, count);
   }
 
@@ -318,7 +318,7 @@
     const order = BB.shuffle([{ text: q.a, ok: true }].concat(q.w.map(w => ({ text: w, ok: false }))));
     S.cur = { order, start: Date.now(), answers: {} };
     S.phase = 'question'; save();
-    const used = new Set(BB.store('bb-used') || []); used.add(S.deck[S.qn]); BB.store('bb-used', [...used]);
+    const used = new Set(BB.store('bb-used') || []); used.add(q.q); BB.store('bb-used', [...used]);
     renderQuestion();
     broadcast(pid => (S.players[pid] && (!S.settings.teamMode || S.players[pid].team)) ? questionMsg(null) : null);
   }

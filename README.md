@@ -30,20 +30,24 @@ A live, phone-based trivia game for Arizona pest management CEU courses. The ins
 
 ## Question pool
 
-`assets/questions.js` holds about 540 multiple-choice questions in 12 topics, drawn from the CEU reference library (Arizona statutes and R3-8 rules, Core and Cat 1 manuals, the termite and pest training manuals, Truman's Guide, the Premise 75 label, WPS, EPA's poisoning manual, UA Extension kissing bug and termite publications, and medical entomology texts).
+The questions live in plain text files in `questions/`, one question per line:
 
-Each question looks like this:
-
-```js
-{ "c": "Arizona Laws & Rules",          // topic (used for the topic filter)
-  "q": "Within how many days ...?",      // question
-  "a": "30 calendar days",               // correct answer
-  "w": ["7 days", "10 days", "60 days"], // three wrong answers
-  "e": "A.R.S. 3-3631 requires ...",     // explanation shown at the reveal
-  "s": "A.R.S. Title 3, Ch. 20" }        // source shown at the reveal
+```
+# Topic name
+Question? | Correct answer | Wrong 1 ; Wrong 2 ; Wrong 3 | Explanation shown at the reveal | SOURCECODE
 ```
 
-To add, fix or remove a question, edit the file on GitHub (pencil icon) and commit. Answer order is shuffled every time, so the correct answer can always go in `"a"`.
+- `questions/sources.txt` lists every reference the pool draws on: a short code, the name shown at the reveal, and the file in `C:\Workspace\references`. Every question ends with one of those codes.
+- `tools/build.py` checks the files and regenerates `assets/questions.js`, which is what the game loads. Don't edit `questions.js` by hand.
+- Answer order is shuffled each time, so the correct answer always goes second on the line.
+
+### When references change
+
+**Adding a reference:** put the PDF in `C:\Workspace\references`, then ask Claude to "add trivia questions from <file name>." Claude reads it, adds a line to `sources.txt`, writes questions tagged with the new code, checks them against the document, rebuilds and pushes.
+
+**Removing a reference:** delete its line from `sources.txt`, then run the build (or ask Claude to "remove <reference> from the trivia pool"). The build lists every question that still uses the retired code, so none are missed.
+
+**Fixing or dropping one question:** edit or delete its line in the matching `questions/*.txt` file, then rebuild. For a quick typo fix, editing `assets/questions.js` directly on GitHub also works, but the next rebuild overwrites it unless the text file gets the same fix.
 
 ## Bullseye Bill
 
@@ -52,7 +56,7 @@ Bill's clips are cut from the original Bullseye Bill video:
 | File | Where it plays |
 |---|---|
 | `bill.png` | Still image of Bill, used in the corner and whenever no clip is playing |
-| `assets/bill/intro.mp4` | The full video, looped, in the host lobby and on the phone join screen |
+| `assets/bill/intro.mp4` | The full video, played once, in the host lobby and on the phone join screen |
 | `assets/bill/thumbsup.mp4` | Answer reveal when someone got it right, and on phones that answered correctly |
 | `assets/bill/celebrate.mp4` | Final rankings, on the projector and on every phone |
 

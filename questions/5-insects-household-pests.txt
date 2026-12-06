@@ -1,0 +1,83 @@
+# Insect Biology & ID
+Arthropods have jointed legs and what kind of skeleton? | An exoskeleton | An internal skeleton ; No skeleton ; A cartilage skeleton | The exoskeleton is shed during molting. | PEST
+How many main body regions does an adult insect have? | Three (head, thorax, abdomen) | Two ; Four ; Five | Head, thorax and abdomen. | PEST
+How many legs does an adult insect have? | Six (three pairs) | Eight ; Ten ; Four | Insects have three pairs of legs on the thorax. | PEST
+How many body regions does a spider (arachnid) have? | Two (cephalothorax and abdomen) | Three ; One ; Four | Arachnids have a fused cephalothorax plus abdomen. | PEST
+How many legs do adult arachnids have? | Eight | Six ; Ten ; Twelve | Spiders, scorpions, ticks and mites have four pairs of legs. | PEST
+Insects have how many pairs of antennae? | One pair | Two pairs ; None ; Three pairs | Crustaceans have two pairs; insects one. | PEST
+Sow bugs and pill bugs are: | Crustaceans | Insects ; Arachnids ; Millipedes | They are land-dwelling crustaceans that need moisture. | PEST
+Which insects have chewing mouthparts? | Ants, beetles, cockroaches, crickets and grasshoppers | Mosquitoes and fleas ; Butterflies and moths ; House flies | Chewing mouthparts bite and grind solid food. | PEST
+Mosquitoes, fleas, bed bugs and lice have which mouthparts? | Piercing-sucking | Chewing ; Siphoning ; Sponging | They pierce skin to feed on blood. | PEST
+House flies have which mouthparts? | Sponging | Piercing-sucking ; Chewing ; Siphoning | They liquefy food with saliva and sponge it up. | PEST
+Butterflies and moths (adults) have which mouthparts? | Siphoning | Chewing ; Sponging ; Piercing-sucking | A coiled proboscis siphons nectar. | PEST
+What is molting? | Shedding the exoskeleton so the insect can grow | Laying eggs ; Mating flights ; Changing color in winter | Each stage between molts is an instar. | PEST
+The four stages of complete metamorphosis are: | Egg, larva, pupa, adult | Egg, nymph, adult ; Egg, naiad, adult ; Larva, adult, egg | Wings develop in the pupal stage. | PEST
+Gradual metamorphosis has which stages? | Egg, nymph, adult | Egg, larva, pupa, adult ; Larva and adult only ; Egg and adult only | Nymphs resemble adults but lack wings and are smaller. | PEST
+Which pest has gradual metamorphosis? | Cockroach | Flea ; Beetle ; House fly | Cockroaches, termites, bed bugs and crickets develop gradually. | PEST
+Which pest has complete metamorphosis? | Flea | Cockroach ; Termite ; Silverfish | Fleas, flies, beetles, moths, ants and mosquitoes have four stages. | PEST
+Silverfish develop with: | No (simple) metamorphosis | Complete metamorphosis ; Gradual metamorphosis ; Incomplete with naiads | Young look like small adults and keep molting as adults. | PEST
+Aquatic immature stages of dragonflies (incomplete metamorphosis) are called: | Naiads | Larvae ; Pupae ; Maggots | Naiads live in water and look very different from adults. | PEST
+A dichotomous (pictorial) key works by: | Choosing between two contrasting descriptions at each step | Matching a single photo ; Counting legs only ; Using DNA tests | Pictorial keys lead you couplet by couplet to an ID. | KEYS
+Insects breathe through openings called: | Spiracles | Gills ; Nostrils ; Pores | Spiracles open into a tracheal system. | MEDENT
+What is a "larva" of a fly commonly called? | A maggot | A grub ; A caterpillar ; A nymph | Beetle larvae are grubs; moth larvae are caterpillars. | PEST
+The order Hymenoptera includes: | Ants, bees and wasps | Termites and cockroaches ; Flies and mosquitoes ; Beetles and weevils | Hymenoptera means "membrane wing." | TRU9
+Beetles belong to which order? | Coleoptera | Diptera ; Hemiptera ; Isoptera | Coleoptera is the largest insect order. | TERM
+Flies and mosquitoes belong to which order? | Diptera | Lepidoptera ; Hymenoptera ; Coleoptera | Diptera means "two wings." | MEDENT
+Bed bugs and kissing bugs are "true bugs" in which order? | Hemiptera | Diptera ; Coleoptera ; Siphonaptera | Hemiptera have piercing-sucking beaks. | KB
+Fleas belong to which order? | Siphonaptera | Phthiraptera ; Hemiptera ; Diptera | Fleas are wingless, laterally flattened jumpers. | MEDENT
+
+# General Household Pests
+What is the key difference between an ant and a termite alate? | Ants have elbowed antennae and a pinched waist; termites have straight antennae and a broad waist | Ants have no wings ; Termites have six wings ; There is no difference | Ant front wings are longer than hind wings; termite wings are equal. | TRU9
+On winged ants, which pair of wings is longer? | The front pair | The hind pair ; They are equal ; Ants have one pair | Unequal wings are a quick ant ID clue. | PEST
+The narrow segment(s) between the ant's thorax and abdomen is called: | The petiole (node or nodes) | The pronotum ; The cerci ; The tarsus | One- or two-node petioles help identify ant species. | TRU9
+Why is exact ant species ID important? | Species differ in foods, nesting and the control that works | All ants are controlled the same way ; It is required on invoices ; Only for fire ants | Bait choice and treatment depend on species habits. | PEST
+How do carpenter ants damage wood? | They excavate galleries to nest but do not eat wood | They digest cellulose ; They eat the wood like termites ; They only nest in soil | They leave coarse sawdust-like frass. | TERM
+Carpenter ants have how many nodes on the petiole? | One | Two ; Three ; None | Carpenter ants are single-node ants with an evenly rounded thorax profile. | TERM
+Spraying repellent insecticides on foraging trails of some ants can cause: | Budding, where colonies split and spread | Instant colony death ; No effect ; Ants turning into termites | Pharaoh and some other ants bud when stressed. | TRU9
+Which ant is famous for budding and is common in hospitals? | Pharaoh ant | Carpenter ant ; Harvester ant ; Velvet ant | Use baits, not repellent sprays, for Pharaoh ants. | TRU9
+Why are baits preferred for many ant species? | Workers share them with the colony through trophallaxis, reaching queens | They smell good to people ; They kill on contact instantly ; They require no placement | Slow-acting baits are spread throughout the colony. | TRU9
+Southern fire ants and red imported fire ants deliver: | A painful sting with a white pustule | A harmless bite only ; A disease-carrying bite ; No sting | Fire ant venom causes sterile pustules. | TRU9
+Velvet ants are actually: | Wingless female wasps | True ants ; Beetles ; Spiders | They are solitary wasps with a powerful sting. | TRU9
+The largest common structural cockroach, 1 to 1.5 inches and reddish-brown, is: | American cockroach | German cockroach ; Brown-banded cockroach ; Oriental cockroach | American cockroaches favor warm, moist sewers and utility areas. | PEST
+Which cockroach prefers warm, dry, high locations like tops of cabinets and electronics? | Brown-banded cockroach | German cockroach ; American cockroach ; Oriental cockroach | Brown-banded roaches have two light bands across the wings. | PEST
+Which cockroach is dark, nearly black, about 1 inch, with short wings, and favors cool damp areas? | Oriental cockroach | Brown-banded cockroach ; German cockroach ; Australian cockroach | Oriental roaches are sometimes called water bugs. | PEST
+A cockroach egg case is called: | An ootheca | A cocoon ; A pupa ; A nymph | German females carry the ootheca until just before hatching. | TRU9
+Why are German cockroaches hard to control? | Fast reproduction, egg case protection and resistance | They live outdoors ; They can't be baited ; They fly long distances | High reproductive rate and resistance demand IPM. | CAT1
+Which Arizona scorpion is of medical importance? | Arizona bark scorpion | Giant hairy scorpion ; Stripe-tailed scorpion ; Yellow ground scorpion | The bark scorpion (Centruroides sculpturatus) has venom that affects the nervous system. | PEST
+Bark scorpions are notable because they: | Climb well and do not burrow | Live only in sand ; Cannot climb walls ; Are only active in winter | They climb walls and ceilings and hide in cracks. | PEST
+A spider with a red hourglass on the underside of a shiny black abdomen is a: | Black widow (female) | Brown recluse ; Wolf spider ; Cellar spider | Black widows spin irregular, messy webs. | PEST
+Black widow venom is: | Neurotoxic, causing muscle pain and cramps | Necrotic, causing ulcers ; Harmless ; Hemotoxic only | Latrodectism can cause severe cramping and sweating. | PEST
+Recluse spiders are identified by: | A violin-shaped mark on the cephalothorax and six eyes in pairs | A red hourglass ; Bright colors ; Eight eyes in a row | Arizona has native recluse species; the true brown recluse is not in the Southwest. | PEST
+Does the true brown recluse occur in Arizona? | No, but other recluse species do | Yes, statewide ; Only in Phoenix ; Only in Tucson | Arizona's recluses include the desert and Arizona recluse. | PEST
+Cellar spiders are often called: | Daddy longlegs | Widows ; Tarantula hawks ; Wolf spiders | They have very long, thin legs and build loose webs. | PEST
+Are tarantulas dangerous to people? | Not seriously; they are docile, though hairs can irritate | Yes, their bite is often fatal ; Yes, they jump at people ; They carry Chagas | Their venom is mild for people. | PEST
+A tarantula hawk is: | A large solitary wasp that hunts tarantulas | A bird ; A spider ; A fly | Females paralyze tarantulas to feed their larvae. | PEST
+How many members can a honey bee colony have? | Up to about 60,000 | About 500 ; About 5,000 ; Several million | Colonies have a queen, workers and drones. | PEST
+Why should honey bee swarms or colonies be handled carefully in Arizona? | Africanized honey bees are present and very defensive | They are protected and can't be touched ; They carry Chagas ; They only sting at night | Africanized bees defend aggressively; use PPE and proper methods. | CAT1
+What do carpenter bees do to wood? | Bore round 1/2-inch holes to nest; they don't eat wood | Eat structural wood ; Build mud tubes ; Leave fecal pellets like termites | They nest in softer, unpainted wood. | TERM
+A yellow jacket is a type of: | Wasp | Bee ; Fly ; Hornet moth | Yellow jackets are social wasps attracted to sugars and proteins. | PEST
+Fabric pests such as clothes moths and carpet beetles feed on: | Animal-based natural fibers like wool, fur and feathers | Polyester ; Nylon only ; Cotton only | They need keratin; synthetics alone aren't food. | PEST
+The best control for fabric pests is: | Thorough cleaning and removal of infested items | Spraying the whole house monthly ; Ignoring them ; Raising humidity | Sanitation and cleaning are key. | PEST
+Indian meal moth and other stored product pests come from: | Infested food or packaging | Outdoor soil ; Wall voids only ; Pet hair | Find and discard the infested source, then monitor. | PEST
+Which stage of a stored product moth damages food? | The larva | The adult ; The egg ; The pupa | Adult moths don't feed on stored food. | PEST
+Occasional invaders include: | Sow bugs, millipedes, centipedes, earwigs and crickets | German cockroaches ; Bed bugs ; Drywood termites | They live outdoors and wander in. | PEST
+Millipedes have how many pairs of legs per body segment? | Two | One ; Three ; None | Centipedes have one pair per segment. | PEST
+Centipedes are: | Predators with venomous claws | Plant feeders ; Wood borers ; Blood feeders | They feed on insects and spiders. | PEST
+Earwigs are characterized by: | Forceps-like pincers (cerci) at the rear | A stinger ; Long antennae only ; Wings that cover the whole body | Earwigs eat decaying matter and other insects. | PEST
+Silverfish prefer: | Damp, humid conditions and starchy materials like paper and glue | Hot, dry attics only ; Outdoor gravel ; Pet food only | They have no metamorphosis and chewing mouthparts. | PEST
+Crickets can damage: | Paper, fabrics, and other materials | Concrete ; Metal ; Glass | Field crickets may chew fabrics, paper and other items. | PEST
+Box elder bugs and similar invaders are best controlled with: | Exclusion and removing host plants or harborage | Fumigating the house ; Indoor fogging ; Rodenticides | Seal entry points and reduce outdoor populations. | PEST
+Commensal rodents are those that: | Live with or near people | Live only in deserts ; Only eat seeds ; Hibernate | Norway rats, roof rats and house mice are commensal. | PEST
+A house mouse can enter a gap as small as: | About 1/4 inch | 1 inch ; 2 inches ; 1/16 inch | Mice squeeze through tiny openings; exclusion must be thorough. | PEST
+How far does a house mouse typically range from its nest? | About 10 to 30 feet | 300 feet ; 1 mile ; 1 inch | Place traps and bait close together because mice have small ranges. | PEST
+Which rat has a tail longer than its head and body and climbs well? | Roof rat | Norway rat ; Pack rat ; Kangaroo rat | Roof rats live above ground in trees, attics and palms. | PEST
+Norway rat droppings are: | Capsule-shaped with blunt ends, about 3/4 inch | Pointed and spindle-shaped ; Rice-sized ; Round pellets | Roof rat droppings are spindle-shaped with pointed ends. | PEST
+Roof rat droppings are: | Spindle-shaped with pointed ends | Blunt capsules ; Round pellets ; Tiny rice grains | Shape helps tell rat species apart. | PEST
+Deer mice are a concern in the Southwest because they carry: | Hantavirus | Rabies ; Chagas ; West Nile virus | Avoid stirring up droppings; wet them with disinfectant before cleaning. | PEST
+When cleaning rodent droppings in a deer mouse area, you should: | Wet them with disinfectant and avoid sweeping or vacuuming dry | Sweep them up immediately ; Vacuum without a filter ; Blow them out with a leaf blower | Dry sweeping aerosolizes hantavirus particles. | PREV
+Pack rats (woodrats) matter in Arizona because their dens harbor: | Kissing bugs | Bed bugs ; Termites ; Fire ants | Kissing bugs live in Neotoma woodrat nests. | KB
+When must tamper-resistant bait stations be used? | When baiting where children, pets or non-targets could access the bait (per label) | Never ; Only in sewers ; Only for mice | Rodenticide labels require tamper-resistant stations in many situations. | PEST
+Why should rodent populations be reduced before or along with treating their fleas? | Killing rodents first sends fleas to new hosts, including people | Fleas die when rodents die ; Rodents eat the fleas ; It doesn't matter | Dust burrows for fleas before rodent control in plague areas. | PEST
+Pigeon droppings pose a risk of: | Fungal and bacterial diseases like histoplasmosis and cryptococcosis | Chagas ; Malaria ; Lyme disease | Wear respiratory protection when cleaning large accumulations. | PEST
+Why are glue boards placed against walls? | Rodents travel along walls and edges | They look nicer ; Glue works better near walls ; Labels require it | Rodents use runways next to vertical surfaces. | CAT1
+What is "trophallaxis"? | Mouth-to-mouth food sharing among social insects | A type of molting ; A swarm flight ; A bait formulation | It spreads baits and gut protozoa through termite and ant colonies. | TERM

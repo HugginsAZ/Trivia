@@ -22,9 +22,9 @@ window.BB = (function () {
     return '<video class="billvid" src="' + src + '" poster="bill.png" autoplay muted playsinline onerror="BB._still(this)"></video>';
   }
   function _still(v) { const d = document.createElement('div'); d.innerHTML = stillHTML(); v.replaceWith(d.firstChild); }
-  // Full intro video (wave + thumbs up), looped in the lobby.
+  // Full intro video (wave + thumbs up), played once in the lobby and on the join screen.
   function introHTML() {
-    return '<video class="billintro" src="assets/bill/intro.mp4" poster="bill.png" autoplay muted loop playsinline onerror="this.remove()"></video>';
+    return '<video class="billintro" src="assets/bill/intro.mp4" poster="bill.png" autoplay muted playsinline onerror="this.remove()"></video>';
   }
 
   const LINES = {

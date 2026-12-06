@@ -1,0 +1,72 @@
+# Public Health Pests & Vectors
+Kissing bugs are also known as: | Conenose bugs, triatomines, or Hualapai tigers | Assassin flies ; Bed mites ; Desert lice | They often bite near the mouth or face, hence "kissing." | KB
+Kissing bugs belong to which insect order, the same as bed bugs? | Hemiptera | Coleoptera ; Diptera ; Hymenoptera | Both are blood-feeding true bugs with different life histories. | KB
+How many kissing bug species occur in Arizona? | Seven | Two ; Eleven ; Twenty | Of 11 U.S. species, seven in Triatoma and Paratriatoma are found in Arizona. | KB
+The most abundant kissing bug species in Arizona is: | Triatoma rubida | Triatoma protracta ; Triatoma recurva ; Triatoma infestans | T. rubida is most prevalent in the foothills of Phoenix and Tucson. | KB
+Triatoma rubida can be distinguished by: | Reddish or brownish-red markings on the edges of the abdomen | A solid black body with no markings ; Bright yellow wings ; A curved pronotum | Its lateral abdominal markings show outside the folded wings. | KB
+The largest of the three common Arizona kissing bugs is: | Triatoma recurva | Triatoma rubida ; Triatoma protracta ; Paratriatoma hirsuta | T. recurva has a uniformly dark pronotum and up-curved abdomen edges. | KB
+Kissing bugs usually live outdoors in association with: | Woodrat (pack rat) nests and other wildlife | Bird baths ; Swimming pools ; Grain bins | They can also be found in doghouse and chicken coop bedding. | KB
+When is the kissing bug dispersal flight season in Arizona? | May through July | December through February ; Only in October ; Year-round equally | Adults fly to lights after dark during dispersal. | KB
+Kissing bugs are attracted to people by: | Exhaled gases, skin odors and body warmth | Loud noises ; Bright colors of clothing ; Perfume only | They feed mainly at night, then move away from the host. | KB
+How long does a kissing bug take to feed? | About 10 to 30 minutes | 2 seconds ; Several hours ; 2 days | Fully engorged bugs take 1-5 times their weight in blood. | KB
+How many nymphal stages do kissing bugs go through? | Five | Two ; Three ; Eight | Each stage needs a full blood meal to molt. | KB
+How do kissing bugs overwinter? | As developing nymphs | As eggs ; As adults in homes ; They migrate south | Nymphs molt into adults in spring. | KB
+Can immature kissing bugs fly? | No, only adults fly; nymphs crawl | Yes, all stages fly ; Only first instars fly ; Only males fly | Dispersal flight is by adults. | KB
+Chagas disease is caused by which parasite? | Trypanosoma cruzi | Plasmodium falciparum ; Borrelia burgdorferi ; Yersinia pestis | T. cruzi is a protozoan. | KB
+How is T. cruzi transmitted from a kissing bug? | Through the bug's feces rubbed into the bite or moist tissues | Directly through the bite saliva ; Through the air ; By touching the bug's wings | The bite itself does not transmit the parasite. | KB
+About what share of kissing bugs around Tucson carry T. cruzi? | Over 40% | Under 1% ; About 5% ; 100% | Despite high infection rates, transmission to people is very rare. | KB
+What is the biggest health risk kissing bugs pose to Arizonans? | Severe allergic reactions (anaphylaxis) after repeated bites | Chagas in most cases ; Malaria ; Hair loss | Sensitized people can have life-threatening reactions. | KB
+Why are kissing bug bites usually painless at first? | Their saliva contains an anesthetic | They don't pierce skin ; They bite only through clothing ; People are always asleep | Itching and welts develop afterward. | KB
+What does the UA Extension guide say is the best exclusion device for sensitized people at risk of anaphylaxis? | A bed net tucked under the mattress | A bug zapper ; Ultrasonic repellers ; Leaving lights on | Bed nets keep bugs off sleeping people. | KB
+Pest professionals can remediate rodent nests near buildings within about what distance? | 350 feet | 5 feet ; 50 feet ; 1 mile | Leave distant nests so bugs have somewhere else to live. | KB
+Why leave distant pack rat nests intact? | Kissing bugs keep an alternate home and are less likely to move into the house | They are protected by law ; Nests repel scorpions ; It saves time only | Removing all nests can push bugs toward homes. | KB
+What porch light change helps reduce kissing bugs? | LED lights that emit little UV | Brighter white incandescent bulbs ; Blacklights ; Leaving lights on all night | Kissing bugs are attracted to lights, especially UV. | KB
+In the Schmidt 2022 study, which two weather factors best predicted T. rubida flights? | Warm evening temperatures and low wind speed | Humidity and moonlight ; Rainfall and barometric pressure ; Cloud cover and dew | Humidity and moonlight appeared unimportant. | SCH
+Kissing bug flights in the Schmidt study were highest at temperatures of about: | 26-35 °C (about 79-95 °F) | 0-10 °C ; 15-20 °C ; Above 45 °C | Flights dropped below or above that range. | SCH
+Flights were reduced when wind speed exceeded about: | 14 km/h (9 mph) | 2 mph ; 30 mph ; 50 mph | Low wind evenings are peak risk. | SCH
+The peak of kissing bug flight season in the Schmidt study was: | About June 20 to July 5 | January 1-15 ; April 1-15 ; September 15-30 | Homeowners should be most watchful then. | SCH
+Arizona residents can get a kissing bug tested for T. cruzi by contacting: | The Arizona Department of Health Services (vbzd@azdhs.gov) | The PMD ; The county assessor ; Their HOA | Approved bugs go through the state lab to CDC. | KB
+Where do mosquitoes lay eggs? | In or near standing water | In dry sand ; On tree bark only ; In human hair | Larvae and pupae develop in water. | PEST
+The emphasis in mosquito control is: | Source reduction (eliminating standing water) | Fogging every night ; Bug zappers ; Spraying lawns | Removing breeding sites is most effective. | PEST
+When is the best time for mosquito adulticiding? | Cool evenings with little or no wind | Hot afternoons ; Windy mornings ; During rain | Adults are active and droplets stay on target. | PEST
+Which mosquito-borne disease is most common in Arizona? | West Nile virus | Malaria ; Yellow fever ; Chagas | Culex mosquitoes transmit WNV in Arizona. | PEST
+Aedes aegypti, present in Arizona cities, prefers to breed in: | Small containers like buckets, saucers and tires | Large lakes ; Fast rivers ; Swimming pools only | Container breeders need container sanitation. | KDR
+Which mosquitoes transmit malaria? | Anopheles | Aedes ; Culex ; Psorophora | Only female Anopheles transmit Plasmodium. | MEDENT
+Only which mosquitoes bite and take blood? | Females | Males ; Both equally ; Neither | Females need blood to produce eggs. | MEDENT
+Filth flies are considered what kind of disease vector? | Mechanical vectors | Biological vectors ; Not vectors ; Only vectors of plague | They carry pathogens on their bodies and mouthparts. | PEST
+The best control for filth flies is: | Sanitation: removing breeding material | Spraying adults daily ; Fly swatters only ; Bug lights alone | Larvae develop in garbage, manure and decaying matter. | PEST
+House fly development speed depends on: | Temperature, humidity and food supply | Moon phase ; Day of the week ; Soil color | Hot weather can produce a generation in about a week. | PEST
+Air curtains (door fans) help control flies by: | Blowing air across doorways to keep flies out | Killing flies ; Attracting flies ; Spreading insecticide | They're mechanical exclusion devices. | PEST
+An ectoparasite is: | A parasite living on the outside of its host | A parasite inside the gut ; A free-living insect ; A plant pest | Fleas, lice, ticks and mites are ectoparasites. | PEST
+Fleas transmit which diseases? | Plague and murine typhus | Lyme disease ; Malaria ; Chagas | Oriental rat fleas are classic plague vectors. | PEST
+Plague in the U.S. Southwest usually starts in: | Wild rodent populations like ground squirrels and prairie dogs | Domestic cats only ; Mosquitoes ; Contaminated water | Flea control in burrows should precede rodent control. | PEST
+Flea larvae feed on: | Organic debris and adult flea feces (dried blood) | Fresh blood from hosts ; Plant roots ; Wood | Only adult fleas take blood meals. | PEST
+Why do fleas often seem to appear suddenly in a vacant home when people return? | Pupae in cocoons wait and emerge when they sense vibration and warmth | Fleas fly in through windows ; They hatch from carpet fibers ; Pets bring them in instantly | The pre-emerged adult can wait for months. | MEDENT
+Which human lice are of medical importance? | Body lice and head lice (and pubic lice) | Bird lice ; Book lice ; Bark lice | Body lice can transmit epidemic typhus, trench fever and relapsing fever. | PEST
+Which louse transmits epidemic typhus? | Body louse | Head louse ; Pubic louse ; Dog louse | Body lice live in clothing seams. | MEDENT
+The best prevention for lice is: | Personal hygiene and not sharing combs, hats or bedding | Spraying homes ; Fogging schools ; Pet flea collars | Treat people with medical products, not structures. | PEST
+Bed bugs feed on: | Human blood, usually at night | Plant sap ; Dust mites ; Cellulose | Their bites can cause itching and welts. | PEST
+How long can adult bed bugs survive without feeding? | Several months or longer | 1 day ; 1 week ; They must feed daily | Long survival makes vacant units risky. | MEDENT
+Common signs of bed bugs include: | Dark fecal spots, shed skins, eggs and live bugs along mattress seams | Mud tubes ; Six-sided pellets ; Webbing in corners | Inspection focuses on beds and nearby harborage. | PEST
+Ticks are what kind of arthropod? | Arachnids with eight legs as nymphs and adults | Insects ; Crustaceans ; Spiders | Tick larvae have six legs. | PEST
+Female ticks need what before laying eggs? | A full blood meal | Rainfall ; A host's hair ; Nothing | Ticks need blood meals to molt or reproduce. | PEST
+The brown dog tick can transmit: | Rocky Mountain spotted fever | Lyme disease ; Malaria ; West Nile virus | Brown dog ticks transmit RMSF, a serious concern in parts of Arizona. | PREV
+Which tick is the main vector of Lyme disease in the eastern U.S.? | Blacklegged (deer) tick, Ixodes scapularis | Brown dog tick ; Lone star tick ; Rocky Mountain wood tick | The Rocky Mountain wood tick transmits RMSF and Colorado tick fever. | PEST
+Soft ticks associated with rodents in cabins can transmit: | Tick-borne relapsing fever | Lyme disease ; Malaria ; Yellow fever | Ornithodoros ticks feed quickly at night. | PEST
+The recommended way to remove an attached tick is: | Grasp close to the skin with fine tweezers and pull steadily | Burn it with a match ; Cover it in petroleum jelly ; Twist sharply | Avoid crushing; clean the bite afterward. | PREV
+The best tick control around a home is: | Treating and managing the yard and pet resting areas, and treating pets | Fogging the attic ; Bait stations ; Glue boards | Remove harborage and treat where pets rest. | PEST
+Which repellent ingredient is the long-standing broad-spectrum standard? | DEET | Citronella ; Garlic ; Vitamin B1 | DEET works against mosquitoes, ticks and many biting flies. | PREV
+Besides DEET, which EPA-registered repellent works well on skin? | Picaridin | Vitamin B ; Ultrasonic devices ; Bug zappers | Picaridin, IR3535 and oil of lemon eucalyptus are also registered repellents. | PREV
+Permethrin repellent products are applied to: | Clothing and gear, not skin | Skin only ; Food ; Drinking water | Permethrin-treated clothing kills and repels ticks. | PREV
+Chiggers are: | Larval mites that feed on skin cells and cause itching | Fleas ; Young ticks ; Lice eggs | They don't burrow or suck blood. | MEDENT
+Scabies is caused by: | A mite that burrows into the skin | A flea ; A louse ; A tick | Scabies is treated medically, not with structural sprays. | MEDENT
+Fire ant and bee stings can cause life-threatening reactions in: | People allergic to the venom | Everyone equally ; No one ; Only children | Anaphylaxis needs emergency care and epinephrine. | PREV
+After a honey bee sting, how should the stinger be removed? | Quickly, by scraping or pulling; speed matters more than method | Wait an hour ; Squeeze it out slowly ; Leave it in | The venom sac keeps pumping, so remove it fast. | PREV
+Which disease is spread by rodent urine and droppings in the Southwest? | Hantavirus pulmonary syndrome | Chagas ; Lyme ; Dengue | Deer mice are the main reservoir. | PEST
+Rodent control should be combined with flea dusting because: | Fleas leave dead rodents and seek new hosts | Dust kills rodents ; Rodents need fleas ; Labels require it everywhere | Treat for fleas before or with rodent control. | PEST
+What is a "vector"? | An organism that carries pathogens from one host to another | Any insect ; A pesticide ; A disease | Mosquitoes, ticks, fleas and kissing bugs are vectors. | MEDENT
+A biological vector differs from a mechanical vector because: | The pathogen develops or multiplies inside the biological vector | It carries pathogens on its feet ; It only bites animals ; It is always a fly | Mosquitoes are biological vectors of malaria. | MULLEN
+Medical and veterinary entomology studies: | Arthropods that affect human and animal health | Crop pests ; Wood-destroying fungi ; Fish diseases | Mullen and Durden is a standard text. | MULLEN
+Myiasis is: | Infestation of living tissue by fly larvae | A mosquito virus ; A tick paralysis ; A flea allergy | Screwworms and bot flies cause myiasis. | MULLEN
+Tick paralysis is caused by: | A toxin in tick saliva; removing the tick usually reverses it | A virus ; A bacterium in tick feces ; A spider bite | Paralysis ascends but resolves after tick removal. | MULLEN
+Delusory parasitosis is: | A false belief of being infested by parasites | A real mite infestation ; A tick-borne disease ; A flea allergy | Pest professionals should refer such clients to medical care, not repeatedly treat. | MULLEN
