@@ -1,25 +1,25 @@
-# Reference sources. One per line:  CODE | Name shown at the reveal | File in C:\Workspace\references
+# Reference sources. One per line:  CODE | Name shown at the reveal | File path under C:\Workspace\references
 # Every question ends with one of these codes. To retire a reference, delete its line here
 # and the build will list every question that still uses it.
-LAW | A.R.S. Title 3, Ch. 20 (Pest Management) | Laws_Pest_Management_Division.pdf
-AAC | A.A.C. Title 3, Ch. 8 (R3-8 rules) | AAC 3-08.pdf
-CORE | Core / National CORE Manual | Core Training Manual_ocred.pdf; National CORE Manual.pdf
-CAT1 | AZ Structural Applicator Manual (Cat 1) | Cat 1 Training Manual_ocred.pdf
-PEST | Pest Training Manual | Pest Training Manual_ocred.pdf
-TERM | Termite Training Manual | Termite Training Manual_ocred.pdf
-TRU7 | Truman's Guide Ch. 7 | Truman Ch 7.pdf
-TRU8 | Truman's Guide Ch. 8 | Truman Ch 8.pdf
-TRU9 | Truman's Guide Ch. 9 | Truman Ch 9.pdf
-AZ1369 | Arizona Termites of Economic Importance (AZ1369) | az1369-2005.pdf
-KB | What You Should Know About Kissing Bugs (AZ1992) | AZ1992 Kissing Bugs 2022.pdf
-SCH | Schmidt et al. 2022, Kissing Bug Flight | Schmidt 2022 Kissing Bug Flight Insects.pdf
-PREM | Premise 75 label | Premise75_label.pdf
-WPS | Worker Protection Standard manual | WPS Manual.pdf
-RMPP | Recognition & Management of Pesticide Poisonings (EPA) | EPA Pesticide Poisoning.pdf
-FUME | AZ Ag Fumigation Manual | Az Ag Fume Manual.pdf
-MEDENT | Medical Entomology for Students | Medical Entomology for Students.pdf
-MULLEN | Mullen & Durden, Medical & Veterinary Entomology | Mullen and Durden - Medical and Veterinary Entomology 2019.pdf
-PREV | Prevention of Bug Bites, Stings, and Disease | Prevention of Bug Bites, Stings, Disease_ocred.pdf
-KEYS | Pictorial Keys | Pictorial Keys.pdf
-CULT | Role of Cultural Practices in Pest Management | 3-ReadyFile-58-74.pdf
-KDR | Tenywa et al. 2026, Aedes kdr study | Insecticide_susceptibility_and_knockdown_resistanc.pdf
+LAW | A.R.S. Title 3, Ch. 20 (Pest Management) | Laws_Regs/ARS_3_20.pdf
+AAC | A.A.C. Title 3, Ch. 8 (R3-8 rules) | Laws_Regs/AAC 3-08.pdf
+CORE | Core / National CORE Manual | Worksheets/Core Worksheet.pdf; Pest/National CORE Manual.pdf
+CAT1 | AZ Structural Applicator Manual (Cat 1) | Pest/Cat 1 Training Manual_ocred.pdf
+PEST | Pest Training Manual | Worksheets/Pest Worksheet.pdf
+TERM | Termite Training Manual | Worksheets/Termite Worksheet.pdf
+TRU7 | Truman's Guide Ch. 7 | Truman Guide/Truman Ch 7.pdf
+TRU8 | Truman's Guide Ch. 8 | Truman Guide/Truman Ch 8.pdf
+TRU9 | Truman's Guide Ch. 9 | Truman Guide/Truman Ch 9.pdf
+AZ1369 | Arizona Termites of Economic Importance (AZ1369) | Termite/UofA_AZ_Termites.pdf
+KB | What You Should Know About Kissing Bugs (AZ1992) | Pest/AZ1992 Kissing Bugs 2022.pdf
+SCH | Schmidt et al. 2022, Kissing Bug Flight | Pest/Schmidt 2022 Kissing Bug Flight Insects.pdf
+PREM | Premise 75 label | Labels/Premise75_label_clean.pdf
+WPS | Worker Protection Standard manual | Safety/WPS Manual.pdf
+RMPP | Recognition & Management of Pesticide Poisonings (EPA) | Laws_Regs/EPA Pesticide Poisoning.pdf
+FUME | AZ Ag Fumigation Manual | Ag/Az Ag Fume Manual.pdf
+MEDENT | Medical Entomology for Students | BCE/Medical Entomology for Students.pdf
+MULLEN | Mullen & Durden, Medical & Veterinary Entomology | BCE/Mullen and Durden - Medical and Veterinary Entomology 2019.pdf
+PREV | Prevention of Bug Bites, Stings, and Disease | BCE/Prevention of Bug Bites, Stings, Disease_ocred.pdf
+KEYS | Pictorial Keys | Pest/Pictorial Keys.pdf
+CULT | Role of Cultural Practices in Pest Management | Pest/IPM_Cultural_Control.pdf
+KDR | Tenywa et al. 2026, Aedes kdr study | Journal Articles/Insecticide_susceptibility_and_knockdown_resistanc.pdf
